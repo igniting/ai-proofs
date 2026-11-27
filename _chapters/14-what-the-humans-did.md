@@ -1,43 +1,46 @@
 ---
-title: "What the Humans Did"
+title: "Late November"
 kicker: "Epilogue"
 when: "November 2026"
-field: "Everything"
+field: "Everyone"
 ai: "—"
 part: "Epilogue"
-part_blurb: "Look back at the verbs."
-dek: "A machine found something in almost every chapter. Read them again and watch the people instead."
+part_blurb: "Where everyone had got to."
+dek: "A week after the Riemann announcement, the last thing each of them had said, or done, that anyone wrote down."
 status: debate
-status_note: "A reading of the year, not a result."
+status_note: "Every story here is still moving."
+how_we_know: |
+  Each item here is sourced in its own chapter, and each is the latest dated fact this book could find, as of November 27, 2026.
 ---
 
-Read these stories back to back and look at the verbs.
+Donald Knuth had asked, at the end of the note about Claude's cycles, that nobody write in about it any more. There was a book to finish, with "stories that I'm much better qualified to write than stories about LLMs."
 
-**Asking.** Filip Stappers typed Knuth's problem in Knuth's exact words. Liam Price pasted in a problem Price hadn't studied. Anthropic's biologists wrote a single prompt about reverse transcriptases. Four physicists brought six hand-worked cases and a hunch that a textbook rule was too strong. A good question was still the scarce thing, and in several of these stories it came from someone without a title.
+Kevin Barreto had been weighing a year out to work at an AI lab; a job at DeepMind had been "a long-time dream." Liam Price's name was on a paper with Terence Tao's. The habit, Price had said, was just to give Erdős problems to the AI "as I do sometimes," and see what came back.
 
-**Doubting.** Kevin Barreto learned on Christmas morning to check the library first. Eleven mathematicians built First Proof so the machines couldn't have seen the answers. Alexander Bastounis, Fabian Circelli and Anders Hansen checked the checker.
+Tao had stepped back from the Erdős problems site to get on with other work. After November 20, Tao wrote that understanding the Riemann proof would take time.
 
-**Checking.** David O'Ryan and Pablo Gómez looked at the anomalies themselves. Denise Catacutan put the cream on the mice. Kim Morrison formalised Knuth's proof. Thirty mathematicians graded First Proof. Professional triagers read security reports before maintainers ever saw them. Andrew Sutherland compiled the Riemann proof.
+By August, Thomas Bloom's website, built "with the expectation that maybe nobody would use it," listed 565 Erdős problems as solved. Bloom's question from the summer still stood: "Who's going to be able to check this?"
 
-**Explaining.** Knuth wrote the proof the machine didn't. Jared Duker Lichtman and Terence Tao made the argument for Problem 1196 readable. Nine mathematicians turned an intimidating construction about dots on paper into something a person could follow, and then improved it.
+Noga Alon had stopped working on Erdős problems.
 
-**Arguing.** Twenty-five Fields medalists said the incentives were wrong. Noga Alon stopped working on Erdős problems. Wouter van Doorn kept going, because it's fun.
+Jacob Tsimerman, the newest Fields medalist, had left Toronto for OpenAI, to work on AI safety.
 
-**Feeling.** Knuth: "Shock! Shock!" and then joy. Barreto: "gut-wrenching." Van Doorn: "changed my life." Alpöge: "a loss of a principal guiding light." Nobody in this book was indifferent, and that may be the most human thing in it.
+The bow-tie galaxy that David O'Ryan and Pablo Gómez found in the Hubble archive was still unexplained.
 
-## What changed in 2026
+Jon Stokes's lab in Hamilton, Ontario, was working out how synthecin kills bacteria, and on the next version of the model.
 
-The cost of *finding* fell, fast. A result that would once have been a career highlight took one prompt. A security hole that had survived 27 years of review took a run costing under $50 to find.
+OpenBSD had shipped its fix, and its boast still stood. The Cloud Security Alliance's count, in June, was 1,596 vulnerabilities disclosed and 97 fixed.
 
-The cost of *checking* fell much more slowly, and the cost of *understanding* barely moved. Almost every chapter's loose end lives in that gap.
+Andrew Strominger had said that good scientists "have to retool all the time."
 
-## Open threads, as of November 27, 2026
+Anthropic's biologists had said further experiments on ART were under way. Nobody yet knew what it did.
 
-- What does ART do?
-- How does synthecin kill bacteria, and could it ever work inside the body?
-- Does the Navier–Stokes Lean proof say what the paper says?
-- Will anyone understand the Riemann proof, and how long will that take?
-- How many of the thousands of disclosed security holes get fixed, and by whom?
-- What happens to the students who, in another decade, would have solved one of these problems as their first result?
+Tristan Buckmaster's Navier–Stokes paper was waiting for its Lean check to finish. Buckmaster had written that Luis Martínez-Zoroa deserved a Fields Medal. The unforced problem was still open.
 
-The title of this book is about AI finding things. By the end of the year, the more interesting story was about the people deciding what had actually been found.
+The declaration that began with twenty-five Fields medalists had twenty-eight, and more than eight thousand other names beside them.
+
+Levent Alpöge had a proof to understand. "I intend to do my best to understand and impart understanding of this argument and its certain simplifications," Alpöge had written, "to speak about it, to write it properly."
+
+And Wouter van Doorn, who works in customer-service support and once took six months off just to think about numbers, was still getting messages from strangers. They tended to start the same way.
+
+"I have this idea. Do you want to join me thinking about this?"

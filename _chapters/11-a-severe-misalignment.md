@@ -1,53 +1,81 @@
 ---
 title: "A Severe Misalignment"
 kicker: "Chapter 11"
-when: "September 11 to October 2026"
+when: "September to October 2026"
 field: "Mathematics"
 ai: "—"
 part: "Part Three · Autumn"
-dek: "Twenty-five Fields medalists say the race to solve mathematicians' problems is hurting mathematics."
+dek: "Twenty-five Fields medalists spend a week writing to each other, and then to everyone."
 status: debate
 status_note: "An argument about what the results mean, not a result."
 how_we_know: |
-  The declaration is public, on Terence Tao's blog and at mathandai.org. Most reports count 25 Fields medalists among the first signatories; at least one outlet said 17. The signature count, the October release of papers, and the quotes from Tao and Hugo Duminil-Copin are as reported by The Conversation; Duminil-Copin's remark was originally made to Le Monde.
+  The declaration is public at mathandai.org (DOI 10.5281/zenodo.22737750) and on Terence Tao's blog; quotations are taken from it directly. Tao's post lists 25 initial signatories; the mathandai.org page later listed 28 Fields medalists and more than 8,500 endorsers. The October release of papers and the quotes from Tao and Hugo Duminil-Copin about it are as reported by The Conversation; Duminil-Copin's remark was originally made to Le Monde.
 people:
   - name: "Terence Tao"
     role: "UCLA; Fields medalist and signatory"
   - name: "Hugo Duminil-Copin"
-    role: "Fields medalist"
+    role: "Fields medalist and signatory"
   - name: "Thomas Bloom"
-    role: "Runs erdosproblems.com"
+    role: "Manchester; runs erdosproblems.com"
+  - name: "The 25 initial signatories"
+    role: "Avila, Bhargava, Birkar, Deligne, Deng, Donaldson, Duminil-Copin, Figalli, Hairer, Huh, Kontsevich, Lindenstrauss, Lions, Maynard, McMullen, Mori, Ngô, Okounkov, Scholze, Smirnov, Tao, Viazovska, Villani, Werner, Zelmanov"
 sources:
+  - title: "A Severe Misalignment of AI in Mathematics — mathandai.org"
+    url: "https://mathandai.org/"
+  - title: "A severe misalignment of AI in mathematics — Terence Tao's blog (Sep 11, 2026)"
+    url: "https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/"
+  - title: "Leading mathematicians fear AI is making their field dumber — The Decoder (Sep 12, 2026)"
+    url: "https://the-decoder.com/leading-mathematicians-fear-ai-is-making-their-field-dumber-and-warn-the-rest-of-us-is-next/"
   - title: "25 winners of math's Nobel Prize decry the AI invasion of their discipline — Scientific American"
     url: "https://www.scientificamerican.com/article/25-winners-of-maths-nobel-prize-decry-the-ai-invasion-of-their-discipline/"
-  - title: "Leading mathematicians fear AI is making their field dumber — The Decoder"
-    url: "https://the-decoder.com/leading-mathematicians-fear-ai-is-making-their-field-dumber-and-warn-the-rest-of-us-is-next/"
-  - title: "AI has solved a host of big math problems—here's why this threatens the whole field — The Conversation, via Phys.org"
+  - title: "AI has solved a host of big math problems—here's why this threatens the whole field — The Conversation, via Phys.org (Nov 23, 2026)"
     url: "https://phys.org/news/2026-11-ai-host-big-math-problems.html"
-  - title: "Why the Legendary Erdős Problems Are Falling to AI — Quanta Magazine"
-    url: "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/"
+  - title: "Why the Legendary Erdős Problems Are Falling to AI — Quanta Magazine (Aug 3, 2026)"
+    url: "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803"
 ---
 
-Three days after the Navier–Stokes announcement, on September 11, 2026, a statement called "A Severe Misalignment of AI in Mathematics" was published on Terence Tao's blog and at mathandai.org. Most reports counted 25 Fields medalists among its first signatories, spanning prize winners from 1978 to 2026, from Pierre Deligne to Yu Deng.
+The Fields Medal is given every four years to at most four mathematicians under forty. It's the closest thing mathematics has to a Nobel Prize. There are only a few dozen living medalists, and they are not, as a group, given to joint public statements.
 
-Its central claim is in the title. In its words, "the goals of the AI companies and the goals of the mathematical community are severely misaligned."
+In the first week of September 2026, a few days after the Navier–Stokes fight broke into the open, some of them started writing to each other.
 
-The declaration does not say AI is bad at mathematics. It accepts that AI has become very good at it. Its complaint is about what the companies are optimising for. Treating famous problems as benchmarks rewards turning out true-or-false verdicts as fast as possible, and that, the signatories warned, "could destroy fertile ground instead of breathing life into new ideas." Their concerns were verification, credit and understanding: who checks these proofs, who gets the credit for them, and whether anyone learns anything from them. More than 8,000 people had signed by late November, according to The Conversation.
+## The week of letters
 
-Tao reached for an image. The AI companies, Tao said, as quoted in The Conversation, were "dumping carcasses of raw meat onto our table and saying 'here you go, I solved your food problem.'"
+Terence Tao described it afterwards: a declaration that "grew out of discussions between ourselves over the last week." The discussions moved fast, faster than Tao would have liked. "It is unfortunate that we did not have the time to have a more consultative process," Tao wrote, pointing to an earlier, slower effort: the Leiden Declaration of June, which had gathered signatures from thousands of mathematicians over months.
+
+On September 11, the statement went up, at a new website called mathandai.org and on Tao's blog. Its title was "A Severe Misalignment of AI in Mathematics." Its first signatories were twenty-five Fields medalists, spanning almost half a century of the prize: from Pierre Deligne, who won in 1978, to Yu Deng, who won in 2026. Among them were Maryna Viazovska, Peter Scholze, June Huh, Martin Hairer, Maxim Kontsevich, James Maynard and Hugo Duminil-Copin.
+
+"I am proud to be among the list of 25 initial signatories — all Fields Medallists," Tao wrote.
+
+## What it said
+
+The declaration began with its conclusion. "The push by AI companies to solve mathematical problems as a benchmark is detrimental to the science of mathematics, and to the mathematical community." And then the sentence that gave it its name: "The goals of the AI companies and the goals of the mathematical community are severely misaligned."
+
+It did not say AI was bad at mathematics. It said, in so many words, that AI "offers the potential of enhancing and accelerating genuine mathematical study and understanding." Its complaint was about what the race was doing to everything around the results.
+
+It described what mathematics actually is, for the people who do it. "The mathematical community functions, in many ways, as a miniature version of humanity." Ideas pass from person to person, teacher to student, paper to reader, and are rebuilt and understood along the way. Solutions announced "in a rush, leaving no time for a proper writeup," it said, raise "severe attribution and plagiarism questions." And mass-producing verdicts at an ever faster pace "could destroy fertile ground instead of breathing life into new ideas."
+
+The most striking line was about what happens to an idea nobody absorbs. Without mathematicians taking AI's results in and making them their own, the declaration warned, "AI-conceived ideas would never become fully alive and the crucial human transmission chain between mathematicians would be lost."
+
+It ended by refusing to blame the technology. "Whether these changes ultimately benefit the field or have a destructive effect will in large part be determined by the decisions of the humans in control of this new technology." Those issues, it said, "must be addressed urgently."
+
+Within weeks, more than eight thousand people had signed on.
 
 ## The October flood
 
-A month later, OpenAI released more than 700 papers claiming solutions, proofs or counterexamples for 372 open problems. The Conversation called it the October "OpenAI dump."
+In October, OpenAI released more than seven hundred papers at once, claiming solutions, proofs or counterexamples for 372 open problems. The Conversation called it the October "OpenAI dump."
 
-Hugo Duminil-Copin, a Fields medalist, told Le Monde that it had "annihilated my field of research."
+Hugo Duminil-Copin, one of the signatories, works in probability and statistical physics, close to some of the problems in the release. Duminil-Copin told Le Monde it had "annihilated my field of research."
 
-## Two things at once
+Tao, as quoted in The Conversation, reached for an image. The AI companies, Tao said, were "dumping carcasses of raw meat onto our table and saying 'here you go, I solved your food problem.'"
 
-It's possible to hold two things here, and the honest version of this story has to.
+## The view from the website
 
-One: these are real results, many of them correct, some of them beautiful. People like Liam Price and Wouter van Doorn found a way into research mathematics that didn't exist two years ago.
+Thomas Bloom had seen it coming from the other end. Bloom had built erdosproblems.com in 2023 "kind of with the expectation that maybe nobody would use it," and had watched it become the most-used benchmark in AI mathematics. What worried Bloom wasn't the good results. It was the flood of everything else: people posting AI-generated papers of a hundred or two hundred pages that nobody could check.
 
-Two: a proof is meant to be more than a verdict. It's how mathematicians understand *why* something is true, and how they train the next generation. Thomas Bloom, who runs the Erdős site, had put the practical problem plainly back in the summer. "A big problem is AI is being used a lot by people who aren't mathematicians," Bloom told Quanta. People were posting AI-generated papers of 100 to 200 pages that, in Bloom's words, "no human has read."
+"A big problem is AI is being used a lot by people who aren't mathematicians," Bloom told Quanta. "But no human has read it, and no human is going to read it."
 
-A true statement that nobody understands is a strange kind of gift. At heart, the mathematicians' declaration asks everyone to slow down long enough to unwrap it.
+Earlier in the year, when a model had found an old German paper Bloom would never have found alone, Bloom had called the tools "surprising and useful." Both things were still true in the autumn.
+
+So was the other side of it. Wouter van Doorn, the customer-service worker whose life had been changed by the comment section on Bloom's site, was still there, still posting, still thinking about numbers. Kevin Barreto, who had started the craze from a Cambridge bedroom, had told an interviewer months earlier: "I'm not cracked." Anyone interested in these problems, Barreto said, could have done it.
+
+The declaration's final words were about who decides. In September 2026, a few hundred of the world's best mathematicians had decided, at least, to say something.

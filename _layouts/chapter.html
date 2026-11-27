@@ -20,6 +20,9 @@ layout: default
       <span>{{ page.when }}</span>
       <span aria-hidden="true">·</span>
       <span>{{ page.field }}</span>
+      <span aria-hidden="true">·</span>
+      {%- assign words = content | strip_html | number_of_words -%}
+      <span>{{ words | divided_by: 230 | plus: 1 }} min read</span>
     </p>
     <h1>{{ page.title }}</h1>
     {% if page.dek %}<p class="dek">{{ page.dek }}</p>{% endif %}

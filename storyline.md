@@ -15,26 +15,30 @@ Every chapter has three beats: **someone asks, a machine finds, someone checks.*
 
 ## Three acts
 
-**Prologue: Christmas Morning (December 2025).** A proof is celebrated, then found in a 1977 paper. The lesson: finding an answer isn't the same as finding something new.
+**Prologue: Christmas Morning (1913 to December 2025).** Paul Erdős leaves a thousand problems behind; a mathematician builds a website for personal use; a company boasts and deletes; an undergraduate celebrates a proof that turns out to be from 1977.
 
-**Act One: Winter, the door opens (Chapters 1–5).** Amateurs with public chatbots solve an Erdős problem and check it in Lean. A neural network combs 35 years of Hubble images. Mathematicians build an exam the machines can't have memorised. A model guesses a physics formula from six worked examples. Donald Knuth is shocked, delighted, and writes the proof. *Mood: curiosity. Lean is the hero.*
+**Act One: Winter, the door opens (Chapters 1–5).** Two amateurs learn to coax and check a chatbot and crack Problem 728. Two astronomers look at every oddity a neural network pulls from 35 years of Hubble pictures. Eleven annoyed mathematicians write an exam the machines can't cram for. A Harvard sceptic feels, for a moment, that a machine is "a creative person." Donald Knuth, who dismissed chatbots in 2023, writes "Shock! Shock!" *Mood: curiosity, delight, and a lot of checking.*
 
-**Act Two: Spring and summer, out of the sandbox (Chapters 6–9).** Discovery leaves the maths department: a 27-year-old security bug, an antibiotic picked from 46 billion candidates. A 23-year-old solves a sixty-year-old problem with one prompt; someone who works in customer service finds a second life in mathematics. Then the first AI result experts call "exciting in itself", the unit distance disproof, and a summer of keeping score. *Mood: the professionals arrive.*
+**Act Two: Spring and summer, out of the sandbox (Chapters 6–9).** A 27-year-old bug in the most careful software on earth, and the sceptics on the forums. A lab that refuses to be impressed by fancy models designs an antibiotic. A 23-year-old with no training solves a problem next door to one a young mathematician spent four years on, and that mathematician calls it "a Book Proof." Then the first AI result experts call "exciting in itself," and a Fields medalist who leaves for OpenAI. *Mood: the professionals arrive.*
 
-**Act Three: Autumn, the flood (Chapters 10–13).** Ten thousand agents take on Navier–Stokes, and a critique shows that a computer-checked proof can still be checking the wrong thing. Twenty-five Fields medalists push back. An AI agent gets excited about a strange stretch of viral DNA and hands humans a question instead of an answer. Then the Riemann Hypothesis: checked by machines, certified by people, understood by no one yet. *Mood: awe and unease at once.*
+**Act Three: Autumn, the flood (Chapters 10–13).** A year of slow work, a rumour, a Sunday phone call: "Why would you ruin your career?" Twenty-five Fields medalists write to each other for a week and then to everyone. Nine hundred and fifty agents search DNA and one of them gets excited. A childhood dream: the Riemann Hypothesis, checked by machines, understood by no one yet. *Mood: awe and grief at once.*
 
-**Epilogue: What the Humans Did.** Reread the year by its verbs: asking, doubting, checking, explaining, arguing, feeling.
+**Epilogue: Late November.** The last thing each person said or did that anyone wrote down.
 
 ## Recurring characters
 
 | Who | Appears in | Arc |
 |---|---|---|
-| Kevin Barreto & Liam Price | Prologue, 1, 8 | From a false alarm to a real result to a paper with Terence Tao |
-| Thomas Bloom | Prologue, 9, 11 | Builds the list, then becomes its most worried caretaker |
-| Terence Tao | 1, 8, 11 | Encourager, collaborator, then critic |
-| Lean (the proof checker) | 1, 5, 8, 10, 13 | Hero in Act One, questioned in Act Three, partly vindicated at the end |
-| Levent Alpöge | 10, 13 | Priority on forced Euler, then the Riemann claim |
-| Noga Alon | 9, 14 | Solves Erdős problems for decades, then stops |
+| Kevin Barreto | Prologue, 1, 3, 8, Epilogue | False alarm, real result, disappointment at First Proof, co-author with Tao |
+| Liam Price | Prologue, 1, 8, Epilogue | The amateur who checks one chatbot with another, then solves a sixty-year-old problem |
+| Thomas Bloom | Prologue, 1, 9, 11, Epilogue | Builds a site for one person; becomes its most worried caretaker |
+| Terence Tao | Prologue, 1, 8, 11, 13 | Met Erdős at ten; encourager, co-author, then signatory and critic |
+| Jared Duker Lichtman | Prologue, 8 | Four years on primitive sets; calls a machine's proof "a Book Proof" |
+| Andrew Sutherland | 3, 13 | Predicts "the year when a lot more people start paying attention"; compiles the Riemann proof |
+| Levent Alpöge | 10, 13 | Priority on forced Euler, then a childhood dream |
+| Sébastien Bubeck | 9, 10 | "We didn't guide the model"; then the Sunday calls |
+| Noga Alon | 9, Epilogue | Solves Erdős problems for decades, calls the AI result spectacular, then stops |
+| Lean (the proof checker) | 1, 5, 8, 10, 13 | Hero in Act One, questioned in Act Three |
 
 ## Themes
 
@@ -57,4 +61,5 @@ Every chapter has three beats: **someone asks, a machine finds, someone checks.*
 - **Fields that are missing.** No chapter yet on weather and climate, materials science or archaeology. If 2026 had strong, well-sourced stories there, they would widen the book beyond maths.
 - **Voices that are missing.** Chapter 6 is told from Anthropic's side; a maintainer's view of receiving AI-found bugs would make it a better story. The same goes for a patient's or clinician's view in Chapter 7.
 - **Moving stories.** Chapters 10 and 13 are still developing. Re-check them before sharing the book widely.
+- **Chapter 12 is short.** It stays deliberately high-level on the biology.
 - **Pictures.** Candidates: Knuth's *m* = 3 cycle drawn out, the unit-distance idea with dots, a few of the Hubble anomalies (ESA images are openly licensed, with credit), and a timeline of the year.

@@ -5,12 +5,12 @@ when: "January 2026"
 field: "Mathematics"
 ai: "GPT-5.2 Pro; Harmonic's Aristotle (Lean)"
 part: "Part One · Winter"
-part_blurb: "Amateurs, a legend and a test nobody could cheat on. The door opens."
-dek: "Two young amateurs, a chatbot anyone could pay for, and the first Erdős problem to fall more or less on its own."
+part_blurb: "Amateurs, a legend and a test nobody could cheat on."
+dek: "Two young amateurs who met on Discord learned to coax a chatbot, check its work, and look in the library first. In January, it paid off."
 status: formal
 status_note: "Proof checked in Lean; no earlier solution found."
 how_we_know: |
-  The proof was translated into Lean, a language in which a computer checks every logical step, using Harmonic's Aristotle system. A write-up is on arXiv (2601.07421). People on erdosproblems.com searched the literature and found no earlier solution, which is exactly the check that failed on Christmas morning.
+  The proof was translated into Lean, a language in which a computer checks every logical step, using Harmonic's Aristotle system, and written up on arXiv (2601.07421). People on erdosproblems.com searched the literature and found no earlier solution. Varsity noted that the proof used "arguments similar to earlier work." The account of Barreto and Price's methods is from Quanta Magazine and Varsity; Tao's and Bloom's comments are from The New York Times and TechCrunch (January 2026).
 people:
   - name: "Kevin Barreto"
     role: "Cambridge undergraduate"
@@ -20,31 +20,63 @@ people:
     role: "Software engineer and prolific forum participant"
   - name: "Terence Tao"
     role: "Mathematician at UCLA"
+  - name: "Thomas Bloom"
+    role: "Mathematician at Manchester; runs erdosproblems.com"
 sources:
-  - title: "Why the Legendary Erdős Problems Are Falling to AI — Quanta Magazine"
+  - title: "Why the Legendary Erdős Problems Are Falling to AI — Quanta Magazine (Aug 3, 2026)"
     url: "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/"
+  - title: "Queens' mathmo achieves world's first autonomous AI proof — Varsity (Feb 6, 2026)"
+    url: "https://www.varsity.co.uk/science/31116"
   - title: "Resolution of Erdős Problem #728: a writeup of Aristotle's Lean proof — arXiv 2601.07421"
     url: "https://arxiv.org/abs/2601.07421"
-  - title: "AI-led solutions of Erdős problems spark debate over the future of mathematics — Physics World"
-    url: "https://physicsworld.com/a/ai-led-solutions-of-erdos-problems-spark-debate-over-the-future-of-mathematics/"
+  - title: "AI technology has solved something not even the smartest humans can — The New York Times, via The Nightly (Jan 2026)"
+    url: "https://thenightly.com.au/society/technology/the-new-york-times-ai-technology-has-solved-something-not-even-the-smartest-humans-can-an-erdos-problem-c-21319453"
+  - title: "AI models are starting to crack high-level math problems — TechCrunch (Jan 14, 2026)"
+    url: "https://techcrunch.com/2026/01/14/ai-models-are-starting-to-crack-high-level-math-problems/"
 ---
 
-Kevin Barreto and Liam Price met on an AI Discord server in the summer of 2025. Both were in their early twenties. Barreto was studying at Cambridge. Price had left college before finishing, having picked up some mathematics along the way.
+Kevin Barreto and Liam Price met on an AI Discord server in the summer of 2025. Both were in their early twenties. Barreto was a Cambridge undergraduate who had wanted to be a mathematician since childhood. Price had studied some mathematics and left college before finishing. They worked together online.
 
-In December they started feeding batches of Erdős problems to the newest models, mostly to see what would happen.
+In December they had started feeding Erdős problems to the newest models. After the false alarm of Christmas morning, they kept going.
 
-They learned some odd things quickly. One was that telling GPT-5.2 a problem was unsolved made the model less useful, as if it had been told not to bother. So they learned, in Barreto's words to Quanta Magazine, to "prompt it in a very particular way, gaslighting it into thinking the problem is easier."
+## Learning to talk to it
 
-Price settled into a routine. Ask one chatbot for a solution. Open a fresh copy and ask that one to check it. Repeat until the answer looked workable. Price was open about the limits of this: Price didn't have the training to verify the mathematics that came back. So Barreto went looking for mathematicians who could.
+They learned strange things about the models quickly.
 
-By January 4, 2026, the pair had a solution from GPT-5.2 Pro to Problem 728. This time, with Christmas fresh in everyone's mind, the literature got searched. No earlier proof turned up.
+One was that honesty didn't help. If you told GPT-5.2 that a problem was unsolved, it seemed to give up before it started. So, Barreto told Quanta Magazine, they learned to "prompt it in a very particular way, gaslighting it into thinking the problem is easier than it actually is."
 
-Then the proof was checked a second way. Barreto ran it through Aristotle, a system from the company Harmonic that writes proofs in Lean. Lean is a programming language for mathematics: a proof written in it is checked by a computer, step by step, and it simply won't go through if any step is wrong. Nat Sothanaphan, a software engineer and one of the site's most active participants, had ChatGPT write the formalised result up as a paper.
+Price developed a routine for checking. Ask one chatbot for a solution. Open a fresh copy, one that hadn't seen the conversation, and ask it to check the work. Repeat until the answer looked solid. Price was open about why: Price didn't have the training to verify the mathematics alone. So Barreto went looking for mathematicians who could.
 
-Terence Tao, the UCLA mathematician who had been following the site closely, described Problem 728 as the first Erdős problem to be solved more or less autonomously by AI.
+And after Christmas, there was a new first step: before celebrating anything, search the literature.
 
-## The pattern it set
+## January 4
 
-Look at who did what. Two people without academic jobs asked the question, using a model anyone could subscribe to. One machine found the argument. A different machine checked it. People searched the library, wrote it up (with more AI help), and decided whether it counted.
+By January 4, 2026, they had a solution from GPT-5.2 Pro to Erdős Problem 728. This time the literature got searched, carefully. No earlier proof turned up.
 
-That split, with the hard checking handed to Lean, would come back again and again over the next eleven months. So would the question it raises: if the person asking can't follow the answer, who exactly has made the discovery?
+Then they checked it a second way. Barreto fed the proof to Aristotle, a system from Harmonic, the same company whose partial result had first drawn Barreto to Erdős problems back in November. Aristotle translated the argument into Lean, a programming language for mathematics in which a computer checks every logical step, and in which a proof simply won't go through if any step is wrong. The proof went through.
+
+Nat Sothanaphan, a software engineer and one of the most active people on Bloom's site, had ChatGPT write up the formalised result as a paper and posted it to arXiv. Cambridge's student newspaper, Varsity, ran the story under the headline "Queens' mathmo achieves world's first autonomous AI proof." It added a fair caveat: the proof used "arguments similar to earlier work."
+
+## What the grown-ups said
+
+The mathematicians watching were impressed and wary at the same time.
+
+"It feels to me like a really clever student who has memorised everything for the test," Terence Tao told The New York Times, "but doesn't have a deep understanding of the concept." And: "It has so much background knowledge that it can fake actual understanding."
+
+Tao had a theory about where the machines would do best. On Mastodon, Tao suggested they were "better suited for being systematically applied to the 'long tail' of obscure Erdős problems, many of which actually have straightforward solutions." The famous hard problems would hold out. The forgotten easy ones would fall. "As such," Tao wrote, "many of these easier Erdős problems are now more likely to be solved by purely AI-based methods than by human or hybrid means."
+
+They did fall. By mid-January, fifteen problems on Bloom's site had moved from "open" to "solved" since Christmas, and eleven of those solutions credited AI models.
+
+Bloom, who had built the site expecting nobody to use it, put it simply. "What it was able to do was surprising and useful."
+
+## The phone starts ringing
+
+For Barreto, the attention arrived all at once. OpenAI, Google DeepMind and Harmonic all got in touch. Barreto found it "actually rather overwhelming," and admitted that "it has been a long-time dream of mine to eventually work at DeepMind."
+
+Barreto was also wary of the hype being pinned on the two of them. "I'm not cracked," Barreto told Varsity. Anyone interested in these problems, Barreto said, could have done it.
+
+Barreto still thought the biggest problems, the ones with Erdős's largest prizes, were out of reach for today's models, which were good at combining known ideas but not at inventing new ones. And there was an honest worry, too: that Barreto "may get bored of this AI for maths stuff."
+
+What had changed was what kind of mathematician Barreto wanted to be. Cambridge's exams had never suited Barreto, who was "not very good at thinking of ideas on the spot," and found the atmosphere "far too competitive." The Erdős problems had offered something else.
+
+"It got to a point," Barreto said, "where I felt like I could make a bigger contribution to maths by trying to make a machine that can do what I can't."

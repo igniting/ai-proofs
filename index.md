@@ -3,8 +3,8 @@ layout: home
 title: "Home"
 ---
 
-In 2026, AI systems started finding things people hadn't found: proofs, formulas, galaxies, molecules, security holes, a strange new stretch of DNA. Some of those discoveries are solid. Some are disputed. One of the biggest is a week old.
+On Christmas morning 2025, a Cambridge undergraduate thought a chatbot had solved a problem nobody had solved before. It hadn't. By February, Donald Knuth had opened a note with "Shock! Shock!" By spring, a 23-year-old had solved a sixty-year-old problem on an idle afternoon, without knowing which problem it was. By September, twenty-five Fields medalists had signed a warning. And in November, a mathematician who had dreamed of the Riemann Hypothesis since childhood had written: "I believe I have, working with Claude, discovered a proof."
 
-This book tells those stories through the people around them: the ones who asked the question, the ones who doubted the answer, the ones who checked it line by line, and the ones who argued about what it meant. Every chapter follows the same three beats. **Someone asks. A machine finds. Someone checks.** The checking is usually where the story turns.
+These are their stories, and the stories of the people around them, told in their own words.
 
-Nothing here is invented. Every quote comes from a source listed at the end of its chapter, and each chapter carries a plain label saying how far its central claim has been checked.
+Nothing here is invented. Every quote comes from a source listed at the end of its chapter.

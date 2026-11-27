@@ -37,7 +37,8 @@ layout: default
         {% for c in part.items %}
         <li class="card">
           <a href="{{ c.url | relative_url }}">
-            <span class="card-meta">{{ c.kicker }} · {{ c.when }}</span>
+            {%- assign words = c.content | strip_html | number_of_words -%}
+            <span class="card-meta">{{ c.kicker }} · {{ c.when }} · {{ words | divided_by: 230 | plus: 1 }} min</span>
             <span class="card-title">{{ c.title }}</span>
             <span class="card-dek">{{ c.dek }}</span>
             <span class="card-foot">
