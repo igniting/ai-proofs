@@ -1,0 +1,68 @@
+---
+layout: default
+---
+<section class="cover">
+  <div class="wrap cover-inner">
+    <svg class="cover-mark" viewBox="-12 -10 24 20" role="img" aria-label="Seven points, every connected pair exactly one unit apart">
+      <g class="cover-mark-lines">
+        <path d="M0 0L8 0M0 0L4 6.93M0 0L-4 6.93M0 0L-8 0M0 0L-4 -6.93M0 0L4 -6.93M8 0L4 6.93L-4 6.93L-8 0L-4 -6.93L4 -6.93Z"/>
+      </g>
+      <g class="cover-mark-dots">
+        <circle r="1.3"/><circle cx="8" r="1.3"/><circle cx="-8" r="1.3"/>
+        <circle cx="4" cy="6.93" r="1.3"/><circle cx="-4" cy="6.93" r="1.3"/>
+        <circle cx="4" cy="-6.93" r="1.3"/><circle cx="-4" cy="-6.93" r="1.3"/>
+      </g>
+    </svg>
+    <p class="cover-kicker">A storybook · 2026</p>
+    <h1 class="cover-title">{{ site.title }}</h1>
+    <p class="cover-sub">{{ site.subtitle }}</p>
+    <a class="cover-cta" href="{{ site.chapters.first.url | relative_url }}">Start reading</a>
+  </div>
+</section>
+
+<div class="wrap home">
+  <div class="prose intro">
+    {{ content }}
+  </div>
+
+  <section id="contents" class="contents" aria-labelledby="contents-heading">
+    <h2 id="contents-heading" class="contents-heading">Contents</h2>
+    {% assign parts = site.chapters | group_by: "part" %}
+    {% for part in parts %}
+    <div class="part">
+      <h3 class="part-title">{{ part.name }}</h3>
+      {% assign first = part.items | first %}
+      {% if first.part_blurb %}<p class="part-blurb">{{ first.part_blurb }}</p>{% endif %}
+      <ol class="cards">
+        {% for c in part.items %}
+        <li class="card">
+          <a href="{{ c.url | relative_url }}">
+            <span class="card-meta">{{ c.kicker }} · {{ c.when }}</span>
+            <span class="card-title">{{ c.title }}</span>
+            <span class="card-dek">{{ c.dek }}</span>
+            <span class="card-foot">
+              <span class="card-field">{{ c.field }}</span>
+              {% include status.html status=c.status %}
+            </span>
+          </a>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="legend" aria-labelledby="legend-heading">
+    <h2 id="legend-heading">Reading the labels</h2>
+    <p>Each chapter carries one label saying how much weight its central claim can bear today. They are deliberately blunt.</p>
+    <dl>
+      {% for s in site.data.statuses %}
+      {% assign key = s[0] %}
+      <div>
+        <dt>{% include status.html status=key %}</dt>
+        <dd>{{ s[1].blurb }}</dd>
+      </div>
+      {% endfor %}
+    </dl>
+  </section>
+</div>

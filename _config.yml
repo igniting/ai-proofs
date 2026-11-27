@@ -1,0 +1,37 @@
+title: "The Year AI Started Finding Things"
+subtitle: "True stories of discovery from 2026, and the people who checked"
+description: "A storybook about discoveries made with AI in 2026, told through the people who asked, doubted, checked and argued."
+as_of: "November 27, 2026"
+repo: "https://github.com/igniting/ai-proofs"
+
+url: "https://igniting.github.io"
+baseurl: "/ai-proofs"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+
+collections:
+  chapters:
+    output: true
+    permalink: /chapters/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: chapters
+    values:
+      layout: chapter
+  - scope:
+      path: ""
+    values:
+      layout: page
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .github
