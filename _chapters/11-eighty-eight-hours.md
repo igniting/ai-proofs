@@ -4,7 +4,7 @@ kicker: "Chapter 10"
 when: "September to October 2026"
 field: "Mathematics"
 ai: "Claude, Codex and an internal OpenAI agent swarm"
-part: "Part Three · The Summit"
+part: "Part Three · The Lineage"
 dek: "A rumour, an email, a phone call on a Sunday, and ten thousand agents."
 how_we_know: |
   Tristan Buckmaster's account is from a signed public statement released on September 8 (cims.nyu.edu/~tristanb/statement.pdf), quoted here directly. OpenAI's account is from its announcement and from statements by Sébastien Bubeck and Sam Altman reported by ABC News (Australia) and TechCrunch. The two sides' accounts of the Sunday calls differ, and both are given. OpenAI's announcement named no outside mathematicians who had verified its proof. On October 6, a preprint by Alexander Bastounis, Fabian Circelli and Anders C. Hansen (arXiv 2610.08144) argued that the Lean formalisation does not correspond to the written proof. Buckmaster's spoken words are quoted from a community transcript of the Numberphile interview, which its poster says was lightly edited for clarity. OpenAI had not given Numberphile an interview when the video was published.
@@ -28,8 +28,6 @@ sources:
 permalink: /chapters/eighty-eight-hours/
 redirect_from:
   - /chapters/10-eighty-eight-hours/
-part_epigraph: "The community needs to have serious and unhurried discussion about where to go from here."
-part_epigraph_by: "Tristan Buckmaster, September 2026"
 ---
 The rumour had travelled a long way. The colleague at Courant had heard it from an analyst in the UK, who had heard it from somewhere further up the chain. Versions linking Alpöge to a solution were going around the technology world too. And Alpöge had received tips that information about the pair's progress had been passed to OpenAI.
 

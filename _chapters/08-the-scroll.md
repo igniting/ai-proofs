@@ -4,7 +4,7 @@ kicker: "Interlude"
 when: "June 2026"
 field: "Archaeology"
 ai: "Neural networks trained to find ink"
-part: "Part Two · The Ridge"
+part: "Part Two · The Teachers"
 dek: "Two thousand years after Vesuvius, someone reads a whole scroll from beginning to end."
 how_we_know: |
   The June 2026 result, the quotes from Brent Seales and Federica Nicolardi, and the identification of Philodemus's *On Gods*, Book 8, are from the European Synchrotron Radiation Facility's announcement (June 25, 2026) and Archaeology magazine (June 29, 2026). The history of the Herculaneum papyri and of the Vesuvius Challenge is from Wikipedia. The work is described in a preprint (arXiv 2606.29085) that had not been peer-reviewed when announced. Seales's press-conference remarks and Nicolardi's words to The Guardian are as quoted by Gizmodo (June 26), which describes the text as 22 columns; ESRF says about 20.

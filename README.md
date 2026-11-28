@@ -1,8 +1,8 @@
 # The Year AI Started Finding Things
 
-True stories of discovery from 2026, and the people who checked.
+True stories from 2026, of teachers, students and the machines between them.
 
-A storybook about discoveries made with AI in 2026: the people who asked, the machines that found, and the people who checked. It is published with GitHub Pages at **https://igniting.github.io/ai-proofs/**.
+A storybook about discoveries made with AI in 2026, organised around teachers and students: the people who handed problems down, the people who picked them up, and the machines that joined in. It is published with GitHub Pages at **https://igniting.github.io/ai-proofs/**.
 
 ## How it's built
 

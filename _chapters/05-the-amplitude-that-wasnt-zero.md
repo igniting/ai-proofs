@@ -1,10 +1,10 @@
 ---
-title: "The Amplitude That Wasn't Zero"
-kicker: "Chapter 4"
+title: "Before the Plane Landed"
+kicker: "Chapter 5"
 when: "February 13, 2026"
 field: "Physics"
 ai: "GPT-5.2 Pro; an internal OpenAI model"
-part: "Part One · The Foothills"
+part: "Part Two · The Teachers"
 dek: "A Harvard physicist who didn't trust chatbots, a former student who left for OpenAI, and a formula that had been stuck for a year."
 how_we_know: |
   The authors checked the formula against two standard tests: the Berends–Giele recursion relation and the soft theorem, and then checked the calculations by hand. The personal accounts come from the Harvard Gazette and from OpenAI's own blog, and the outside physicists' quotes were published on OpenAI's page. Lupsasca works for OpenAI, and accounts of his earlier test differ slightly (one says the model thought for about 18 minutes, another says under 30). When announced, the paper was being submitted for publication and no independent replication had been described. Lupsasca's account of the visit is from the Latent Space podcast transcript (May 5); it says the problem was solved in the week before Strominger arrived, which the Gazette's account does not contradict. The 4 Gravitons blog offers the main outside critique.
@@ -26,6 +26,8 @@ sources:
 permalink: /chapters/the-amplitude-that-wasnt-zero/
 redirect_from:
   - /chapters/04-the-amplitude-that-wasnt-zero/
+part_epigraph: "I myself shall certainly continue to leave such research to others."
+part_epigraph_by: "Donald Knuth, April 2023"
 ---
 
 In June 2025, Alex Lupsasca finished what Lupsasca considered one of the best pieces of work of a young career.

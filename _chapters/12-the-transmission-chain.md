@@ -1,11 +1,11 @@
 ---
-title: "A Severe Misalignment"
+title: "The Transmission Chain"
 kicker: "Chapter 11"
 when: "September to October 2026"
 field: "Mathematics"
 ai: "—"
-part: "Part Three · The Summit"
-dek: "Twenty-five Fields medalists spend a week writing to each other, and then to everyone."
+part: "Part Three · The Lineage"
+dek: "Twenty-five Fields medalists, two of them teachers of this story's students, spend a week writing to each other, and then to everyone."
 how_we_know: |
   The declaration is public at mathandai.org (DOI 10.5281/zenodo.22737750) and on Terence Tao's blog; quotations are taken from it directly. Tao's post lists 25 initial signatories; the mathandai.org page later listed 28 Fields medalists and more than 8,500 endorsers. The October release of papers and the quotes from Tao and Hugo Duminil-Copin about it are as reported by The Conversation; Duminil-Copin's remark was originally made to Le Monde. OpenAI's quasi-Riemann result is from Quanta Magazine (Oct 19); Lichtman's verdict on it is as quoted by Smithsonian Magazine. Hamkins is quoted from Quanta (Apr 13); Kontorovich from The Joy of Why, recorded July 26.
 sources:
@@ -31,8 +31,9 @@ sources:
     url: "https://phys.org/news/2026-11-ai-host-big-math-problems.html"
   - title: "Why the Legendary Erdős Problems Are Falling to AI — Quanta Magazine (Aug 3, 2026)"
     url: "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803"
-permalink: /chapters/a-severe-misalignment/
+permalink: /chapters/the-transmission-chain/
 redirect_from:
+  - /chapters/a-severe-misalignment/
   - /chapters/11-a-severe-misalignment/
 ---
 
@@ -44,7 +45,7 @@ In the first week of September 2026, a few days after the Navier–Stokes fight 
 
 Terence Tao described it afterwards: a declaration that "grew out of discussions between ourselves over the last week." The discussions moved fast, faster than Tao would have liked. "It is unfortunate that we did not have the time to have a more consultative process," Tao wrote, pointing to an earlier, slower effort: the Leiden Declaration of June, which had gathered signatures from thousands of mathematicians over months.
 
-On September 11, the statement went up, at a new website called mathandai.org and on Tao's blog. Its title was "A Severe Misalignment of AI in Mathematics." Its first signatories were twenty-five Fields medalists, spanning almost half a century of the prize: from Pierre Deligne, who won in 1978, to Yu Deng, who won in 2026. Among them were Maryna Viazovska, Peter Scholze, June Huh, Martin Hairer, Maxim Kontsevich, James Maynard and Hugo Duminil-Copin.
+On September 11, the statement went up, at a new website called mathandai.org and on Tao's blog. Its title was "A Severe Misalignment of AI in Mathematics." Its first signatories were twenty-five Fields medalists, spanning almost half a century of the prize: from Pierre Deligne, who won in 1978, to Yu Deng, who won in 2026. Among them were Maryna Viazovska, Peter Scholze, June Huh, Martin Hairer, Maxim Kontsevich and Hugo Duminil-Copin. Among them, too, were two teachers: Manjul Bhargava, who had supervised Levent Alpöge's doctorate at Princeton, and James Maynard, at Oxford, who had supervised Jared Duker Lichtman's doctorate and was the teacher Kevin Barreto hoped one day to study under.
 
 "I am proud to be among the list of 25 initial signatories — all Fields Medallists," Tao wrote.
 

@@ -4,11 +4,17 @@ kicker: "Chapter 8"
 when: "July 2026"
 field: "Mathematics"
 ai: "Claude Fable 5"
-part: "Part Two · The Ridge"
-dek: "During the World Cup final, a mathematician and a model knocked over an 87-year-old conjecture, and announced it in one lowercase post."
+part: "Part Three · The Lineage"
+dek: "Two lines of teachers meet in one student, who knocks over an 87-year-old conjecture during the World Cup final and announces it in one lowercase post."
 how_we_know: |
-  The post, its date and the reactions are from Melissa Lee's article for Monash University (July 23, 2026, republished from The Conversation) and from Smithsonian Magazine (July 27, 2026), which quotes New Scientist, Mashable and Fortune. Sources give both July 19 and July 20 for the post. An independent check in the Isabelle proof assistant, with Lean versions, appeared the same day. How the model found the map has not been made public. Tsimerman's move is reported by BetaKit (July 31) and The Decoder (Aug 8). Alpöge works at Anthropic. Alpöge's background and the time of the post are from Scientific American's profile (Nov 24), which was assembled from interviews with colleagues; Alpöge declined to speak to the press. Tsimerman's Ontario remarks are taken from the video's auto-generated captions. The Joy of Why conversation was recorded on July 26 at the congress in Philadelphia.
+  The post, its date and the reactions are from Melissa Lee's article for Monash University (July 23, 2026, republished from The Conversation) and from Smithsonian Magazine (July 27, 2026), which quotes New Scientist, Mashable and Fortune. Sources give both July 19 and July 20 for the post. An independent check in the Isabelle proof assistant, with Lean versions, appeared the same day. How the model found the map has not been made public. Tsimerman's move is reported by BetaKit (July 31) and The Decoder (Aug 8). Alpöge works at Anthropic. Alpöge's background and the time of the post are from Scientific American's profile (Nov 24), which was assembled from interviews with colleagues; Alpöge declined to speak to the press. Tsimerman's Ontario remarks are taken from the video's auto-generated captions. The Joy of Why conversation was recorded on July 26 at the congress in Philadelphia. The lineages are from Wikipedia (Wiles, Bhargava) and Quanta (Sarnak and Tsimerman). Bhargava's and Tsimerman's words about Alpöge are from Scientific American's profile; Tsimerman's background is from Quanta and Plus Magazine.
 sources:
+  - title: "Andrew Wiles — Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Andrew_Wiles"
+  - title: "Manjul Bhargava — Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Manjul_Bhargava"
+  - title: "The Fields Medals 2026: Jacob Tsimerman — Plus Magazine (July 21, 2026)"
+    url: "https://plus.maths.org/icm-2026-fm-4"
   - title: "Who is Levent Alpöge, the reclusive genius behind AI's math conquest? — Scientific American (Nov 24, 2026)"
     url: "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/"
   - title: "Sometimes being first means seeing the end before anyone else — Quanta Magazine (July 23, 2026)"
@@ -28,7 +34,21 @@ sources:
   - title: "Fields medalist who published a paper on AI-driven human extinction now works for OpenAI — The Decoder (Aug 8, 2026)"
     url: "https://the-decoder.com/fields-medalist-who-published-a-paper-on-ai-driven-human-extinction-now-works-for-openai/"
 permalink: /chapters/hello-there/
+part_epigraph: "AI-conceived ideas would never become fully alive and the crucial human transmission chain between mathematicians would be lost."
+part_epigraph_by: "A Severe Misalignment of AI in Mathematics, September 2026"
 ---
+
+## Two teachers
+
+In the summer of 1993, Andrew Wiles stood up at a conference in Cambridge and announced a proof of Fermat's Last Theorem, a problem that had stood for more than 350 years. Wiles had worked on it for years, largely in secret. A gap turned up in the argument; Wiles repaired it with the help of a former student, Richard Taylor, and the proof was published in 1995. Back at Princeton, one of Wiles's doctoral students was Manjul Bhargava, who went on to win a Fields Medal in 2014.
+
+Bhargava, in turn, supervised the doctorate of Levent Alpöge. Bhargava remembered a student who "was slow to write up the new things he did, in part because he was always thinking about so many things," and "a very kind and caring person."
+
+Before Princeton, at Harvard, Alpöge's undergraduate adviser had been a young number theorist named Jacob Tsimerman, who had been trained at Princeton by Peter Sarnak. Tsimerman wrote of the undergraduate in a recommendation letter: "Often it seemed as if there was no way to proceed. But Levent enjoyed the challenge too much to stop."
+
+After a postdoc at Harvard, Alpöge took a job at Anthropic in 2024, with the title "member of technical staff." According to Scientific American, which assembled a profile of Alpöge from interviews with dozens of friends, mentors and colleagues, Alpöge does not speak to the press.
+
+## A guess from 1884
 
 Picture a machine that takes every point in space and moves it somewhere else, following a formula made only of adding and multiplying. Some machines like that can be run backwards: from where a point ended up, you can always work out where it started. Others can't, because they fold space over and send two different starting points to the same place.
 
@@ -38,9 +58,7 @@ That guess is the Jacobian conjecture. A Czech mathematician, Ludwig Kraus, stat
 
 ## The World Cup final
 
-Levent Alpöge had been, by every account, an unusually intense student. At Harvard, Alpöge's undergraduate adviser was a young number theorist named Jacob Tsimerman, who wrote in a recommendation letter: "Often it seemed as if there was no way to proceed. But Levent enjoyed the challenge too much to stop." A PhD at Princeton under the Fields medalist Manjul Bhargava followed, then a postdoc at Harvard, then, in 2024, a job at Anthropic with the title "member of technical staff." According to Scientific American, which pieced together a profile from dozens of friends and colleagues, Alpöge does not speak to the press.
-
-That summer, Alpöge had been working on the Jacobian conjecture with Anthropic's newest model, Claude Fable 5, released only a few weeks earlier. The question had come from a friend, Akhil Mathew of the University of Chicago.
+In the summer of 2026, Alpöge had been working on the Jacobian conjecture with Anthropic's newest model, Claude Fable 5, released only a few weeks earlier. The question had come from a friend, Akhil Mathew of the University of Chicago.
 
 On July 19, 2026, much of the world was watching the World Cup final. At 10:19 that night, Eastern time, Alpöge posted on X. It was lowercase, a few lines long, and began:
 
@@ -67,6 +85,12 @@ The tone landed too. Melissa Lee, of Monash University, wrote that the result ha
 ## The medal
 
 Four days later, at the International Congress of Mathematicians in Philadelphia, Jacob Tsimerman of the University of Toronto, Alpöge's old undergraduate adviser, was awarded the Fields Medal, for work that included helping to prove the André–Oort conjecture. Tsimerman, 38, was one of the nine authors who had checked OpenAI's unit-distance construction in May, calling it "a really impressive piece of work."
+
+Tsimerman had been born in 1988 in Kazan, in Russia, and moved to Israel at three, where Tsimerman's mother became a high-school mathematics teacher. "You don't have to be a mathematician just because you're good at it," Tsimerman remembered the mother saying. "I didn't really take her seriously." The family moved on to Toronto. Tsimerman won gold at the International Mathematical Olympiad in 2003 and a perfect score in 2004, left high school at sixteen for the University of Toronto, and arrived at Princeton for graduate school in 2006.
+
+There Tsimerman sought out Sarnak, who had a reputation as a skilled mentor. Sarnak handed over a long list of books and papers. After eight months of reading, more and more overwhelmed, Tsimerman went back and pleaded for something concrete. "I said, 'I need a problem. I need a problem to work on because I can't keep reading theory,'" Tsimerman told Quanta. The problem Sarnak gave was in analytic number theory, Tsimerman's least favourite subject. "It took me three years to call Peter by his first name," Tsimerman said. "I wasn't about to say, 'Give me a different problem.'" Tsimerman solved it, and they wrote it up together. "For the first two years I was extremely intimidated and kind of worried. Your first paper seems impossible to write."
+
+After that, the hard problems kept coming. Tsimerman would go away with one for a few months, come back and report getting nowhere, and Sarnak would say, "Great," and hand over another. The point was not to solve them. It was to learn what makes a hard problem hard. "The way you solve a problem is, you have to understand where the difficulties are, and you have to fail and develop an intuition of where the answers are," Sarnak said. "It can be learned, but it's much better learned when you try something, fail, form an intuition, and try again." One of the problems Sarnak eventually pointed Tsimerman towards was the André–Oort conjecture. Years later, with the medal, Tsimerman still described the work the same way: "A day where I tried an idea and failed, I think of as a good day."
 
 "I walked in the IAS woods for a while to work off some residual nervous energy and take it in," Tsimerman told Quanta Magazine, of the day the news came. "It was nice."
 

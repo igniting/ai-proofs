@@ -1,11 +1,11 @@
 ---
-title: "One Prompt"
-kicker: "Chapter 6"
+title: "Four Years and an Afternoon"
+kicker: "Chapter 4"
 when: "April 2026"
 field: "Mathematics"
 ai: "GPT-5.4 Pro"
-part: "Part One · The Foothills"
-dek: "An idle Monday afternoon, a sixty-year-old problem, and the mathematician who had spent years on its neighbours. Plus a customer-service worker who found a second life."
+part: "Part One · The Students"
+dek: "Four years of a young mathematician's life, an idle afternoon with a chatbot, and a customer-service worker who found a second life."
 how_we_know: |
   Price's proof of Erdős Problem 1196 was formally verified in Lean, and Jared Duker Lichtman and Terence Tao reworked it into a shorter human-readable argument. A paper by Barreto, Price, Lichtman, Tao and others followed in May (arXiv 2605.00301). Price's account is from Scientific American (April 24, 2026); Lichtman's history is from Quanta Magazine (2022) and Scientific American; Wouter van Doorn's story is from Quanta Magazine (August 2026).
 sources:
@@ -34,7 +34,7 @@ It was about *primitive sets*: collections of whole numbers in which no number d
 
 "I was immediately fascinated with this question," Lichtman told Quanta Magazine.
 
-Lichtman's adviser at Dartmouth was Carl Pomerance, a number theorist who, by one colleague's account, "came out of retirement" to work with the student. Together they pushed the best known bound down. Then Lichtman went to Oxford for a doctorate, under James Maynard, and the question came too: a "constant companion," in Quanta's phrase, for four years. In February 2022, Lichtman posted a proof that Erdős had been right. Maynard called it "a complete shock." It seemed to come "out of the blue."
+Lichtman's adviser at Dartmouth was Carl Pomerance, a number theorist who, by one colleague's account, "came out of retirement" to work with the student. Together they pushed the best known bound down. Then Lichtman went to Oxford for a doctorate, under James Maynard, the number theorist Kevin Barreto would later hope to study with, and the question came too: a "constant companion," in Quanta's phrase, for four years. In February 2022, Lichtman posted a proof that Erdős had been right. Maynard called it "a complete shock." It seemed to come "out of the blue."
 
 There was a related question that Lichtman didn't solve. Erdős had also noticed that a primitive set's score drops when all its numbers are large, and guessed something subtler: as the numbers grow without limit, the best possible score should settle at exactly 1. Lichtman tried that one too, and, as Scientific American later put it, got stuck like everyone else before.
 
@@ -78,7 +78,7 @@ Van Doorn works in customer-service support, and nearly finished a master's degr
 
 In October 2025, van Doorn left the first comment on Erdős Problem 1102, and in early November posted real progress on it, made without any AI at all. A commenter challenged the argument. It was Terence Tao. Van Doorn explained, and Tao came back: "I see how your argument works now. Nice!"
 
-After that, van Doorn became one of the busiest people on the site. Strangers started getting in touch with messages that began, roughly: "I have this idea. Do you want to join me thinking about this?"
+After that, van Doorn became one of the busiest people on the site. Strangers started getting in touch, asking van Doorn to think about problems with them.
 
 "Tom probably never really realized this," van Doorn told Quanta, meaning Thomas Bloom, who built the site, "but for me it's honestly changed my life. This entire collaboration would not have been possible without Tom's website and the comments section there."
 

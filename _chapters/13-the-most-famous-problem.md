@@ -4,10 +4,10 @@ kicker: "Chapter 12"
 when: "October to November 2026"
 field: "Mathematics"
 ai: "Claude"
-part: "Part Three · The Summit"
+part: "Part Three · The Lineage"
 dek: "Six weeks, a four-page note, a twelve-year proof rushed out the same day, and a certificate."
 how_we_know: |
-  Alpöge's words are quoted from the note posted at alpo.ge on November 20, including its timeline. Alpöge's November 23 remark that the "250,000 pages" line was a joke is as reported by Techno-Science (Nov 27). Alessandro Masullo's proof and acknowledgements, and the quotes from Maksym Radziwiłł and Alex Kontorovich, are from Smithsonian Magazine (Nov 24). The certification is the Lean FRO and Mathlib Initiative's joint statement of November 21. The independent replays and the November 25 rewrite are documented on Michael Rubinstein's verification page. Reactions from Maynard and Conrad are from The New York Times, as reported by The Next Web. No paper has been peer-reviewed, and no complete human-readable proof exists. Alpöge and Sernau work at Anthropic, and this book was drafted with Claude, an Anthropic model. The IPO detail is Scientific American's reporting; Anthropic has not commented on it. Alpöge's November 23 post is as embedded by Interesting Engineering. Calegari is quoted from the blog post itself.
+  Alpöge's words are quoted from the note posted at alpo.ge on November 20, including its timeline, its account of the Sunday-night message and its acknowledgements. Alpöge's November 23 remark that the "250,000 pages" line was a joke is as reported by Techno-Science (Nov 27). Alessandro Masullo's proof and acknowledgements, and the quotes from Maksym Radziwiłł and Alex Kontorovich, are from Smithsonian Magazine (Nov 24). The certification is the Lean FRO and Mathlib Initiative's joint statement of November 21. The independent replays and the November 25 rewrite are documented on Michael Rubinstein's verification page. Reactions from Maynard and Conrad are from The New York Times, as reported by The Next Web. No paper has been peer-reviewed, and no complete human-readable proof exists. Alpöge and Sernau work at Anthropic, and this book was drafted with Claude, an Anthropic model. The IPO detail is Scientific American's reporting; Anthropic has not commented on it. Alpöge's November 23 post is as embedded by Interesting Engineering. Calegari is quoted from the blog post itself.
 sources:
   - title: "Who is Levent Alpöge, the reclusive genius behind AI's math conquest? — Scientific American (Nov 24, 2026)"
     url: "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/"
@@ -46,6 +46,8 @@ By the autumn of 2026, both of the big AI labs had been circling it. In August, 
 
 The first entry in Levent Alpöge's timeline is dated October 6, 2026.
 
+The problem itself had been there much longer. "This problem has been the sacred object in mathematics for me since my childhood," Alpöge wrote. "It was my secret in my student days that my plans were for this problem in decades." As a student, Alpöge had tried to learn every tool that might be needed when the time came.
+
 Alpöge had a plan of attack: two quite different ideas that worked together in a simplified "toy" setting, one of them, in Alpöge's words, "already new and shocking." The job was to find the real-world version of that toy. "I guided us to the right situation analogous to that toy setting," Alpöge wrote, "and then Claude began to leave me in awe."
 
 The work ran through October and into November, through areas of mathematics Alpöge admitted were outside Alpöge's own mastery. "Claude and I have had a great time together with such breadth in recent months," Alpöge wrote, "but this time Claude far outpaced me near the finish line. No, Claude flew, and danced, and sparkled near that finish line."
@@ -56,7 +58,9 @@ The last entry in the timeline is dated November 16. It reads: "GRH."
 
 ## The note
 
-"This all happened for me late Sunday night," Alpöge wrote, "and I messaged Dario." There was, the note said, "a constraint to respect." Scientific American later reported what it was: Amodei had asked Alpöge to wait until after Anthropic's stock-market debut that Friday. Then, about the days that followed: "The precise timing is horrible. If I could have, I'd have finished this all much earlier. Hell, strictly before this age would have sure been nice." Alpöge knew how it would look and said so: "There is an obvious cynical view, to do with the timing, but it is false."
+"The precise timing is horrible," Alpöge wrote. "If I could have, I'd have finished this all much earlier. Hell, strictly before this age would have sure been nice."
+
+It had all come together late on a Sunday night. Alpöge messaged Dario Amodei, Anthropic's chief executive: "Hypothetically, if I were to have . . ." There was, the note said, "a constraint to respect." Scientific American later reported what it was: Amodei had asked Alpöge to wait until after Anthropic's stock-market debut that Friday. Alpöge "did ask about progressively more bizarre ideas." The impatience, the note insisted, was Alpöge's alone: "I am clearly unilaterally responsible for feeling I just could not live if I waited even longer." And Alpöge knew how it would look: "There is an obvious cynical view, to do with the timing, but it is false."
 
 On Friday, November 20, the note went up. It is four pages long, and it begins quietly.
 
@@ -71,6 +75,8 @@ The method, Alpöge wrote, also proved the Generalized Riemann Hypothesis, a bro
 There was no ordinary paper. The proof existed only as Lean code, about 17 million lines of it, split into fourteen downloadable files. Rather than post "some massive unreadable travesty of 'slop,'" Alpöge presented only the Lean. A footnote claimed a written version had "hit 250,000+ pages." Three days later, Alpöge posted a list on X headed "Stupid things I did." The first: "250,000+ pages was a joke guys!, I find big number extremely hilarious."
 
 That left Alpöge, in Alpöge's own words, "presenting the world with a complete argument before having mastered a massive neighbourhood around its mathematics." The note promised to fix that: "I intend to do my best to understand and impart understanding of this argument and its certain simplifications, to speak about it, to write it properly."
+
+Then came the thanks. "I have a lot of people I want to praise, and I will do a proper job in a proper writeup," Alpöge wrote. Among the names were Manjul Bhargava; Peter Sarnak; Maksym Radziwiłł of New York University; Jarred Sumner, who had asked Claude to "take a real stab" at the problem in the summer; and "my miraculous colleagues." Then: "I want them to be proud." The people at OpenAI got a line too: "I have benefited from the good taste of the people at OpenAI involved with various mathematical results, so I am quite happy to praise them too."
 
 ## The same Friday
 
@@ -98,7 +104,7 @@ On November 25, Luke Sernau and colleagues at Anthropic, working with Claude, po
 
 What nobody had was an explanation.
 
-"What Alpöge did is that he produced a formal proof that he does not understand," said Maksym Radziwiłł of New York University. "This certifies the statement as correct, but does not explain to us why it is correct." And: "The hope was always that a proof of the Riemann hypothesis would come with new ideas that apply far beyond it, and right now nobody knows what those ideas are."
+"What Alpöge did is that he produced a formal proof that he does not understand," said Radziwiłł, one of the names in the note's thanks. "This certifies the statement as correct, but does not explain to us why it is correct." And: "The hope was always that a proof of the Riemann hypothesis would come with new ideas that apply far beyond it, and right now nobody knows what those ideas are."
 
 Terence Tao wrote that understanding the proof would take time.
 

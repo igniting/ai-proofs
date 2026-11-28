@@ -4,7 +4,7 @@ kicker: "Chapter 7"
 when: "May to June 2026"
 field: "Mathematics"
 ai: "An internal OpenAI model"
-part: "Part Two · The Ridge"
+part: "Part Two · The Teachers"
 dek: "An eighty-year-old guess about dots on paper falls to an AI, and mathematicians call it beautiful, and worry."
 how_we_know: |
   Nine mathematicians, including Noga Alon, Tim Gowers and Melanie Matchett Wood, published "a short, digested, human-verified version" of the AI's construction the same day (arXiv 2605.20695). Humans built on it within weeks. The companion paper notes the proof was "expositionally refined through human interactions with Codex." Reactions are from the companion paper, Science News (June 8, 2026), IFLScience (July 15, 2026) and Quanta Magazine; the "50 percent of trials" figure is Science News's paraphrase of OpenAI, which has not released the underlying data. Tsimerman's May post on X is as quoted by Quanta Magazine.
@@ -26,8 +26,6 @@ sources:
 permalink: /chapters/the-grid-was-not-the-best/
 redirect_from:
   - /chapters/09-the-grid-was-not-the-best/
-part_epigraph: "One can check out that it's correct, but it would be nice to be able to tell a story."
-part_epigraph_by: "Akhil Mathew, July 2026"
 ---
 
 In 1946, Paul Erdős asked a question simple enough to explain to a child.

@@ -4,7 +4,7 @@ kicker: "Chapter 9"
 when: "August 2026"
 field: "Mathematics"
 ai: "Claude, Codex and OpenAI's Astra"
-part: "Part Two · The Ridge"
+part: "Part Three · The Lineage"
 dek: "A month in which a website kept count, an engineer told a model to believe in itself, and two mathematicians stopped sleeping."
 how_we_know: |
   The Erdős counts and Alon's comments are from Quanta Magazine (Aug 3, 2026). The zeta-zero result is from Anthropic's research post (Aug 10, updated Aug 13), which names the outside experts who examined it. Buckmaster's account of the August breakthrough is from Buckmaster's own signed statement of September 8, quoted directly. Astra's results are from OpenAI's announcement as reported by Quanta. Alpöge and Sumner work at Anthropic. Buckmaster's spoken words are quoted from a community transcript of the Numberphile interview, which its poster says was lightly edited for clarity.

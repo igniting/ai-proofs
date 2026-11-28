@@ -1,16 +1,14 @@
 ---
 title: "Christmas Morning"
 kicker: "Chapter 1"
-when: "1913 to December 25, 2025"
+when: "2023 to December 25, 2025"
 field: "Mathematics"
 ai: "An unnamed LLM"
-part: "Part One · The Foothills"
-dek: "A wandering mathematician's thousand unsolved problems, a website built for one person, and a celebration that lasted a few hours."
+part: "Part One · The Students"
+dek: "A website built for one person, an undergraduate who had failed first-year exams, and a celebration that lasted a few hours."
 how_we_know: |
-  Erdős's life is drawn from Wikipedia and Quanta Magazine. Bloom's account of building the site, Barreto's Christmas post and the 1977 paper that answered it are from Quanta Magazine's reporting (August 2026). Kevin Weil's October 2025 post and its deletion are from The New York Times (January 2026). Barreto's background is from an interview with Varsity, the Cambridge student newspaper (February 2026).
+  Bloom's account of building the site, Barreto's Christmas post and the 1977 paper that answered it are from Quanta Magazine's reporting (August 2026). Kevin Weil's October 2025 post and its deletion are from The New York Times (January 2026). Barreto's background is from an interview with Varsity, the Cambridge student newspaper (February 2026).
 sources:
-  - title: "Paul Erdős — Wikipedia"
-    url: "https://en.wikipedia.org/wiki/Paul_Erd%C5%91s"
   - title: "Why the Legendary Erdős Problems Are Falling to AI — Quanta Magazine (Aug 3, 2026)"
     url: "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/"
   - title: "AI technology has solved something not even the smartest humans can — an 'Erdős problem' — The New York Times, via The Nightly (Jan 2026)"
@@ -22,23 +20,13 @@ sources:
 permalink: /chapters/christmas-morning/
 redirect_from:
   - /chapters/00-christmas-morning/
-part_epigraph: "I myself shall certainly continue to leave such research to others."
-part_epigraph_by: "Donald Knuth, April 2023"
+part_epigraph: "The first time a student answers a question, it's exciting for a different reason, because they've learned how to think."
+part_epigraph_by: "Alex Kontorovich, July 2026"
 ---
-
-## The problem-poser
-
-Paul Erdős was born in Budapest on 26 March 1913. Two older sisters had died of scarlet fever a few days before the birth, and Erdős grew up the only surviving child of two mathematics teachers, learning to read from the maths books left lying around the house. By the age of five, Erdős could work out in a flash how many seconds a person had been alive.
-
-The child grew up into one of the strangest and most loved figures in twentieth-century science. For most of an adult life, Erdős had no home and no job in the ordinary sense, travelling from one mathematician's house to the next with everything in a suitcase, famously arriving at the door with the words "my brain is open," working for days on end, then moving on. Erdős wrote around 1,500 papers with more than 500 collaborators. Mathematicians still measure their distance from that life: write a paper with Erdős and your Erdős number is 1; with one of Erdős's co-authors, it's 2.
-
-Erdős also gave problems away. Everywhere Erdős went, questions were left behind: some easy, some that would take decades, some still unsolved. Often they came with a cash prize, from $25 for a modest puzzle to thousands of dollars for a hard one. A colleague called Erdős "the absolute monarch of problem posers." In 1985, at the University of Adelaide, Erdős met a ten-year-old named Terence Tao.
-
-Erdős died in Warsaw in September 1996, at a mathematics conference, aged 83, leaving behind more than a thousand open problems scattered across papers, talks and letters.
 
 ## A website for one
 
-In early 2023, a young British mathematician named Thomas Bloom started gathering Erdős's problems into a list, mostly for personal use. "I thought it would be easier if I could access it wherever I was," Bloom said later. It seemed sensible to "make a website, kind of with the expectation that maybe nobody would use it."
+Nearly thirty years later, in early 2023, a young British mathematician named Thomas Bloom started gathering Erdős's problems into a list, mostly for personal use. "I thought it would be easier if I could access it wherever I was," Bloom said later. It seemed sensible to "make a website, kind of with the expectation that maybe nobody would use it."
 
 Bloom had ChatGPT write the website's code. The site, erdosproblems.com, started with a couple of hundred problems. Bloom kept adding more, and kept making judgement calls about the ones Erdős had stated vaguely. By August 2025 it held about a thousand, and Bloom added a comment section, again with ChatGPT's help, so people could discuss them.
 
@@ -56,11 +44,11 @@ Bloom took the useful part seriously. One of the papers the model turned up was 
 
 ## The undergraduate
 
-Kevin Barreto was a Cambridge undergraduate who had wanted to be a mathematician since the age of thirteen. Barreto came from a working-class immigrant family and was the first in it to go to university. There had been no maths olympiads, and a rejection from Trinity College before a place came through elsewhere. The first year at Cambridge had gone badly: Barreto struggled with mental health and failed the exams, took a year out, and came back to start again.
+Kevin Barreto was a Cambridge undergraduate who had wanted to be a mathematician since the age of thirteen. Barreto came from a working-class immigrant family and was the first in it to go to university. There had been no maths olympiads, and a rejection from Trinity College before a place came through elsewhere. Barreto's hope was to do a PhD one day with James Maynard, an Oxford number theorist and Fields medalist. The first year at Cambridge had gone badly: Barreto struggled with mental health and failed the exams, took a year out, and came back to start again.
 
 In November 2025, Barreto read that an AI startup called Harmonic had made partial progress on an Erdős problem, and had a thought: "maybe there's some low-hanging-fruit problems that would be within reach of an undergrad."
 
-In early December, Barreto solved one, without AI. Terence Tao, by then a towering figure in mathematics and a regular on Bloom's site, congratulated the student. Barreto was, by Barreto's own account, "actually rather nonchalant" about it. "When one is entirely confident in their proof," Barreto said later, "no congratulations are needed; the mathematics speaks for itself."
+In early December, Barreto solved one, without AI. Terence Tao, the ten-year-old from Adelaide, now one of the most active voices on Bloom's site, congratulated the student. Barreto was, by Barreto's own account, "actually rather nonchalant" about it. "When one is entirely confident in their proof," Barreto said later, "no congratulations are needed; the mathematics speaks for itself."
 
 ## Christmas morning
 
