@@ -1,10 +1,10 @@
 ---
 title: "A Bug From 1998"
-kicker: "Chapter 6"
+kicker: "Interlude"
 when: "April 7, 2026"
 field: "Computer security"
 ai: "Claude Mythos Preview"
-part: "Part Two · Spring and Summer"
+part: "Part One · The Foothills"
 dek: "A model went looking for security holes and found ones that had survived decades of expert review. The people on the other end were not all impressed."
 how_we_know: |
   The OpenBSD bug was fixed in a public OpenBSD patch (7.8 errata 025), and the FreeBSD flaw has a public CVE (CVE-2026-4747). The total number of vulnerabilities, the costs and the triage figures are Anthropic's own account. Heise questioned how dramatic the OpenBSD bug really was. Forum reactions are quoted from public FreeBSD forum posts, identified by username. Most findings had not been disclosed when the report went out, by design.
@@ -21,6 +21,9 @@ sources:
     url: "https://www.timeslive.co.za/news/sci-tech/2026-05-08-toby-shapshak-anthropics-mythos-breaks-the-cybersecurity-myth/"
   - title: "Glasswing and the AI vulnerability patching deficit — Cloud Security Alliance research note (PDF, June 2026)"
     url: "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/06/CSA_research_note_glasswing_ai_vuln_patching_deficit_20260608-csa-styled.pdf"
+permalink: /chapters/a-bug-from-1998/
+redirect_from:
+  - /chapters/06-a-bug-from-1998/
 ---
 
 OpenBSD is an operating system built by a small community of volunteers who care, almost to the point of obsession, about security. For decades its developers have combed through their own code line by line, hunting for mistakes before attackers can find them. They have a famous boast to show for it: in roughly thirty years, only two remote holes in the default install.

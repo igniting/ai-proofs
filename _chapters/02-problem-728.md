@@ -1,10 +1,10 @@
 ---
 title: "Problem 728"
-kicker: "Chapter 1"
+kicker: "Chapter 2"
 when: "January 2026"
 field: "Mathematics"
 ai: "GPT-5.2 Pro; Harmonic's Aristotle (Lean)"
-part: "Part One · Winter"
+part: "Part One · The Foothills"
 dek: "Two young amateurs who met on Discord learned to coax a chatbot, check its work, and look in the library first. In January, it paid off."
 how_we_know: |
   The proof was translated into Lean, a language in which a computer checks every logical step, using Harmonic's Aristotle system, and written up on arXiv (2601.07421). People on erdosproblems.com searched the literature and found no earlier solution. Varsity noted that the proof used "arguments similar to earlier work." The account of Barreto and Price's methods is from Quanta Magazine and Varsity; Tao's and Bloom's comments are from The New York Times and TechCrunch (January 2026).
@@ -19,6 +19,9 @@ sources:
     url: "https://thenightly.com.au/society/technology/the-new-york-times-ai-technology-has-solved-something-not-even-the-smartest-humans-can-an-erdos-problem-c-21319453"
   - title: "AI models are starting to crack high-level math problems — TechCrunch (Jan 14, 2026)"
     url: "https://techcrunch.com/2026/01/14/ai-models-are-starting-to-crack-high-level-math-problems/"
+permalink: /chapters/problem-728/
+redirect_from:
+  - /chapters/01-problem-728/
 ---
 
 Kevin Barreto and Liam Price met on an AI Discord server in the summer of 2025. Both were in their early twenties. Barreto was a Cambridge undergraduate who had wanted to be a mathematician since childhood. Price had studied some mathematics and left college before finishing. They worked together online.
@@ -66,3 +69,5 @@ Barreto still thought the biggest problems, the ones with Erdős's largest prize
 What had changed was what kind of mathematician Barreto wanted to be. Cambridge's exams had never suited Barreto, who was "not very good at thinking of ideas on the spot," and found the atmosphere "far too competitive." The Erdős problems had offered something else.
 
 "It got to a point," Barreto said, "where I felt like I could make a bigger contribution to maths by trying to make a machine that can do what I can't."
+
+In February, eleven mathematicians posted ten questions from their own unpublished work, and locked the answers away.

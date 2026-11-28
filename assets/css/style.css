@@ -163,6 +163,37 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18e
   text-wrap: balance;
 }
 
+/* Part openers */
+
+.part-opener {
+  margin: 5rem 0 0;
+  padding-bottom: 3rem;
+  border-bottom: 0.5px solid var(--rule);
+  text-align: center;
+}
+.part-name {
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  font-size: 1.15rem;
+  margin: 0 0 2rem;
+}
+.epigraph {
+  margin: 0 auto;
+  max-width: 24rem;
+  font-style: italic;
+  font-size: 0.95rem;
+  text-align: left;
+}
+.epigraph p { margin: 0; }
+.epigraph footer {
+  margin-top: 0.6rem;
+  text-align: right;
+  font-style: normal;
+  font-size: 0.85rem;
+  color: var(--soft);
+}
+.epigraph footer::before { content: "— "; }
+
 /* Running text */
 
 .prose p {

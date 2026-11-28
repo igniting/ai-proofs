@@ -1,10 +1,10 @@
 ---
 title: "One Prompt"
-kicker: "Chapter 8"
+kicker: "Chapter 6"
 when: "April 2026"
 field: "Mathematics"
 ai: "GPT-5.4 Pro"
-part: "Part Two · Spring and Summer"
+part: "Part One · The Foothills"
 dek: "An idle Monday afternoon, a sixty-year-old problem, and the mathematician who had spent years on its neighbours. Plus a customer-service worker who found a second life."
 how_we_know: |
   Price's proof of Erdős Problem 1196 was formally verified in Lean, and Jared Duker Lichtman and Terence Tao reworked it into a shorter human-readable argument. A paper by Barreto, Price, Lichtman, Tao and others followed in May (arXiv 2605.00301). Price's account is from Scientific American (April 24, 2026); Lichtman's history is from Quanta Magazine (2022) and Scientific American; Wouter van Doorn's story is from Quanta Magazine (August 2026).
@@ -21,6 +21,9 @@ sources:
     url: "https://arxiv.org/abs/2605.00301"
   - title: "Paul Erdős — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Paul_Erd%C5%91s"
+permalink: /chapters/one-prompt/
+redirect_from:
+  - /chapters/08-one-prompt/
 ---
 
 ## A student and a question

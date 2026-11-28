@@ -1,10 +1,10 @@
 ---
 title: "Two and a Half Days"
-kicker: "Chapter 2"
+kicker: "Appendix A"
 when: "January 27, 2026"
 field: "Astronomy"
 ai: "AnomalyMatch, ESA's own neural network"
-part: "Part One · Winter"
+part: "Also in 2026"
 dek: "Thirty-five years of Hubble pictures, a neural network trained to notice the strange, and two astronomers who looked at every one of its favourites."
 how_we_know: |
   The study was peer-reviewed and published in *Astronomy & Astrophysics* (O'Ryan & Gómez, A&A 704, A227). The network only ranked candidates; the two researchers inspected the top-ranked ones themselves. ESA's release gives the total both as "nearly 1400" and "more than 1300" true anomalies: the network's shortlist held nearly 1,400 objects, and about 1,300 of them survived human review. The category counts (417 mergers, 86 lens candidates, 35 jellyfish galaxies) are as reported by Universe Today from the paper.
@@ -21,6 +21,9 @@ sources:
     url: "https://arxiv.org/abs/2505.03508"
   - title: "Hanny's Voorwerp — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Hanny%27s_Voorwerp"
+permalink: /chapters/two-and-a-half-days/
+redirect_from:
+  - /chapters/02-two-and-a-half-days/
 ---
 
 The Hubble Space Telescope went up on 24 April 1990, folded into the cargo bay of the space shuttle *Discovery*. In the thirty-five years since, it has taken pictures for thousands of astronomers, each with a question of their own. How far away is this galaxy? How old is that cluster of stars? What is this exploding star doing? When the question is answered, the picture goes into the archive.

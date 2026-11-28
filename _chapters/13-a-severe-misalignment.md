@@ -4,11 +4,15 @@ kicker: "Chapter 11"
 when: "September to October 2026"
 field: "Mathematics"
 ai: "—"
-part: "Part Three · Autumn"
+part: "Part Three · The Summit"
 dek: "Twenty-five Fields medalists spend a week writing to each other, and then to everyone."
 how_we_know: |
-  The declaration is public at mathandai.org (DOI 10.5281/zenodo.22737750) and on Terence Tao's blog; quotations are taken from it directly. Tao's post lists 25 initial signatories; the mathandai.org page later listed 28 Fields medalists and more than 8,500 endorsers. The October release of papers and the quotes from Tao and Hugo Duminil-Copin about it are as reported by The Conversation; Duminil-Copin's remark was originally made to Le Monde.
+  The declaration is public at mathandai.org (DOI 10.5281/zenodo.22737750) and on Terence Tao's blog; quotations are taken from it directly. Tao's post lists 25 initial signatories; the mathandai.org page later listed 28 Fields medalists and more than 8,500 endorsers. The October release of papers and the quotes from Tao and Hugo Duminil-Copin about it are as reported by The Conversation; Duminil-Copin's remark was originally made to Le Monde. OpenAI's quasi-Riemann result is from Quanta Magazine (Oct 19); Lichtman's verdict on it is as quoted by Smithsonian Magazine.
 sources:
+  - title: "AI Proved the Quasi-Riemann Hypothesis. What Happens Now? — Quanta Magazine (Oct 19, 2026)"
+    url: "https://quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019"
+  - title: "A.I. cracked the Riemann hypothesis… The proof is 17 million lines long — Smithsonian Magazine (Nov 24, 2026)"
+    url: "https://www.smithsonianmag.com/innovation/ai-cracked-the-riemann-hypothesis-the-most-famous-unsolved-math-problem-the-proof-is-17-million-lines-long-180989939/"
   - title: "A Severe Misalignment of AI in Mathematics — mathandai.org"
     url: "https://mathandai.org/"
   - title: "A severe misalignment of AI in mathematics — Terence Tao's blog (Sep 11, 2026)"
@@ -21,6 +25,9 @@ sources:
     url: "https://phys.org/news/2026-11-ai-host-big-math-problems.html"
   - title: "Why the Legendary Erdős Problems Are Falling to AI — Quanta Magazine (Aug 3, 2026)"
     url: "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803"
+permalink: /chapters/a-severe-misalignment/
+redirect_from:
+  - /chapters/11-a-severe-misalignment/
 ---
 
 The Fields Medal is given every four years to at most four mathematicians under forty. It's the closest thing mathematics has to a Nobel Prize. There are only a few dozen living medalists, and they are not, as a group, given to joint public statements.
@@ -53,6 +60,8 @@ Within weeks, more than eight thousand people had signed on.
 
 In October, OpenAI released more than seven hundred papers at once, claiming solutions, proofs or counterexamples for 372 open problems. The Conversation called it the October "OpenAI dump."
 
+Not all of it was easy to wave away. Among the results was a proof of what OpenAI called a quasi-Riemann hypothesis: a weaker cousin of Riemann's famous guess, showing that none of the important zeros can lie beyond a fixed line seven-eighths of the way across. It had been a long-standing open problem in its own right. Jared Duker Lichtman, the Stanford mathematician who had called an AI proof "a Book Proof" in the spring, called this one "the most significant AI-for-math achievement so far, by quite a margin." When this book was written, it had not yet been independently confirmed.
+
 Hugo Duminil-Copin, one of the signatories, works in probability and statistical physics, close to some of the problems in the release. Duminil-Copin told Le Monde it had "annihilated my field of research."
 
 Tao, as quoted in The Conversation, reached for an image. The AI companies, Tao said, were "dumping carcasses of raw meat onto our table and saying 'here you go, I solved your food problem.'"
@@ -65,6 +74,4 @@ Thomas Bloom had seen it coming from the other end. Bloom had built erdosproblem
 
 Earlier in the year, when a model had found an old German paper Bloom would never have found alone, Bloom had called the tools "surprising and useful." Both things were still true in the autumn.
 
-So was the other side of it. Wouter van Doorn, the customer-service worker whose life had been changed by the comment section on Bloom's site, was still there, still posting, still thinking about numbers. Kevin Barreto, who had started the craze from a Cambridge bedroom, had told an interviewer months earlier: "I'm not cracked." Anyone interested in these problems, Barreto said, could have done it.
-
-The declaration's final words were about who decides. In September 2026, a few hundred of the world's best mathematicians had decided, at least, to say something.
+So was the other side of it. Wouter van Doorn, the customer-service worker whose life had been changed by the comment section on Bloom's site, was still there, still posting, still thinking about numbers. Kevin Barreto, who had helped start the craze, had told an interviewer months earlier: "I'm not cracked." Anyone interested in these problems, Barreto said, could have done it.

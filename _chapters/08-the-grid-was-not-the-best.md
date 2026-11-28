@@ -1,13 +1,13 @@
 ---
 title: "The Grid Was Not the Best"
-kicker: "Chapter 9"
-when: "May to August 2026"
+kicker: "Chapter 7"
+when: "May to June 2026"
 field: "Mathematics"
 ai: "An internal OpenAI model"
-part: "Part Two · Spring and Summer"
-dek: "An eighty-year-old guess about dots on paper falls to an AI, the experts call it beautiful, and a Fields medalist leaves for OpenAI."
+part: "Part Two · The Ridge"
+dek: "An eighty-year-old guess about dots on paper falls to an AI, and mathematicians call it beautiful, and worry."
 how_we_know: |
-  Nine mathematicians, including Noga Alon, Tim Gowers and Melanie Matchett Wood, published "a short, digested, human-verified version" of the AI's construction the same day (arXiv 2605.20695). Humans built on it within weeks. The companion paper notes the proof was "expositionally refined through human interactions with Codex." Reactions are from the companion paper, Science News (June 8, 2026), IFLScience (July 15, 2026) and Quanta Magazine; the "50 percent of trials" figure is Science News's paraphrase of OpenAI, which has not released the underlying data. Tsimerman's move is reported by BetaKit, The Decoder and Quanta.
+  Nine mathematicians, including Noga Alon, Tim Gowers and Melanie Matchett Wood, published "a short, digested, human-verified version" of the AI's construction the same day (arXiv 2605.20695). Humans built on it within weeks. The companion paper notes the proof was "expositionally refined through human interactions with Codex." Reactions are from the companion paper, Science News (June 8, 2026), IFLScience (July 15, 2026) and Quanta Magazine; the "50 percent of trials" figure is Science News's paraphrase of OpenAI, which has not released the underlying data.
 sources:
   - title: "An OpenAI model disproves a central conjecture in discrete geometry — OpenAI (May 20, 2026)"
     url: "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"
@@ -19,10 +19,11 @@ sources:
     url: "https://www.iflscience.com/ai-solved-a-math-problem-that-had-stumped-the-world-for-80-years-not-everyone-is-happy-about-that-84102"
   - title: "Why the Legendary Erdős Problems Are Falling to AI — Quanta Magazine (Aug 3, 2026)"
     url: "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/"
-  - title: "U of T professor Jacob Tsimerman, who won math's highest prize, to join OpenAI — BetaKit (July 31, 2026)"
-    url: "https://betakit.com/u-of-t-professor-jacob-tsimerman-who-won-maths-highest-prize-to-join-openai/"
-  - title: "Fields medalist who published a paper on AI-driven human extinction now works for OpenAI — The Decoder (Aug 8, 2026)"
-    url: "https://the-decoder.com/fields-medalist-who-published-a-paper-on-ai-driven-human-extinction-now-works-for-openai/"
+permalink: /chapters/the-grid-was-not-the-best/
+redirect_from:
+  - /chapters/09-the-grid-was-not-the-best/
+part_epigraph: "One can check out that it's correct, but it would be nice to be able to tell a story."
+part_epigraph_by: "Akhil Mathew, July 2026"
 ---
 
 In 1946, Paul Erdős asked a question simple enough to explain to a child.
@@ -66,17 +67,3 @@ Bloom worried about something more practical: the people posting hundreds of pag
 On June 2, a statement called the Leiden Declaration on Artificial Intelligence and Mathematics was posted online, warning that uncritical adoption of AI could threaten the values that make mathematics work: clarity, transparency, careful evaluation, autonomy. Within a few days it had more than 1,500 signatures. By mid-July it had more than 3,000.
 
 Meanwhile the mathematics kept moving. The AI's proof had shown that *some* gain over the grid was possible without saying how big, and Sawin quickly made it explicit. Bloom and three colleagues used related techniques to disprove a version of another famous guess, the sum-product conjecture. Within weeks, people were building on the machine's idea.
-
-## Summer
-
-In July, at the International Congress of Mathematicians, Jacob Tsimerman won the Fields Medal, the highest honour in mathematics, for work that included helping prove the André–Oort conjecture. Tsimerman, 38, a professor at the University of Toronto, was only the second Canadian ever to win it.
-
-At the press conference afterwards, Tsimerman announced a move to OpenAI, to work on AI safety. The year before, Tsimerman had co-written a paper about what it called potential "omnicidal" futures, Tsimerman's word, in which AI could lead to the deaths of most or all of humanity. The best place to work on that problem, Tsimerman had concluded, was inside a lab building the machines. Reports said Tsimerman was convinced AI would soon outdo human mathematicians at research.
-
-"It's like hiring Lionel Messi as project manager," the machine-learning professor Luca Ambrogioni wrote on X. Peter Woit, a mathematician at Columbia, saw something more unsettling: "if you're the competitive sort … it's not just that AI agents may beat you, it's that the game is now being played very differently."
-
-On August 1, OpenAI said a model called Astra had reached ten new results, including solutions to three more Erdős problems. By early August, Bloom's site listed 565 Erdős problems solved and 652 still open.
-
-Noga Alon had solved a few dozen Erdős problems over a long career. By the summer, Alon had stopped.
-
-"Once AI started to solve them," Alon told Quanta, "there is no point anymore."

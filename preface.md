@@ -2,12 +2,12 @@
 title: "Preface"
 permalink: /preface/
 dek: "A note before the first chapter."
-next_url: /chapters/00-christmas-morning/
-next_title: "Christmas Morning"
+next_url: /chapters/sunday-night/
+next_title: "Sunday Night"
 ---
 
-On Christmas morning 2025, a Cambridge undergraduate thought a chatbot had solved a problem nobody had solved before. It hadn't. By February, Donald Knuth had opened a note with "Shock! Shock!" By spring, a 23-year-old had solved a sixty-year-old problem on an idle afternoon, without knowing which problem it was. By September, twenty-five Fields medalists had signed a warning. And in November, a mathematician who had dreamed of the Riemann Hypothesis since childhood wrote: "I believe I have, working with Claude, discovered a proof."
+In the space of a year, problems that had taken mathematicians decades started falling in hours. A sixty-year-old question was answered on an idle afternoon by someone who didn't know which question it was. An eighty-seven-year-old conjecture fell during a World Cup final. A two-thousand-year-old scroll was read without being opened. And the most famous problem in mathematics was claimed, checked by machines and certified, before anyone could say why the answer was true.
 
-These are their stories, and the stories of the people around them, told as far as possible in their own words.
+This book follows the people who lived through that year, from an undergraduate's false alarm on Christmas morning 2025 to the end of November 2026: the ones who asked the questions, the ones who checked the answers, and the ones who argued about what it all meant. It is told as far as possible in their own words. Nothing in it is invented. Every quotation can be traced to a source listed in the Notes at the back.
 
-Nothing here is invented. Every quotation can be traced to a source listed in the Notes at the back of the book. Where a story is still unfolding, it is told as it stood at the end of November 2026.
+One thing the reader should know at the start. This book was drafted with the help of Claude, an AI model made by Anthropic. Anthropic's models, and mathematicians who work there, are at the centre of several of these stories, including the last. OpenAI's models are at the centre of several others. Every company's announcements are reported here as claims, their critics are given room, and the Notes say who checked what, and how.

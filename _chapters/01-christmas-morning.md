@@ -1,10 +1,10 @@
 ---
 title: "Christmas Morning"
-kicker: "Prologue"
+kicker: "Chapter 1"
 when: "1913 to December 25, 2025"
 field: "Mathematics"
 ai: "An unnamed LLM"
-part: "_front"
+part: "Part One · The Foothills"
 dek: "A wandering mathematician's thousand unsolved problems, a website built for one person, and a celebration that lasted a few hours."
 how_we_know: |
   Erdős's life is drawn from Wikipedia and Quanta Magazine. Bloom's account of building the site, Barreto's Christmas post and the 1977 paper that answered it are from Quanta Magazine's reporting (August 2026). Kevin Weil's October 2025 post and its deletion are from The New York Times (January 2026). Barreto's background is from an interview with Varsity, the Cambridge student newspaper (February 2026).
@@ -19,6 +19,11 @@ sources:
     url: "https://www.varsity.co.uk/science/31116"
   - title: "erdosproblems.com"
     url: "https://www.erdosproblems.com/"
+permalink: /chapters/christmas-morning/
+redirect_from:
+  - /chapters/00-christmas-morning/
+part_epigraph: "I myself shall certainly continue to leave such research to others."
+part_epigraph_by: "Donald Knuth, April 2023"
 ---
 
 ## The problem-poser

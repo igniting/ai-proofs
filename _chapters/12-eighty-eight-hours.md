@@ -1,11 +1,11 @@
 ---
 title: "Eighty-Eight Hours"
 kicker: "Chapter 10"
-when: "August to October 2026"
+when: "September to October 2026"
 field: "Mathematics"
 ai: "Claude, Codex and an internal OpenAI agent swarm"
-part: "Part Three · Autumn"
-dek: "A year of slow work on how fluids can blow up, a rumour, a phone call on a Sunday, and ten thousand agents."
+part: "Part Three · The Summit"
+dek: "A rumour, an email, a phone call on a Sunday, and ten thousand agents."
 how_we_know: |
   Tristan Buckmaster's account is from a signed public statement released on September 8 (cims.nyu.edu/~tristanb/statement.pdf), quoted here directly. OpenAI's account is from its announcement and from statements by Sébastien Bubeck and Sam Altman reported by ABC News (Australia) and TechCrunch. The two sides' accounts of the Sunday calls differ, and both are given. OpenAI's announcement named no outside mathematicians who had verified its proof. On October 6, a preprint by Alexander Bastounis, Fabian Circelli and Anders C. Hansen (arXiv 2610.08144) argued that the Lean formalisation does not correspond to the written proof.
 sources:
@@ -21,27 +21,13 @@ sources:
     url: "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little"
   - title: "Navier-Stokes lost in translation — arXiv 2610.08144"
     url: "https://arxiv.org/abs/2610.08144"
+permalink: /chapters/eighty-eight-hours/
+redirect_from:
+  - /chapters/10-eighty-eight-hours/
+part_epigraph: "The community needs to have serious and unhurried discussion about where to go from here."
+part_epigraph_by: "Tristan Buckmaster, September 2026"
 ---
-
-The Navier–Stokes equations describe how fluids move: water in a pipe, air over a wing, blood in an artery. Engineers use them every day. Mathematicians still don't fully understand them. In 2000, the Clay Mathematics Institute made one question about them a Millennium Prize Problem, with a million-dollar reward: can a smooth, well-behaved flow suddenly develop a singularity, a point where things blow up, in a finite amount of time?
-
-The official statement of the problem allows two routes to an answer. You can prove that blow-up never happens. Or you can build a flow where it does, and the rules allow a smooth outside force to push on the fluid while you do it. For years, two mathematicians in Spain, Diego Córdoba and Luis Martínez-Zoroa, had been quietly developing ways to build such forced blow-ups. Their constructions worked, but only with rough, jagged forces, not the smooth kind the problem required.
-
-## A year of slow work
-
-Tristan Buckmaster, a mathematician at NYU's Courant Institute, and Levent Alpöge, a number theorist who works at Anthropic, decided to try to push that programme over the line. It was a personal collaboration, not a company project. Buckmaster paid for the AI tools out of research funds, "including footing a large bill to OpenAI," and the pair used several models along the way: Anthropic's Claude, OpenAI's Codex, and later others for write-ups and checking. They put all their drafts into Codex as they went.
-
-"For most of the past year progress was slow," Buckmaster wrote later. They worked through the literature and upgraded results step by step.
-
-Then, on August 15, 2026, the pieces came together: blow-up with a smooth force, for two related sets of equations, including the Euler equations, the frictionless cousin of Navier–Stokes. "I can say the first LLM generated proof Levent sent me was the most horrendous I have ever read," Buckmaster wrote. They verified it in Lean on August 22. "Since this point, we have been working around the clock to understand this proof and turn it into something readable."
-
-Buckmaster believed something important had happened, and that the results weren't the point. "The important thing is instead the significance that a mathematician and an LLM model can now do all this work in a month," Buckmaster wrote. "This is a Deep Blue-Kasparov moment."
-
-## The rumour
-
-Somewhere, word got out.
-
-On Wednesday, September 2, a colleague at Courant emailed Buckmaster about a rumour that Anthropic had solved a major open problem. The colleague had heard it from an analyst in the UK, who had heard it from somewhere further up the chain. Alpöge had received tips that information about their progress had been passed to OpenAI.
+The rumour had travelled a long way. The colleague at Courant had heard it from an analyst in the UK, who had heard it from somewhere further up the chain. Versions linking Alpöge to a solution were going around the technology world too. And Alpöge had received tips that information about the pair's progress had been passed to OpenAI.
 
 On Thursday, September 3, Buckmaster wrote to a prominent mathematician at OpenAI. The email was polite and careful. It explained that this was a personal collaboration, not an institutional one, that a paper and a formal proof were coming soon, and that they had deliberately chosen not to rush. "I feel strongly that the first thing anyone reads should be a mathematical argument presented in the normal manner, rather than just a formal certificate," Buckmaster wrote.
 

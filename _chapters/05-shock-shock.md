@@ -4,7 +4,7 @@ kicker: "Chapter 5"
 when: "February 28 to March 2026"
 field: "Computer science"
 ai: "Claude Opus 4.6; later GPT-5.3-codex, GPT-5.4 Pro, Claude Sonnet 4.6"
-part: "Part One · Winter"
+part: "Part One · The Foothills"
 dek: "Three years after dismissing chatbots, Donald Knuth learned that one had solved an open problem from the book in progress. What followed was a joyful, crowded month."
 how_we_know: |
   Filip Stappers tested Claude's program for every odd *m* from 3 to 101. Knuth then wrote a proof that it always works, and Kim Morrison formalised that proof in Lean by March 4. The even case was settled by others; their programs and proofs are linked from Knuth's note. Everything quoted here is from Knuth's own writing: "Claude's Cycles" (28 February 2026, revised 14 April 2026) and the 2023 ChatGPT note.
@@ -17,6 +17,9 @@ sources:
     url: "https://github.com/kim-em/KnuthClaudeLean/"
   - title: "Completing Claude's cycles — Keston Aquino-Michaels"
     url: "https://github.com/no-way-labs/residue"
+permalink: /chapters/shock-shock/
+redirect_from:
+  - /chapters/05-shock-shock/
 ---
 
 ## Twenty questions, 2023

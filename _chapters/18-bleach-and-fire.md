@@ -1,10 +1,10 @@
 ---
 title: "Bleach Is Antibacterial. So Is Fire."
-kicker: "Chapter 7"
+kicker: "Appendix B"
 when: "April 23, 2026"
 field: "Medicine"
 ai: "SyntheMol-RL, the lab's own model"
-part: "Part Two · Spring and Summer"
+part: "Also in 2026"
 dek: "Drug-resistant infections are on track to kill tens of millions. A lab in Ontario asked a model to search 46 billion molecules for one that could actually become a drug."
 how_we_know: |
   The work was published in *Molecular Systems Biology* (DOI 10.1038/s44320-026-00206-9), with Kyle Swanson as first author and collaborators at Stanford, and chosen for the cover of the June issue. Synthecin worked in mice as a cream on drug-resistant wound infections. It has not been tested inside the body or in people, and how it kills bacteria is not yet known. The wider context and quotes on antibiotic economics come from a Nature news feature reprinted by MIT's Jameel Clinic (June 2026) and from The Scientist.
@@ -23,6 +23,9 @@ sources:
     url: "https://the-scientist.com/harnessing-the-power-of-ai-to-design-novel-antibiotics-71974"
   - title: "Halicin — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Halicin"
+permalink: /chapters/bleach-and-fire/
+redirect_from:
+  - /chapters/07-bleach-and-fire/
 ---
 
 ## The slow emergency

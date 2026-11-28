@@ -4,7 +4,7 @@ kicker: "Chapter 4"
 when: "February 13, 2026"
 field: "Physics"
 ai: "GPT-5.2 Pro; an internal OpenAI model"
-part: "Part One · Winter"
+part: "Part One · The Foothills"
 dek: "A Harvard physicist who didn't trust chatbots, a former student who left for OpenAI, and a formula that had been stuck for a year."
 how_we_know: |
   The authors checked the formula against two standard tests: the Berends–Giele recursion relation and the soft theorem, and then checked the calculations by hand. The personal accounts come from the Harvard Gazette and from OpenAI's own blog, and the outside physicists' quotes were published on OpenAI's page. Lupsasca works for OpenAI, and accounts of his earlier test differ slightly (one says the model thought for about 18 minutes, another says under 30). When announced, the paper was being submitted for publication and no independent replication had been described.
@@ -19,6 +19,9 @@ sources:
     url: "https://arxiv.org/abs/2602.12176"
   - title: "OpenAI hires black hole physicist in broader science push — Axios (Oct 16, 2025)"
     url: "https://www.axios.com/2025/10/16/openai-science-black-hole-physicist"
+permalink: /chapters/the-amplitude-that-wasnt-zero/
+redirect_from:
+  - /chapters/04-the-amplitude-that-wasnt-zero/
 ---
 
 In June 2025, Alex Lupsasca finished what Lupsasca considered one of the best pieces of work of a young career.
@@ -84,3 +87,5 @@ Lupsasca, now on OpenAI's payroll, went further. "It's the first significant dis
 Strominger, the sceptic, was still thinking it through. The spring model had "just fumbled"; "the latest model is a whole new ballgame." But: "Call it vanity. I think I'm irreplaceable."
 
 And then: "I think it will empower us to do more, but we have to retool. Good scientists have to retool all the time."
+
+Two weeks later, at Stanford, Donald Knuth got a message from a friend about a chatbot and an open problem.

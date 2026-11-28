@@ -7,6 +7,9 @@ repo: "https://github.com/igniting/ai-proofs"
 url: "https://igniting.github.io"
 baseurl: "/ai-proofs"
 
+plugins:
+  - jekyll-redirect-from
+
 markdown: kramdown
 kramdown:
   input: GFM

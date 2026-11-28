@@ -1,10 +1,10 @@
 ---
 title: "Spectacular"
-kicker: "Chapter 12"
+kicker: "Interlude"
 when: "September 23, 2026"
 field: "Biology"
 ai: "About 950 Claude agents"
-part: "Part Three · Autumn"
+part: "Part Three · The Summit"
 dek: "Nine hundred and fifty AI agents searched DNA for most of a day. One of them got excited."
 how_we_know: |
   This is Anthropic's own account, plus coverage by The Next Web and Interesting Engineering; the preprint had not been peer-reviewed when it was announced. Numbers differ slightly between sources (about 950 agents and 21 hours in Anthropic's post; 949 sessions and 21.5 hours in TNW's reading of the preprint). Human scientists did all the lab work. This book was drafted with Claude, an Anthropic model.
@@ -17,6 +17,9 @@ sources:
     url: "https://interestingengineering.com/ai-robotics/claude-discovers-crispr-like-enzyme-system"
   - title: "Preprint — bioRxiv"
     url: "https://www.biorxiv.org/content/10.64898/2026.10.05.755809v1"
+permalink: /chapters/spectacular/
+redirect_from:
+  - /chapters/12-spectacular/
 ---
 
 Some enzymes do something that once seemed backwards. Ordinarily, life copies its instructions from DNA into RNA. Reverse transcriptases go the other way. They turn up all over nature, and biologists have spent decades cataloguing them.

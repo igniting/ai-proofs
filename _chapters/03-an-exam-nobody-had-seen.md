@@ -4,7 +4,7 @@ kicker: "Chapter 3"
 when: "February to June 2026"
 field: "Mathematics"
 ai: "Several AI systems"
-part: "Part One · Winter"
+part: "Part One · The Foothills"
 dek: "Tired of advertisements dressed up as research, eleven mathematicians wrote a test from their own unpublished work, and locked the answers away."
 how_we_know: |
   The setup and first-round results come from the organisers' paper (arXiv 2602.05192) and Scientific American's reporting on February 9 and 14. The second round was formally graded by roughly thirty expert mathematicians; results were posted on the First Proof website on June 10, with a write-up on arXiv (2606.18119). OpenAI's first-round claims were its own and were not graded by the organisers.
@@ -19,6 +19,9 @@ sources:
     url: "https://arxiv.org/abs/2606.18119"
   - title: "First Proof website"
     url: "https://1stproof.org/"
+permalink: /chapters/an-exam-nobody-had-seen/
+redirect_from:
+  - /chapters/03-an-exam-nobody-had-seen/
 ---
 
 By the start of 2026, a lot of working mathematicians were tired.
