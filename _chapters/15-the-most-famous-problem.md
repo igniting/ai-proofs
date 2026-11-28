@@ -7,8 +7,16 @@ ai: "Claude"
 part: "Part Three · The Summit"
 dek: "Six weeks, a four-page note, a twelve-year proof rushed out the same day, and a certificate."
 how_we_know: |
-  Alpöge's words are quoted from the note posted at alpo.ge on November 20, including its timeline. Alpöge's November 23 remark that the "250,000 pages" line was a joke is as reported by Techno-Science (Nov 27). Alessandro Masullo's proof and acknowledgements, and the quotes from Maksym Radziwiłł and Alex Kontorovich, are from Smithsonian Magazine (Nov 24). The certification is the Lean FRO and Mathlib Initiative's joint statement of November 21. The independent replays and the November 25 rewrite are documented on Michael Rubinstein's verification page. Reactions from Maynard and Conrad are from The New York Times, as reported by The Next Web. No paper has been peer-reviewed, and no complete human-readable proof exists. Alpöge and Sernau work at Anthropic, and this book was drafted with Claude, an Anthropic model.
+  Alpöge's words are quoted from the note posted at alpo.ge on November 20, including its timeline. Alpöge's November 23 remark that the "250,000 pages" line was a joke is as reported by Techno-Science (Nov 27). Alessandro Masullo's proof and acknowledgements, and the quotes from Maksym Radziwiłł and Alex Kontorovich, are from Smithsonian Magazine (Nov 24). The certification is the Lean FRO and Mathlib Initiative's joint statement of November 21. The independent replays and the November 25 rewrite are documented on Michael Rubinstein's verification page. Reactions from Maynard and Conrad are from The New York Times, as reported by The Next Web. No paper has been peer-reviewed, and no complete human-readable proof exists. Alpöge and Sernau work at Anthropic, and this book was drafted with Claude, an Anthropic model. The IPO detail is Scientific American's reporting; Anthropic has not commented on it. Alpöge's November 23 post is as embedded by Interesting Engineering. Calegari is quoted from the blog post itself.
 sources:
+  - title: "Who is Levent Alpöge, the reclusive genius behind AI's math conquest? — Scientific American (Nov 24, 2026)"
+    url: "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/"
+  - title: "Anthropic mathematician says 250,000-page Riemann proof 'was a joke' — Interesting Engineering (Nov 23, 2026)"
+    url: "https://interestingengineering.com/ai-robotics/anthropic-mathematician-riemann-proof-joke"
+  - title: "Initial Thoughts on RH — Frank Calegari, Persiflage (Nov 23, 2026)"
+    url: "https://galoisrepresentations.org/2026/11/23/initial-thoughts-on-rh/"
+  - title: "Terence Tao – How the world's top mathematician uses AI — Dwarkesh Podcast (Mar 20, 2026)"
+    url: "https://www.dwarkesh.com/p/terence-tao"
   - title: "A remark — Levent Alpöge (PDF, Nov 20, 2026)"
     url: "https://alpo.ge/remark.pdf"
   - title: "Lean verification of the Riemann Hypothesis — Lean FRO and Mathlib Initiative (Nov 21, 2026)"
@@ -48,7 +56,7 @@ The last entry in the timeline is dated November 16. It reads: "GRH."
 
 ## The note
 
-"This all happened for me late Sunday night," Alpöge wrote, "and I messaged Dario." Then, about the days that followed: "The precise timing is horrible. If I could have, I'd have finished this all much earlier. Hell, strictly before this age would have sure been nice." Alpöge knew how it would look and said so: "There is an obvious cynical view, to do with the timing, but it is false."
+"This all happened for me late Sunday night," Alpöge wrote, "and I messaged Dario." There was, the note said, "a constraint to respect." Scientific American later reported what it was: Amodei had asked Alpöge to wait until after Anthropic's stock-market debut that Friday. Then, about the days that followed: "The precise timing is horrible. If I could have, I'd have finished this all much earlier. Hell, strictly before this age would have sure been nice." Alpöge knew how it would look and said so: "There is an obvious cynical view, to do with the timing, but it is false."
 
 On Friday, November 20, the note went up. It is four pages long, and it begins quietly.
 
@@ -60,7 +68,7 @@ And then:
 
 The method, Alpöge wrote, also proved the Generalized Riemann Hypothesis, a broader version. And then, in the same breath, came grief. "It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one dawn across science of something far greater."
 
-There was no ordinary paper. The proof existed only as Lean code, about 17 million lines of it, split into fourteen downloadable files. Rather than post "some massive unreadable travesty of 'slop,'" Alpöge presented only the Lean. A footnote claimed a written version had "hit 250,000+ pages." Three days later, Alpöge said on X that the remark had been a joke, and apologised for the reaction to it.
+There was no ordinary paper. The proof existed only as Lean code, about 17 million lines of it, split into fourteen downloadable files. Rather than post "some massive unreadable travesty of 'slop,'" Alpöge presented only the Lean. A footnote claimed a written version had "hit 250,000+ pages." Three days later, Alpöge posted a list on X headed "Stupid things I did." The first: "250,000+ pages was a joke guys!, I find big number extremely hilarious."
 
 That left Alpöge, in Alpöge's own words, "presenting the world with a complete argument before having mastered a massive neighbourhood around its mathematics." The note promised to fix that: "I intend to do my best to understand and impart understanding of this argument and its certain simplifications, to speak about it, to write it properly."
 
@@ -82,6 +90,8 @@ James Maynard of Oxford told The New York Times that Maynard was 98 or 99 percen
 
 Not everyone was celebrating. Brian Conrad of Stanford called the release, with no human-readable proof, "frankly completely outrageous."
 
+Back in March, on Dwarkesh Patel's podcast, Terence Tao had been asked what would happen if the Riemann hypothesis were ever proved by a machine in a form nobody could follow. "Some people are concerned about what happens if the Riemann hypothesis is proven with a completely incomprehensible proof," Tao had said. "I think once you have the artifact of a proof, we can do a lot of analysis on it." Tao had even predicted the next step: "entire professions of mathematicians who might take a giant Lean-generated proof and do some ablation on it, trying to remove parts of it and find more elegant ways."
+
 On November 25, Luke Sernau and colleagues at Anthropic, working with Claude, posted a rewrite of the proof in about 76,000 lines, less than a two-hundredth of the original's length. The next day, Rubinstein reported that it too checked out.
 
 ## Understanding
@@ -93,6 +103,8 @@ What nobody had was an explanation.
 Terence Tao wrote that understanding the proof would take time.
 
 Kontorovich compared it to a car built by a robot. All we know, Kontorovich said, "is the car actually works." "The digestion process, the understanding, has only just begun." Rubinstein had started writing an explanation of the mathematics. By November 22 it was 265 pages long, and still leaned on the formal proof for its key steps. Hector Pasten, in Chile, said that if it held up, it would be "something like a Rosetta Stone." Carlo Pagano, at Concordia, said its ideas "will open up brand new avenues of thinking in number theory." Both of them began with "if."
+
+Frank Calegari of the University of Chicago wrote on the blog Persiflage on November 23: "My first reaction to the news that the RH had been proven was to feel that the new dawn of mathematics has arrived." Calegari had an image for what had happened: "Levent found a book containing a proof and took it off the shelf." (A reader objected that this made it sound too passive, and Calegari agreed in a footnote that it "unintentionally suggests a lack of agency.") "Now that we have the book, we can all try to read it." Calegari had a message for students: "understanding is the goal, and it's not a race to be the first to prove something by button pressing." The post ended: "Now the work on RH can begin."
 
 Alpöge's note ends with a hope.
 

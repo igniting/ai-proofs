@@ -7,8 +7,10 @@ ai: "GPT-5.2 Pro; Harmonic's Aristotle (Lean)"
 part: "Part One · The Foothills"
 dek: "Two young amateurs who met on Discord learned to coax a chatbot, check its work, and look in the library first. In January, it paid off."
 how_we_know: |
-  The proof was translated into Lean, a language in which a computer checks every logical step, using Harmonic's Aristotle system, and written up on arXiv (2601.07421). People on erdosproblems.com searched the literature and found no earlier solution. Varsity noted that the proof used "arguments similar to earlier work." The account of Barreto and Price's methods is from Quanta Magazine and Varsity; Tao's and Bloom's comments are from The New York Times and TechCrunch (January 2026).
+  The proof was translated into Lean, a language in which a computer checks every logical step, using Harmonic's Aristotle system, and written up on arXiv (2601.07421). People on erdosproblems.com searched the literature and found no earlier solution. Varsity noted that the proof used "arguments similar to earlier work." The account of Barreto and Price's methods is from Quanta Magazine and Varsity; Tao's and Bloom's comments are from The New York Times and TechCrunch (January 2026). Tao's March remarks are from the published transcript of the Dwarkesh Podcast.
 sources:
+  - title: "Terence Tao – How the world's top mathematician uses AI — Dwarkesh Podcast (Mar 20, 2026)"
+    url: "https://www.dwarkesh.com/p/terence-tao"
   - title: "Why the Legendary Erdős Problems Are Falling to AI — Quanta Magazine (Aug 3, 2026)"
     url: "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/"
   - title: "Queens' mathmo achieves world's first autonomous AI proof — Varsity (Feb 6, 2026)"
@@ -57,6 +59,10 @@ Tao had a theory about where the machines would do best. On Mastodon, Tao sugges
 They did fall. By mid-January, fifteen problems on Bloom's site had moved from "open" to "solved" since Christmas, and eleven of those solutions credited AI models.
 
 Bloom, who had built the site expecting nobody to use it, put it simply. "What it was able to do was surprising and useful."
+
+By March, Tao was keeping count. "Fifty-odd problems have been solved with AI assistance, which is great, but there's like six hundred to go," Tao told the podcaster Dwarkesh Patel. Almost all of them, Tao said, "were ones for which there was basically no literature." Tao had an image for the machines: "These AI tools, they're like jumping machines that can jump two meters in the air, higher than any human. Sometimes they jump in the wrong direction, and sometimes they crash, but sometimes they can reach the tops of the lowest walls that we couldn't reach before."
+
+And a feeling: "The progress is simultaneously amazing and disappointing. It is a very strange feeling to see these tools in action."
 
 ## The phone starts ringing
 

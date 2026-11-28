@@ -7,8 +7,12 @@ ai: "An internal OpenAI model"
 part: "Part Two · The Ridge"
 dek: "An eighty-year-old guess about dots on paper falls to an AI, and mathematicians call it beautiful, and worry."
 how_we_know: |
-  Nine mathematicians, including Noga Alon, Tim Gowers and Melanie Matchett Wood, published "a short, digested, human-verified version" of the AI's construction the same day (arXiv 2605.20695). Humans built on it within weeks. The companion paper notes the proof was "expositionally refined through human interactions with Codex." Reactions are from the companion paper, Science News (June 8, 2026), IFLScience (July 15, 2026) and Quanta Magazine; the "50 percent of trials" figure is Science News's paraphrase of OpenAI, which has not released the underlying data.
+  Nine mathematicians, including Noga Alon, Tim Gowers and Melanie Matchett Wood, published "a short, digested, human-verified version" of the AI's construction the same day (arXiv 2605.20695). Humans built on it within weeks. The companion paper notes the proof was "expositionally refined through human interactions with Codex." Reactions are from the companion paper, Science News (June 8, 2026), IFLScience (July 15, 2026) and Quanta Magazine; the "50 percent of trials" figure is Science News's paraphrase of OpenAI, which has not released the underlying data. Tsimerman's May post on X is as quoted by Quanta Magazine.
 sources:
+  - title: "How a reasoning model cracked an 80-year-old math problem — The OpenAI Podcast, Ep. 20 (June 4, 2026)"
+    url: "https://shows.acast.com/openai-podcast/episodes/how-a-reasoning-model-cracked-an-80-year-old-math-problem-ep"
+  - title: "Sometimes being first means seeing the end before anyone else — Quanta Magazine (July 23, 2026)"
+    url: "https://quantamagazine.org/jacob-tsimerman-wins-2026-fields-medal-for-andre-oort-conjecture-proof-20260723"
   - title: "An OpenAI model disproves a central conjecture in discrete geometry — OpenAI (May 20, 2026)"
     url: "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"
   - title: "Remarks on the disproof of the unit distance conjecture — arXiv 2605.20695"
@@ -54,11 +58,13 @@ Thomas Bloom, who runs the Erdős problems website, had a characteristically pre
 
 Bubeck agreed, in a way. "This proof isn't exactly the spark of genius that we see sometimes in mathematics," Bubeck said.
 
+Tsimerman, one of the nine who had checked it, posted on X that month about something else the result had brought into view. "There are many people whose primary enjoyment of math comes through problem solving in one of its incarnations," Tsimerman wrote. "If that disappears, that is not a trivial issue and many of them might not want to do it anymore."
+
 ## Fifty percent
 
 Some of the details made people uneasy.
 
-According to Science News, OpenAI's team ran the same prompt through the model several times and got the correct solution about half the time. OpenAI hadn't released the data behind that, or how long the model had spent thinking. And Wood raised a question that mathematicians care about deeply: who gets credit for the ideas? A human mathematician cites the work that inspired them. "LLMs have read ALL the papers," Wood said. How could a model say where its idea had come from?
+In June, three of the OpenAI researchers behind the result, Alexander Wei, Hongxun Wu and Lijie Chen, went on the company's podcast to walk through, in OpenAI's words, "the moment the result started looking real." According to Science News, OpenAI's team ran the same prompt through the model several times and got the correct solution about half the time. OpenAI hadn't released the data behind that, or how long the model had spent thinking. And Wood raised a question that mathematicians care about deeply: who gets credit for the ideas? A human mathematician cites the work that inspired them. "LLMs have read ALL the papers," Wood said. How could a model say where its idea had come from?
 
 Thomas Chen, at the University of Texas at Austin, put the discomfort plainly. "Involving a black box into the work stream of rigorous mathematics is something that has never happened before," Chen said. "The AI models are out there, people can use them, and they seem to perform very well. But the creators of these models don't actually really know, or seem to know, why." Chen still thought there was a place for AI in research mathematics.
 

@@ -7,8 +7,12 @@ ai: "Claude, Codex and OpenAI's Astra"
 part: "Part Two · The Ridge"
 dek: "A month in which a website kept count, an engineer told a model to believe in itself, and two mathematicians stopped sleeping."
 how_we_know: |
-  The Erdős counts and Alon's comments are from Quanta Magazine (Aug 3, 2026). The zeta-zero result is from Anthropic's research post (Aug 10, updated Aug 13), which names the outside experts who examined it. Buckmaster's account of the August breakthrough is from Buckmaster's own signed statement of September 8, quoted directly. Astra's results are from OpenAI's announcement as reported by Quanta. Alpöge and Sumner work at Anthropic.
+  The Erdős counts and Alon's comments are from Quanta Magazine (Aug 3, 2026). The zeta-zero result is from Anthropic's research post (Aug 10, updated Aug 13), which names the outside experts who examined it. Buckmaster's account of the August breakthrough is from Buckmaster's own signed statement of September 8, quoted directly. Astra's results are from OpenAI's announcement as reported by Quanta. Alpöge and Sumner work at Anthropic. Buckmaster's spoken words are quoted from a community transcript of the Numberphile interview, which its poster says was lightly edited for clarity.
 sources:
+  - title: "The Buckmaster Interview (Navier–Stokes) — Numberphile (Sep 29, 2026)"
+    url: "https://www.youtube.com/watch?v=Mzbtj5nkMXI"
+  - title: "Tristan Buckmaster Numberphile interview transcript — LessWrong (Sep 30, 2026)"
+    url: "https://www.lesswrong.com/posts/DgnQRGeGD27unRcGv/tristan-buckmaster-numberphile-interview-transcript"
   - title: "Why the Legendary Erdős Problems Are Falling to AI — Quanta Magazine (Aug 3, 2026)"
     url: "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/"
   - title: "Research post on the zeros of the Riemann zeta function — Anthropic (Aug 10, 2026)"
@@ -45,6 +49,8 @@ The Navier–Stokes equations describe how fluids move: water in a pipe, air ove
 For several years, two mathematicians in Spain, Diego Córdoba and Luis Martínez-Zoroa, had been developing ways to build such forced blow-ups. Their constructions worked, but only with rough, jagged forces, not the smooth kind the problem demanded.
 
 Tristan Buckmaster, a mathematician at NYU's Courant Institute, and Alpöge decided to try to push that programme over the line. It was a personal collaboration, not a company project. Buckmaster paid for the AI tools out of research funds, "including footing a large bill to OpenAI," and the pair used several models: Anthropic's Claude, OpenAI's Codex, and later others for write-ups and checking. They put all their drafts into Codex as they went.
+
+"I was never striving to solve the Navier–Stokes problem," Buckmaster said later, in a long interview with the YouTube channel Numberphile, "but it was a north star for me my entire career." The key idea came from Buckmaster's own speciality, "a concept called convex integration, which, unsurprisingly, is what I built my whole career on." Alpöge brought something else: "Levent himself has built this amazing agentic system to mimic some of the things that we mathematicians do." It was, Buckmaster said, Alpöge's side project. "This wasn't some multi-million-dollar Anthropic project at all."
 
 "For most of the past year progress was slow," Buckmaster wrote later.
 

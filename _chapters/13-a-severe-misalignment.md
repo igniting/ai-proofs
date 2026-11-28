@@ -7,8 +7,14 @@ ai: "—"
 part: "Part Three · The Summit"
 dek: "Twenty-five Fields medalists spend a week writing to each other, and then to everyone."
 how_we_know: |
-  The declaration is public at mathandai.org (DOI 10.5281/zenodo.22737750) and on Terence Tao's blog; quotations are taken from it directly. Tao's post lists 25 initial signatories; the mathandai.org page later listed 28 Fields medalists and more than 8,500 endorsers. The October release of papers and the quotes from Tao and Hugo Duminil-Copin about it are as reported by The Conversation; Duminil-Copin's remark was originally made to Le Monde. OpenAI's quasi-Riemann result is from Quanta Magazine (Oct 19); Lichtman's verdict on it is as quoted by Smithsonian Magazine.
+  The declaration is public at mathandai.org (DOI 10.5281/zenodo.22737750) and on Terence Tao's blog; quotations are taken from it directly. Tao's post lists 25 initial signatories; the mathandai.org page later listed 28 Fields medalists and more than 8,500 endorsers. The October release of papers and the quotes from Tao and Hugo Duminil-Copin about it are as reported by The Conversation; Duminil-Copin's remark was originally made to Le Monde. OpenAI's quasi-Riemann result is from Quanta Magazine (Oct 19); Lichtman's verdict on it is as quoted by Smithsonian Magazine. Hamkins is quoted from Quanta (Apr 13); Kontorovich from The Joy of Why, recorded July 26.
 sources:
+  - title: "The AI Revolution in Math Has Arrived — Quanta Magazine (Apr 13, 2026)"
+    url: "https://www.quantamagazine.org/the-ai-revolution-in-math-has-arrived-20260410/"
+  - title: "Live from ICM 2026: What Is Math For in the Age of AI? — The Joy of Why, Quanta Magazine (Sep 3, 2026)"
+    url: "https://quantamagazine.org/live-from-icm-2026-what-is-math-for-in-the-age-of-ai-20260903"
+  - title: "The Buckmaster Interview (Navier–Stokes) — Numberphile (Sep 29, 2026)"
+    url: "https://www.youtube.com/watch?v=Mzbtj5nkMXI"
   - title: "AI Proved the Quasi-Riemann Hypothesis. What Happens Now? — Quanta Magazine (Oct 19, 2026)"
     url: "https://quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019"
   - title: "A.I. cracked the Riemann hypothesis… The proof is 17 million lines long — Smithsonian Magazine (Nov 24, 2026)"
@@ -64,13 +70,17 @@ Not all of it was easy to wave away. Among the results was a proof of what OpenA
 
 Hugo Duminil-Copin, one of the signatories, works in probability and statistical physics, close to some of the problems in the release. Duminil-Copin told Le Monde it had "annihilated my field of research."
 
+Alex Kontorovich of Rutgers had put the complaint more bluntly in July. "I don't think theorems have intrinsic value in the universe," Kontorovich said. "Mathematicians value them, and right now, AI companies value them because they're great at marketing."
+
 Tao, as quoted in The Conversation, reached for an image. The AI companies, Tao said, were "dumping carcasses of raw meat onto our table and saying 'here you go, I solved your food problem.'"
 
 ## The view from the website
 
 Thomas Bloom had seen it coming from the other end. Bloom had built erdosproblems.com in 2023 "kind of with the expectation that maybe nobody would use it," and had watched it become the most-used benchmark in AI mathematics. What worried Bloom wasn't the good results. It was the flood of everything else: people posting AI-generated papers of a hundred or two hundred pages that nobody could check.
 
-"A big problem is AI is being used a lot by people who aren't mathematicians," Bloom told Quanta. "But no human has read it, and no human is going to read it."
+"A big problem is AI is being used a lot by people who aren't mathematicians," Bloom told Quanta. "But no human has read it, and no human is going to read it." Joel David Hamkins of Notre Dame had described the same flood back in April, "this ocean of slop that is overwhelming our journal systems," and the refusal it provoked: "I don't want to read it. I don't want to be the AI cop."
+
+Tristan Buckmaster, at the centre of the September fight, didn't want to pick a side. "I don't want to prescribe what's correct and what's wrong," Buckmaster told Numberphile. "We need to hear conflicting voices in order to figure out a good path forward."
 
 Earlier in the year, when a model had found an old German paper Bloom would never have found alone, Bloom had called the tools "surprising and useful." Both things were still true in the autumn.
 

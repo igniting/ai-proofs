@@ -7,8 +7,10 @@ ai: "Claude Opus 4.6; later GPT-5.3-codex, GPT-5.4 Pro, Claude Sonnet 4.6"
 part: "Part One · The Foothills"
 dek: "Three years after dismissing chatbots, Donald Knuth learned that one had solved an open problem from the book in progress. What followed was a joyful, crowded month."
 how_we_know: |
-  Filip Stappers tested Claude's program for every odd *m* from 3 to 101. Knuth then wrote a proof that it always works, and Kim Morrison formalised that proof in Lean by March 4. The even case was settled by others; their programs and proofs are linked from Knuth's note. Everything quoted here is from Knuth's own writing: "Claude's Cycles" (28 February 2026, revised 14 April 2026) and the 2023 ChatGPT note.
+  Filip Stappers tested Claude's program for every odd *m* from 3 to 101. Knuth then wrote a proof that it always works, and Kim Morrison formalised that proof in Lean by March 4. The even case was settled by others; their programs and proofs are linked from Knuth's note. Everything quoted here is from Knuth's own writing: "Claude's Cycles" (28 February 2026, revised 14 April 2026) and the 2023 ChatGPT note. The news-page entries are undated on the page.
 sources:
+  - title: "Recent News — Donald Knuth's home page"
+    url: "https://cs.stanford.edu/~knuth/news.html"
   - title: "Claude's Cycles — Donald Knuth (PDF)"
     url: "https://cs.stanford.edu/~knuth/papers/claude-cycles.pdf"
   - title: "ChatGPT's answers to twenty questions — Donald Knuth (2023)"
@@ -103,3 +105,7 @@ Knuth ended the note warmly, and then firmly.
 > Dear reader, I hope you have enjoyed reading this story at least half as much as I've enjoyed writing it. We are living in very interesting times indeed.
 
 Then a request: please don't write in with more. Knuth had a book to finish, with "stories that I'm much better qualified to write than stories about LLMs." The last line of the note: "May the force be with you."
+
+On the news page of Knuth's website, the entry pointing to the note carries a plain heading: "‘AI’ greatly surprised me for the first time." A later entry reports "three more ‘AI’ surprises": improvements to the note that had "just been discovered by GPT 5.4, with the coaching of Filip Stappers and Tomas Rokicki!"
+
+And another entry, under the heading "Help, I'm drowning!", says that "the rise of ‘AI’ has meant that I'm now receiving more reports than I can possibly handle. Therefore a temporary moratorium has become necessary."

@@ -7,8 +7,10 @@ ai: "Claude"
 part: "_front"
 dek: "Late on a Sunday in November, a mathematician sends a message that begins: \"Hypothetically, if I were to have . . .\""
 how_we_know: |
-  Everything here is from Levent Alpöge's own note, posted at alpo.ge on November 20, 2026, including its timeline of the work. The certification and rewriting of the proof are covered, with sources, in Chapter 12.
+  Everything here is from Levent Alpöge's own note, posted at alpo.ge on November 20, 2026, including its timeline of the work. The certification and rewriting of the proof are covered, with sources, in Chapter 12. The detail about the stock-market debut is Scientific American's reporting.
 sources:
+  - title: "Who is Levent Alpöge, the reclusive genius behind AI's math conquest? — Scientific American (Nov 24, 2026)"
+    url: "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/"
   - title: "A remark — Levent Alpöge (PDF, Nov 20, 2026)"
     url: "https://alpo.ge/remark.pdf"
 permalink: /chapters/sunday-night/
@@ -24,7 +26,7 @@ The problem had been with Alpöge far longer than six weeks. "This problem has b
 
 Decades had been the plan. In the timeline Alpöge later published, the first entry is dated October 6. The last is dated November 16, and is three letters long: GRH.
 
-There was, it turned out, "a constraint to respect" about when anything could be announced, and Alpöge "did ask about progressively more bizarre ideas." In the end, the world found out on a Friday. "I just could not live if I waited even longer," Alpöge wrote.
+There was, it turned out, "a constraint to respect." Anthropic was about to go public, and, by Scientific American's account, Amodei asked Alpöge to wait until after the company's stock-market debut that Friday. Alpöge "did ask about progressively more bizarre ideas." In the end, the world found out on a Friday. "I just could not live if I waited even longer," Alpöge wrote.
 
 Within a week, the proof would be certified by the people who look after the software that checked it, and rewritten by others at a fraction of its length. On the same Friday, a human mathematician who had spent nearly twelve years on the same problem would see unfinished work rushed into public. And nobody, Alpöge included, would yet be able to say why the proof was true.
 

@@ -7,7 +7,7 @@ ai: "—"
 part: "_back"
 dek: "A week after the Riemann announcement, the last thing each of them had said, or done, that anyone wrote down."
 how_we_know: |
-  Each item here is sourced in its own chapter, and each is the latest dated fact this book could find, as of November 28, 2026.
+  Each item here is sourced in its own chapter, and each is the latest dated fact this book could find, as of November 28, 2026. Knuth's lecture is listed on Knuth's news page; Buckmaster's words are from the Numberphile interview; Tsimerman's are from the auto-generated captions of an October talk in Ontario.
 permalink: /chapters/late-november/
 redirect_from:
   - /chapters/14-what-the-humans-did/
@@ -15,17 +15,19 @@ redirect_from:
 
 Levent Alpöge had a proof to understand. "I intend to do my best to understand and impart understanding of this argument and its certain simplifications," Alpöge had written, "to speak about it, to write it properly."
 
+Frank Calegari had written: "Now the work on RH can begin."
+
 Alessandro Masullo's 940 pages were still being read.
 
 Luke Sernau's 76,000 lines had been checked, and had passed.
 
 Michael Rubinstein's explanation of the mathematics was 265 pages long and not finished.
 
-Tristan Buckmaster's Navier–Stokes paper was waiting for its Lean check to finish. Buckmaster had written that Luis Martínez-Zoroa deserved a Fields Medal. The unforced problem was still open.
+Asked in late September how things were, Tristan Buckmaster had said: "Better than a few weeks ago. It still hasn't calmed down, but certainly better." Buckmaster's Navier–Stokes paper was waiting for its Lean check to finish. Buckmaster had written that Luis Martínez-Zoroa deserved a Fields Medal. The unforced problem was still open.
 
 Akhil Mathew had a counterexample that anyone could check, and was still waiting for someone to tell its story.
 
-Jacob Tsimerman, the newest Fields medalist, had left Toronto for OpenAI, to work on AI safety.
+Jacob Tsimerman, the newest Fields medalist, had left Toronto for OpenAI, to work on AI safety. "You will never hear less about AI than you do right now," Tsimerman had told an audience in Ontario.
 
 The declaration that began with twenty-five Fields medalists had twenty-eight, and more than eight thousand other names beside it.
 
@@ -37,7 +39,7 @@ By August, Thomas Bloom's website, built "with the expectation that maybe nobody
 
 Kevin Barreto had been weighing a year out at an AI lab; a job at DeepMind had been "a long-time dream." Liam Price's name was on a paper with Terence Tao's. The habit, Price had said, was just to give Erdős problems to the AI "as I do sometimes," and see what came back.
 
-Donald Knuth had asked, at the end of the note about Claude's cycles, that nobody write in about it any more. There was a book to finish.
+Donald Knuth had asked, at the end of the note about Claude's cycles, that nobody write in about it any more. There was a book to finish. Knuth's thirtieth annual Christmas lecture at Stanford was set for December 3. Its title: "Claude and The Art of Computer Programming."
 
 Andrew Strominger had said that good scientists "have to retool all the time."
 

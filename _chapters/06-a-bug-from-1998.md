@@ -7,8 +7,10 @@ ai: "Claude Mythos Preview"
 part: "Part One · The Foothills"
 dek: "A model went looking for security holes and found ones that had survived decades of expert review. The people on the other end were not all impressed."
 how_we_know: |
-  The OpenBSD bug was fixed in a public OpenBSD patch (7.8 errata 025), and the FreeBSD flaw has a public CVE (CVE-2026-4747). The total number of vulnerabilities, the costs and the triage figures are Anthropic's own account. Heise questioned how dramatic the OpenBSD bug really was. Forum reactions are quoted from public FreeBSD forum posts, identified by username. Most findings had not been disclosed when the report went out, by design.
+  The OpenBSD bug was fixed in a public OpenBSD patch (7.8 errata 025), and the FreeBSD flaw has a public CVE (CVE-2026-4747). The total number of vulnerabilities, the costs and the triage figures are Anthropic's own account. Heise questioned how dramatic the OpenBSD bug really was. Forum reactions are quoted from public FreeBSD forum posts, identified by username. Most findings had not been disclosed when the report went out, by design. Carlini's March remarks are from the podcast's published transcript, which it describes as rough and unedited.
 sources:
+  - title: "AI Finds Vulns You Can't With Nicholas Carlini — Security Cryptography Whatever (Mar 25, 2026)"
+    url: "https://securitycryptographywhatever.com/2026/03/25/ai-bug-finding/"
   - title: "Claude Mythos Preview — Anthropic Frontier Red Team (Apr 7, 2026)"
     url: "https://www.anthropic.com/research/mythos-preview"
   - title: "Project Glasswing — Anthropic"
@@ -42,6 +44,8 @@ The same report described a 17-year-old flaw in FreeBSD, another long-lived open
 
 Nicholas Carlini, one of the researchers on the project, summed up the strangeness of those weeks in one sentence: "I've found more bugs in the past couple of weeks than I found in the rest of my life combined."
 
+A few weeks earlier, on a security podcast recorded in March, Carlini had described the same work with an earlier model in plainer terms. "I'm still more intelligent than the model," Carlini said, "but what I can't do is analyze literally every program." The model didn't need a researcher's intuition: "It could just look everywhere." In one test, the team had sent Mozilla 122 inputs that crashed Firefox, and every one turned out to be a real bug. Carlini was wary of the opposite failure too. "I'm still very paranoid the model is just going to lie to me," Carlini said. "I don't want to be the person generating AI slop. This will be very bad."
+
 ## Quietly, first
 
 None of this came out as a list of holes for anyone to use.
@@ -65,6 +69,8 @@ And one user, bgavin, told a smaller story. After reporting a bug in the video s
 ## The queue
 
 When the report was published, Anthropic said more than 99 percent of the vulnerabilities it had found were not yet patched. In June, a Cloud Security Alliance research note counted 1,596 vulnerabilities disclosed to maintainers. Ninety-seven had been fixed.
+
+"It's like just legitimately harder to patch than it is to find these," Carlini had said in March.
 
 Many of those maintainers are volunteers, the same kind of people who had spent decades reading OpenBSD's code line by line. A model could find a bug in minutes for less than fifty dollars. Fixing one still took a person who understood the code, had the time, and could be sure the fix wouldn't break something else.
 
