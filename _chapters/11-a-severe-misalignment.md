@@ -6,19 +6,8 @@ field: "Mathematics"
 ai: "—"
 part: "Part Three · Autumn"
 dek: "Twenty-five Fields medalists spend a week writing to each other, and then to everyone."
-status: debate
-status_note: "An argument about what the results mean, not a result."
 how_we_know: |
   The declaration is public at mathandai.org (DOI 10.5281/zenodo.22737750) and on Terence Tao's blog; quotations are taken from it directly. Tao's post lists 25 initial signatories; the mathandai.org page later listed 28 Fields medalists and more than 8,500 endorsers. The October release of papers and the quotes from Tao and Hugo Duminil-Copin about it are as reported by The Conversation; Duminil-Copin's remark was originally made to Le Monde.
-people:
-  - name: "Terence Tao"
-    role: "UCLA; Fields medalist and signatory"
-  - name: "Hugo Duminil-Copin"
-    role: "Fields medalist and signatory"
-  - name: "Thomas Bloom"
-    role: "Manchester; runs erdosproblems.com"
-  - name: "The 25 initial signatories"
-    role: "Avila, Bhargava, Birkar, Deligne, Deng, Donaldson, Duminil-Copin, Figalli, Hairer, Huh, Kontsevich, Lindenstrauss, Lions, Maynard, McMullen, Mori, Ngô, Okounkov, Scholze, Smirnov, Tao, Viazovska, Villani, Werner, Zelmanov"
 sources:
   - title: "A Severe Misalignment of AI in Mathematics — mathandai.org"
     url: "https://mathandai.org/"

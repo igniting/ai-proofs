@@ -4,11 +4,8 @@ kicker: "Epilogue"
 when: "November 2026"
 field: "Everyone"
 ai: "—"
-part: "Epilogue"
-part_blurb: "Where everyone had got to."
+part: "_back"
 dek: "A week after the Riemann announcement, the last thing each of them had said, or done, that anyone wrote down."
-status: debate
-status_note: "Every story here is still moving."
 how_we_know: |
   Each item here is sourced in its own chapter, and each is the latest dated fact this book could find, as of November 27, 2026.
 ---

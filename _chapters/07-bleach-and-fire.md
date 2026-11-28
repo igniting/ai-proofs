@@ -6,23 +6,8 @@ field: "Medicine"
 ai: "SyntheMol-RL, the lab's own model"
 part: "Part Two · Spring and Summer"
 dek: "Drug-resistant infections are on track to kill tens of millions. A lab in Ontario asked a model to search 46 billion molecules for one that could actually become a drug."
-status: early
-status_note: "Peer-reviewed, but tested only on the skin of mice so far."
 how_we_know: |
   The work was published in *Molecular Systems Biology* (DOI 10.1038/s44320-026-00206-9), with Kyle Swanson as first author and collaborators at Stanford, and chosen for the cover of the June issue. Synthecin worked in mice as a cream on drug-resistant wound infections. It has not been tested inside the body or in people, and how it kills bacteria is not yet known. The wider context and quotes on antibiotic economics come from a Nature news feature reprinted by MIT's Jameel Clinic (June 2026) and from The Scientist.
-people:
-  - name: "Jon Stokes"
-    role: "McMaster University; runs the lab"
-  - name: "Gary Liu"
-    role: "Graduate student; lead developer of SyntheMol-RL"
-  - name: "Denise Catacutan"
-    role: "Graduate student; led the lab experiments"
-  - name: "Autumn Arnold"
-    role: "PhD student in the Stokes lab"
-  - name: "Jim Collins"
-    role: "MIT; pioneer of AI antibiotic discovery"
-  - name: "Regina Barzilay"
-    role: "MIT computer scientist"
 sources:
   - title: "McMaster news release via EurekAlert (Apr 23, 2026)"
     url: "https://www.eurekalert.org/news-releases/1125168"

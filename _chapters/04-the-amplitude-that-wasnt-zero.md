@@ -6,23 +6,8 @@ field: "Physics"
 ai: "GPT-5.2 Pro; an internal OpenAI model"
 part: "Part One · Winter"
 dek: "A Harvard physicist who didn't trust chatbots, a former student who left for OpenAI, and a formula that had been stuck for a year."
-status: claimed
-status_note: "Preprint checked by its authors; two authors work at OpenAI."
 how_we_know: |
   The authors checked the formula against two standard tests: the Berends–Giele recursion relation and the soft theorem, and then checked the calculations by hand. The personal accounts come from the Harvard Gazette and from OpenAI's own blog, and the outside physicists' quotes were published on OpenAI's page. Lupsasca works for OpenAI, and accounts of his earlier test differ slightly (one says the model thought for about 18 minutes, another says under 30). When announced, the paper was being submitted for publication and no independent replication had been described.
-people:
-  - name: "Andrew Strominger"
-    role: "Harvard University"
-  - name: "Alex Lupsasca"
-    role: "Vanderbilt University (on leave) and OpenAI; Strominger's former student"
-  - name: "Alfredo Guevara"
-    role: "Institute for Advanced Study; Strominger's former junior fellow"
-  - name: "David Skinner"
-    role: "University of Cambridge"
-  - name: "Nathaniel Craig"
-    role: "UC Santa Barbara (outside comment)"
-  - name: "Nima Arkani-Hamed"
-    role: "Institute for Advanced Study (outside comment)"
 sources:
   - title: "Can a chatbot be a co-author? — Harvard Gazette (Feb 19, 2026)"
     url: "https://news.harvard.edu/gazette/story/2026/02/can-a-chatbot-be-a-co-author"

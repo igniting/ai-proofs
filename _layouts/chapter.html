@@ -12,81 +12,26 @@ layout: default
 {%- if idx > 0 -%}{%- assign prev = chapters[prev_i] -%}{%- endif -%}
 {%- assign next = chapters[next_i] -%}
 
-<article class="wrap chapter">
+<article class="chapter measure">
   <header class="chapter-head">
-    <p class="kicker">
-      <span>{{ page.kicker }}</span>
-      <span aria-hidden="true">·</span>
-      <span>{{ page.when }}</span>
-      <span aria-hidden="true">·</span>
-      <span>{{ page.field }}</span>
-      <span aria-hidden="true">·</span>
-      {%- assign words = content | strip_html | number_of_words -%}
-      <span>{{ words | divided_by: 230 | plus: 1 }} min read</span>
-    </p>
+    <p class="chapnum">{{ page.kicker }}</p>
     <h1>{{ page.title }}</h1>
-    {% if page.dek %}<p class="dek">{{ page.dek }}</p>{% endif %}
-    <p class="status-line">
-      {% include status.html status=page.status %}
-      {% if page.status_note %}<span class="status-note">{{ page.status_note }}</span>{% endif %}
-    </p>
   </header>
 
   <div class="prose">
     {{ content }}
   </div>
 
-  {% if page.how_we_know %}
-  <aside class="how" aria-labelledby="how-heading">
-    <h2 id="how-heading">How we know</h2>
-    {{ page.how_we_know | markdownify }}
-  </aside>
-  {% endif %}
-
-  {% if page.people %}
-  <section class="cast" aria-labelledby="cast-heading">
-    <h2 id="cast-heading">People in this chapter</h2>
-    <ul>
-      {% for p in page.people %}
-      <li><strong>{{ p.name }}</strong> <span>{{ p.role }}</span></li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endif %}
-
-  {% if page.sources %}
-  <section class="sources" aria-labelledby="sources-heading">
-    <h2 id="sources-heading">Sources</h2>
-    <ol>
-      {% for s in page.sources %}
-      <li><a href="{{ s.url }}">{{ s.title }}</a>{% if s.note %} <span class="source-note">{{ s.note }}</span>{% endif %}</li>
-      {% endfor %}
-    </ol>
-  </section>
-  {% endif %}
-
-  <nav class="pager" aria-label="Chapters">
-    {% if prev %}
-    <a class="pager-prev" href="{{ prev.url | relative_url }}">
-      <span class="pager-label">← {{ prev.kicker }}</span>
-      <span class="pager-title">{{ prev.title }}</span>
-    </a>
-    {% else %}
-    <a class="pager-prev" href="{{ '/' | relative_url }}#contents">
-      <span class="pager-label">← Contents</span>
-      <span class="pager-title">Back to the start</span>
-    </a>
-    {% endif %}
-    {% if next %}
-    <a class="pager-next" href="{{ next.url | relative_url }}">
-      <span class="pager-label">{{ next.kicker }} →</span>
-      <span class="pager-title">{{ next.title }}</span>
-    </a>
-    {% else %}
-    <a class="pager-next" href="{{ '/storyline/' | relative_url }}">
-      <span class="pager-label">Storyline →</span>
-      <span class="pager-title">How the book fits together</span>
-    </a>
-    {% endif %}
+  <nav class="turn" aria-label="Chapters">
+    {%- if prev %}
+    <a class="turn-prev" href="{{ prev.url | relative_url }}">← {{ prev.title }}</a>
+    {%- else %}
+    <a class="turn-prev" href="{{ '/preface/' | relative_url }}">← Preface</a>
+    {%- endif %}
+    {%- if next %}
+    <a class="turn-next" href="{{ next.url | relative_url }}">{{ next.title }} →</a>
+    {%- else %}
+    <a class="turn-next" href="{{ '/notes/' | relative_url }}">Notes →</a>
+    {%- endif %}
   </nav>
 </article>

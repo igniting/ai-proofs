@@ -6,25 +6,8 @@ field: "Mathematics"
 ai: "Claude"
 part: "Part Three · Autumn"
 dek: "“This problem has been the sacred object in mathematics for me since my childhood.”"
-status: checking
-status_note: "The Lean proof has been independently compiled. Nobody yet understands it."
 how_we_know: |
   Alpöge's words are quoted directly from the note posted at alpo.ge on November 20. The August result is from Anthropic's research post (Aug 10, updated Aug 13). Andrew Sutherland of MIT independently compiled the Lean proof; a run of the standard checking tool, which confirms the code proves the hypothesis exactly as stated, was still pending when The Next Web reported on November 21. Reactions from Maynard and Conrad are from The New York Times as reported by The Next Web. The result has not been peer-reviewed. Alpöge works at Anthropic, and this book was drafted with Claude, an Anthropic model.
-people:
-  - name: "Levent Alpöge"
-    role: "Mathematician at Anthropic"
-  - name: "Jarred Sumner"
-    role: "Anthropic engineer who prompted the August attempt"
-  - name: "Brian Conrey and Dan Goldston"
-    role: "Number theorists who examined the August paper"
-  - name: "Andrew Sutherland"
-    role: "MIT; independently compiled the Lean proof"
-  - name: "James Maynard"
-    role: "Oxford; Fields medalist"
-  - name: "Hector Pasten"
-    role: "Pontifical Catholic University of Chile"
-  - name: "Carlo Pagano"
-    role: "Concordia University"
 sources:
   - title: "A remark — Levent Alpöge (PDF, Nov 20, 2026)"
     url: "https://alpo.ge/remark.pdf"

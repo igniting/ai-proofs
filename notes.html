@@ -1,0 +1,19 @@
+---
+title: "Notes"
+permalink: /notes/
+dek: "Sources for each chapter, and how far each story has been checked."
+---
+<p>Every quotation in this book comes from a published source. These notes list the sources for each chapter and say, briefly, how far each story had been checked as of the end of November 2026. Where an account comes from a company that stood to benefit from it, the note says so.</p>
+
+{% for c in site.chapters %}
+<section class="notes-chapter">
+  <h2>{% if c.kicker contains "Chapter" %}{{ c.kicker | remove: "Chapter " }}. {% else %}{{ c.kicker }}: {% endif %}<a href="{{ c.url | relative_url }}">{{ c.title }}</a></h2>
+  {% if c.how_we_know %}{{ c.how_we_know | markdownify }}{% endif %}
+  {% if c.sources %}
+  <ol>
+    {% for s in c.sources %}<li><a href="{{ s.url }}">{{ s.title }}</a></li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+</section>
+{% endfor %}

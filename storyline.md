@@ -1,6 +1,5 @@
 ---
 title: "The Storyline"
-kicker: "Behind the book"
 dek: "How the chapters fit together: the arc, the recurring people, and the threads still open."
 permalink: /storyline/
 ---
@@ -50,10 +49,10 @@ Every chapter has three beats: **someone asks, a machine finds, someone checks.*
 
 ## Chapter map
 
-| # | When | Story | Field | AI involved | Label |
-|---|---|---|---|---|---|
+| # | When | Story | Field | AI involved |
+|---|---|---|---|---|
 {% for c in site.chapters -%}
-| {{ c.kicker }} | {{ c.when }} | [{{ c.title }}]({{ c.url | relative_url }}) | {{ c.field }} | {{ c.ai | default: "—" }} | {{ site.data.statuses[c.status].label }} |
+| {{ c.kicker }} | {{ c.when }} | [{{ c.title }}]({{ c.url | relative_url }}) | {{ c.field }} | {{ c.ai | default: "—" }} |
 {% endfor %}
 
 ## Notes for the next draft

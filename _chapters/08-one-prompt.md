@@ -6,25 +6,8 @@ field: "Mathematics"
 ai: "GPT-5.4 Pro"
 part: "Part Two · Spring and Summer"
 dek: "An idle Monday afternoon, a sixty-year-old problem, and the mathematician who had spent years on its neighbours. Plus a customer-service worker who found a second life."
-status: formal
-status_note: "Checked in Lean, then reworked by two leading experts."
 how_we_know: |
   Price's proof of Erdős Problem 1196 was formally verified in Lean, and Jared Duker Lichtman and Terence Tao reworked it into a shorter human-readable argument. A paper by Barreto, Price, Lichtman, Tao and others followed in May (arXiv 2605.00301). Price's account is from Scientific American (April 24, 2026); Lichtman's history is from Quanta Magazine (2022) and Scientific American; Wouter van Doorn's story is from Quanta Magazine (August 2026).
-people:
-  - name: "Liam Price"
-    role: "Amateur, 23"
-  - name: "Kevin Barreto"
-    role: "Cambridge undergraduate; Price's occasional collaborator"
-  - name: "Jared Duker Lichtman"
-    role: "Stanford; proved Erdős's primitive set conjecture in 2022"
-  - name: "Carl Pomerance"
-    role: "Dartmouth; Lichtman's undergraduate adviser"
-  - name: "James Maynard"
-    role: "Oxford; Lichtman's doctoral adviser"
-  - name: "Terence Tao"
-    role: "UCLA"
-  - name: "Wouter van Doorn"
-    role: "Works in customer-service support; amateur mathematician"
 sources:
   - title: "An amateur just solved a 60-year-old math problem—by asking AI — Scientific American (Apr 24, 2026)"
     url: "https://www.scientificamerican.com/article/amateur-armed-with-chatgpt-vibe-maths-a-60-year-old-problem/"

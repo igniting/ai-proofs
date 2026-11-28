@@ -6,16 +6,17 @@ A storybook about discoveries made with AI in 2026: the people who asked, the ma
 
 ## How it's built
 
-It's a plain [Jekyll](https://jekyllrb.com/) site, built and deployed by GitHub Actions on every push to `main` (`.github/workflows/pages.yml`).
+It's a plain [Jekyll](https://jekyllrb.com/) site, built and deployed by GitHub Actions on every push to `main` (`.github/workflows/pages.yml`). It is typeset in CMU Serif (Computer Modern Unicode), self-hosted in `assets/fonts/` under the SIL Open Font License (see `assets/fonts/OFL.txt`).
 
 ```
-_chapters/        one Markdown file per chapter (the filename number sets the order)
-_data/statuses.yml  the status labels ("Machine-checked proof", "Disputed", ...)
-_layouts/         page templates (home, chapter, page)
-assets/css/       the stylesheet
-index.md          the home page intro
-storyline.md      the story arc, recurring characters and chapter map
-about.md          the rules, sources policy and conflict-of-interest note
+_chapters/          one Markdown file per chapter (the filename number sets the order)
+_layouts/           home (title page + contents), chapter, page
+assets/css/         the stylesheet
+assets/fonts/       CMU Serif web fonts and their licence
+preface.md          front matter
+notes.html          back matter: per-chapter notes and sources, built from each chapter's front matter
+about.md            how the book was made, conflict of interest, note on the type
+storyline.md        working outline: arc, recurring characters, chapter map
 ```
 
 ### Writing or editing a chapter
@@ -25,25 +26,21 @@ Each chapter is a Markdown file with front matter like this:
 ```yaml
 ---
 title: "Problem 728"
-kicker: "Chapter 1"
-when: "January 2026"
-field: "Mathematics"
-part: "Part One · Winter"
-dek: "One-sentence summary shown under the title and on the contents card."
-status: formal            # a key from _data/statuses.yml
-status_note: "Short, specific note on how far it's been checked."
+kicker: "Chapter 1"            # or "Prologue" / "Epilogue"
+when: "January 2026"           # shown in the contents
+part: "Part One · Winter"      # "_front" or "_back" for prologue/epilogue
+field: "Mathematics"           # used on the storyline page
+ai: "GPT-5.2 Pro"              # used on the storyline page
+dek: "One-sentence summary, used for link previews."
 how_we_know: |
-  Who checked it, and how.
-people:
-  - name: "Kevin Barreto"
-    role: "Cambridge undergraduate"
+  Who checked it, and how. Appears in the Notes.
 sources:
   - title: "Article title — Publication"
     url: "https://..."
 ---
 ```
 
-Rules of the book: no invented quotes or scenes; every quote must trace to a listed source; company claims are labelled as such.
+Rules of the book: no invented quotes or scenes; every quote must trace to a source listed in that chapter's front matter.
 
 ### Preview locally
 

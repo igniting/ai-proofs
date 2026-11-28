@@ -4,20 +4,10 @@ kicker: "Prologue"
 when: "1913 to December 25, 2025"
 field: "Mathematics"
 ai: "An unnamed LLM"
-part: "Prologue"
-part_blurb: "The first lesson of 2026 arrived a week early."
+part: "_front"
 dek: "A wandering mathematician's thousand unsolved problems, a website built for one person, and a celebration that lasted a few hours."
-status: rediscovered
-status_note: "Erdős had already solved it in 1977."
 how_we_know: |
   Erdős's life is drawn from Wikipedia and Quanta Magazine. Bloom's account of building the site, Barreto's Christmas post and the 1977 paper that answered it are from Quanta Magazine's reporting (August 2026). Kevin Weil's October 2025 post and its deletion are from The New York Times (January 2026). Barreto's background is from an interview with Varsity, the Cambridge student newspaper (February 2026).
-people:
-  - name: "Paul Erdős"
-    role: "Hungarian mathematician, 1913–1996"
-  - name: "Thomas Bloom"
-    role: "Mathematician at Manchester; built erdosproblems.com"
-  - name: "Kevin Barreto"
-    role: "Cambridge undergraduate"
 sources:
   - title: "Paul Erdős — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Paul_Erd%C5%91s"

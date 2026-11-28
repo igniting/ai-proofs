@@ -6,17 +6,8 @@ field: "Astronomy"
 ai: "AnomalyMatch, ESA's own neural network"
 part: "Part One · Winter"
 dek: "Thirty-five years of Hubble pictures, a neural network trained to notice the strange, and two astronomers who looked at every one of its favourites."
-status: reviewed
-status_note: "Published in Astronomy & Astrophysics; every top candidate inspected by hand."
 how_we_know: |
   The study was peer-reviewed and published in *Astronomy & Astrophysics* (O'Ryan & Gómez, A&A 704, A227). The network only ranked candidates; the two researchers inspected the top-ranked ones themselves. ESA's release gives the total both as "nearly 1400" and "more than 1300" true anomalies: the network's shortlist held nearly 1,400 objects, and about 1,300 of them survived human review. The category counts (417 mergers, 86 lens candidates, 35 jellyfish galaxies) are as reported by Universe Today from the paper.
-people:
-  - name: "David O'Ryan"
-    role: "ESA, European Space Astronomy Centre; lead author"
-  - name: "Pablo Gómez"
-    role: "ESA, European Space Astronomy Centre; co-author"
-  - name: "Hanny van Arkel"
-    role: "Dutch schoolteacher and Galaxy Zoo volunteer (2007)"
 sources:
   - title: "Researchers discover hundreds of cosmic anomalies with help from AI — ESA/Hubble heic2603"
     url: "https://esahubble.org/news/heic2603/"

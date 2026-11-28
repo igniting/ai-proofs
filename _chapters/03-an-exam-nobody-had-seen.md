@@ -6,27 +6,8 @@ field: "Mathematics"
 ai: "Several AI systems"
 part: "Part One · Winter"
 dek: "Tired of advertisements dressed up as research, eleven mathematicians wrote a test from their own unpublished work, and locked the answers away."
-status: checked
-status_note: "Second round graded by about thirty expert mathematicians."
 how_we_know: |
   The setup and first-round results come from the organisers' paper (arXiv 2602.05192) and Scientific American's reporting on February 9 and 14. The second round was formally graded by roughly thirty expert mathematicians; results were posted on the First Proof website on June 10, with a write-up on arXiv (2606.18119). OpenAI's first-round claims were its own and were not graded by the organisers.
-people:
-  - name: "Daniel Spielman"
-    role: "Yale; one of the eleven organisers"
-  - name: "Mohammed Abouzaid"
-    role: "Stanford; one of the eleven organisers"
-  - name: "Lauren Williams"
-    role: "Harvard; one of the eleven organisers"
-  - name: "Martin Hairer"
-    role: "Fields medalist (2014); one of the eleven organisers"
-  - name: "Andrew Sutherland"
-    role: "MIT (outside comment)"
-  - name: "Daniel Litt"
-    role: "University of Toronto (outside comment)"
-  - name: "Kevin Barreto"
-    role: "Cambridge undergraduate (outside comment)"
-  - name: "Scott Armstrong"
-    role: "Sorbonne (outside comment)"
 sources:
   - title: "First Proof — arXiv 2602.05192"
     url: "https://arxiv.org/abs/2602.05192"

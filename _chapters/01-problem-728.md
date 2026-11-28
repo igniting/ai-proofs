@@ -5,23 +5,9 @@ when: "January 2026"
 field: "Mathematics"
 ai: "GPT-5.2 Pro; Harmonic's Aristotle (Lean)"
 part: "Part One · Winter"
-part_blurb: "Amateurs, a legend and a test nobody could cheat on."
 dek: "Two young amateurs who met on Discord learned to coax a chatbot, check its work, and look in the library first. In January, it paid off."
-status: formal
-status_note: "Proof checked in Lean; no earlier solution found."
 how_we_know: |
   The proof was translated into Lean, a language in which a computer checks every logical step, using Harmonic's Aristotle system, and written up on arXiv (2601.07421). People on erdosproblems.com searched the literature and found no earlier solution. Varsity noted that the proof used "arguments similar to earlier work." The account of Barreto and Price's methods is from Quanta Magazine and Varsity; Tao's and Bloom's comments are from The New York Times and TechCrunch (January 2026).
-people:
-  - name: "Kevin Barreto"
-    role: "Cambridge undergraduate"
-  - name: "Liam Price"
-    role: "Amateur; left college before finishing"
-  - name: "Nat Sothanaphan"
-    role: "Software engineer and prolific forum participant"
-  - name: "Terence Tao"
-    role: "Mathematician at UCLA"
-  - name: "Thomas Bloom"
-    role: "Mathematician at Manchester; runs erdosproblems.com"
 sources:
   - title: "Why the Legendary Erdős Problems Are Falling to AI — Quanta Magazine (Aug 3, 2026)"
     url: "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/"

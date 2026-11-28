@@ -6,23 +6,8 @@ field: "Computer science"
 ai: "Claude Opus 4.6; later GPT-5.3-codex, GPT-5.4 Pro, Claude Sonnet 4.6"
 part: "Part One · Winter"
 dek: "Three years after dismissing chatbots, Donald Knuth learned that one had solved an open problem from the book in progress. What followed was a joyful, crowded month."
-status: formal
-status_note: "Knuth proved the construction; the proof was checked in Lean."
 how_we_know: |
   Filip Stappers tested Claude's program for every odd *m* from 3 to 101. Knuth then wrote a proof that it always works, and Kim Morrison formalised that proof in Lean by March 4. The even case was settled by others; their programs and proofs are linked from Knuth's note. Everything quoted here is from Knuth's own writing: "Claude's Cycles" (28 February 2026, revised 14 April 2026) and the 2023 ChatGPT note.
-people:
-  - name: "Donald Knuth"
-    role: "Stanford; author of The Art of Computer Programming"
-  - name: "Filip Stappers"
-    role: "Knuth's friend, who put the problem to Claude"
-  - name: "Kim Morrison"
-    role: "Lean community; formalised Knuth's proof"
-  - name: "Ho Boon Suan"
-    role: "Singapore; cracked the even case with GPT models"
-  - name: "Exocija"
-    role: "Anonymous correspondent; found a simpler odd construction"
-  - name: "Keston Aquino-Michaels"
-    role: "Combined GPT and Claude agents; found a simpler even construction"
 sources:
   - title: "Claude's Cycles — Donald Knuth (PDF)"
     url: "https://cs.stanford.edu/~knuth/papers/claude-cycles.pdf"

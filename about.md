@@ -1,25 +1,17 @@
 ---
-title: "How This Book Was Made"
-kicker: "Behind the book"
-dek: "The rules, the sources, and a conflict of interest you should know about."
+title: "About This Book"
 permalink: /about/
+dek: "How the book was made, a conflict of interest, and a note on the type."
 ---
 
-## The rules
+This book was researched from public sources and drafted with help from Claude, an AI model made by Anthropic. Every quotation comes from a published source, listed in the [Notes](../notes/). No scenes, thoughts or dialogue have been invented. Where a quotation reached us secondhand, the text says so, and where sources disagree, the Notes give both.
 
-1. **No invented quotes, scenes or thoughts.** Every quotation comes from a source listed at the end of its chapter. When a quote reached us secondhand, the text says so ("as quoted in…").
-2. **Company claims are labelled as company claims.** Many of these stories were first announced by AI companies. Each chapter's "How we know" box separates what the company said from what outsiders have checked.
-3. **When sources disagree, we say so.** For example, ESA gives the Hubble count both as "nearly 1400" and "more than 1300"; the chapter uses the more careful figure and says why.
-4. **Every chapter carries a status label.** It is about the chapter's central claim, as of the date below. Labels will go out of date; that's the point of dating them.
+Several chapters concern Anthropic's own models (Chapters 5, 6, 12 and 13), and Levent Alpöge, at the centre of Chapter 13, works at Anthropic. OpenAI's models appear in even more chapters. Announcements by AI companies have been treated as claims, and the Notes say where outside checking had or had not happened. Readers should still bear in mind who helped write the book.
 
-## A conflict of interest
+The book is written as of 28 November 2026. The stories in Chapters 10 and 13 were still developing.
 
-This book was researched and drafted with help from Claude, an AI model made by Anthropic. Several chapters are about Anthropic's models (Chapters 5, 6, 12 and 13), and one of the central figures, Levent Alpöge, works at Anthropic. OpenAI's models appear in even more chapters. We have tried to treat every company's announcements the same way: as claims to be checked, with the checking described. You should still read those chapters knowing who helped write them.
+Corrections are welcome: please [open an issue]({{ site.repo }}/issues) with a link to a better source. A working outline of the book, with its arc and recurring characters, is on the [storyline](../storyline/) page.
 
-## Dates
+## A note on the type
 
-Written as of **November 27, 2026**. Chapters 10 (Navier–Stokes) and 13 (Riemann Hypothesis) are developing stories.
-
-## Corrections
-
-If something here is wrong, out of date or unfair, please [open an issue on GitHub]({{ site.repo }}/issues) with a link to a better source. Corrections will be noted in the chapter.
+This book is set in CMU Serif, a Unicode version of Computer Modern, the typeface Donald Knuth designed in the late 1970s for TeX, the typesetting system Knuth created. It is the face of almost every mathematics paper written in the past forty years, and so it seemed the right one for a book in which Knuth appears, and in which so much of the story is told in proofs. The fonts are used under the SIL Open Font License.

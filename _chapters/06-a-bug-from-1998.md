@@ -5,19 +5,9 @@ when: "April 7, 2026"
 field: "Computer security"
 ai: "Claude Mythos Preview"
 part: "Part Two · Spring and Summer"
-part_blurb: "The machines leave the maths department, and the professionals start paying attention."
 dek: "A model went looking for security holes and found ones that had survived decades of expert review. The people on the other end were not all impressed."
-status: checked
-status_note: "The named bugs are patched and public; the overall totals are Anthropic's own count."
 how_we_know: |
   The OpenBSD bug was fixed in a public OpenBSD patch (7.8 errata 025), and the FreeBSD flaw has a public CVE (CVE-2026-4747). The total number of vulnerabilities, the costs and the triage figures are Anthropic's own account. Heise questioned how dramatic the OpenBSD bug really was. Forum reactions are quoted from public FreeBSD forum posts, identified by username. Most findings had not been disclosed when the report went out, by design.
-people:
-  - name: "Nicholas Carlini"
-    role: "Anthropic researcher"
-  - name: "OpenBSD and FreeBSD developers"
-    role: "Who received the reports and wrote the fixes"
-  - name: "Michael Plura"
-    role: "Heise journalist"
 sources:
   - title: "Claude Mythos Preview — Anthropic Frontier Red Team (Apr 7, 2026)"
     url: "https://www.anthropic.com/research/mythos-preview"

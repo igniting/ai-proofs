@@ -1,4 +1,0 @@
-{%- assign s = site.data.statuses[include.status] -%}
-{%- if s -%}
-<span class="status status--{{ include.status }}" title="{{ s.blurb | escape }}">{{ s.label }}</span>
-{%- endif -%}

@@ -1,69 +1,35 @@
 ---
 layout: default
 ---
-<section class="cover">
-  <div class="wrap cover-inner">
-    <svg class="cover-mark" viewBox="-12 -10 24 20" role="img" aria-label="Seven points, every connected pair exactly one unit apart">
-      <g class="cover-mark-lines">
-        <path d="M0 0L8 0M0 0L4 6.93M0 0L-4 6.93M0 0L-8 0M0 0L-4 -6.93M0 0L4 -6.93M8 0L4 6.93L-4 6.93L-8 0L-4 -6.93L4 -6.93Z"/>
-      </g>
-      <g class="cover-mark-dots">
-        <circle r="1.3"/><circle cx="8" r="1.3"/><circle cx="-8" r="1.3"/>
-        <circle cx="4" cy="6.93" r="1.3"/><circle cx="-4" cy="6.93" r="1.3"/>
-        <circle cx="4" cy="-6.93" r="1.3"/><circle cx="-4" cy="-6.93" r="1.3"/>
-      </g>
-    </svg>
-    <p class="cover-kicker">A storybook · 2026</p>
-    <h1 class="cover-title">{{ site.title }}</h1>
-    <p class="cover-sub">{{ site.subtitle }}</p>
-    <a class="cover-cta" href="{{ site.chapters.first.url | relative_url }}">Start reading</a>
-  </div>
+<section class="titlepage measure">
+  <h1>{{ site.title }}</h1>
+  <p class="subtitle">{{ site.subtitle }}</p>
+  <p class="imprint">2026</p>
 </section>
 
-<div class="wrap home">
-  <div class="prose intro">
-    {{ content }}
-  </div>
-
-  <section id="contents" class="contents" aria-labelledby="contents-heading">
-    <h2 id="contents-heading" class="contents-heading">Contents</h2>
-    {% assign parts = site.chapters | group_by: "part" %}
-    {% for part in parts %}
-    <div class="part">
-      <h3 class="part-title">{{ part.name }}</h3>
-      {% assign first = part.items | first %}
-      {% if first.part_blurb %}<p class="part-blurb">{{ first.part_blurb }}</p>{% endif %}
-      <ol class="cards">
-        {% for c in part.items %}
-        <li class="card">
-          <a href="{{ c.url | relative_url }}">
-            {%- assign words = c.content | strip_html | number_of_words -%}
-            <span class="card-meta">{{ c.kicker }} · {{ c.when }} · {{ words | divided_by: 230 | plus: 1 }} min</span>
-            <span class="card-title">{{ c.title }}</span>
-            <span class="card-dek">{{ c.dek }}</span>
-            <span class="card-foot">
-              <span class="card-field">{{ c.field }}</span>
-              {% include status.html status=c.status %}
-            </span>
-          </a>
-        </li>
-        {% endfor %}
-      </ol>
-    </div>
-    {% endfor %}
-  </section>
-
-  <section class="legend" aria-labelledby="legend-heading">
-    <h2 id="legend-heading">Reading the labels</h2>
-    <p>Each chapter carries one label saying how much weight its central claim can bear today. They are deliberately blunt.</p>
-    <dl>
-      {% for s in site.data.statuses %}
-      {% assign key = s[0] %}
-      <div>
-        <dt>{% include status.html status=key %}</dt>
-        <dd>{{ s[1].blurb }}</dd>
-      </div>
-      {% endfor %}
-    </dl>
-  </section>
-</div>
+<section id="contents" class="contents measure" aria-labelledby="contents-heading">
+  <h2 id="contents-heading" class="chapter-like">Contents</h2>
+  <ol class="toc">
+    <li class="toc-entry toc-front"><a href="{{ '/preface/' | relative_url }}"><span class="toc-title">Preface</span></a></li>
+    {%- assign parts = site.chapters | group_by: "part" -%}
+    {%- for part in parts -%}
+      {%- assign lead = part.name | slice: 0 -%}
+      {%- if lead != "_" %}
+    <li class="toc-part">{{ part.name }}</li>
+      {%- endif -%}
+      {%- for c in part.items -%}
+        {%- assign num = c.kicker | remove: "Chapter " -%}
+    <li class="toc-entry{% if c.kicker contains 'Chapter' %}{% else %} toc-front{% endif %}">
+      <a href="{{ c.url | relative_url }}">
+        {%- if c.kicker contains "Chapter" -%}<span class="toc-num">{{ num }}</span>{%- else -%}<span class="toc-num toc-word">{{ c.kicker }}</span>{%- endif -%}
+        <span class="toc-title">{{ c.title }}</span>
+        <span class="toc-dots" aria-hidden="true"></span>
+        <span class="toc-date">{{ c.when }}</span>
+      </a>
+    </li>
+      {%- endfor -%}
+    {%- endfor %}
+    <li class="toc-entry toc-back toc-back-first"><a href="{{ '/notes/' | relative_url }}"><span class="toc-title">Notes</span></a></li>
+    <li class="toc-entry toc-back"><a href="{{ '/about/' | relative_url }}"><span class="toc-title">About this book</span></a></li>
+  </ol>
+</section>

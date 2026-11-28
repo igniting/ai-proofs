@@ -6,19 +6,8 @@ field: "Mathematics"
 ai: "An internal OpenAI model"
 part: "Part Two · Spring and Summer"
 dek: "An eighty-year-old guess about dots on paper falls to an AI, the experts call it beautiful, and a Fields medalist leaves for OpenAI."
-status: checked
-status_note: "Checked and rewritten by nine outside mathematicians."
 how_we_know: |
   Nine mathematicians, including Noga Alon, Tim Gowers and Melanie Matchett Wood, published "a short, digested, human-verified version" of the AI's construction the same day (arXiv 2605.20695). Humans built on it within weeks. The companion paper notes the proof was "expositionally refined through human interactions with Codex." Reactions are from the companion paper, Science News (June 8, 2026), IFLScience (July 15, 2026) and Quanta Magazine; the "50 percent of trials" figure is Science News's paraphrase of OpenAI, which has not released the underlying data. Tsimerman's move is reported by BetaKit, The Decoder and Quanta.
-people:
-  - name: "Daniel Litt, Will Sawin, Jacob Tsimerman, Noga Alon, Tim Gowers, Melanie Matchett Wood"
-    role: "Among the nine authors of the companion paper"
-  - name: "Thomas Bloom"
-    role: "Manchester; runs erdosproblems.com"
-  - name: "Sébastien Bubeck"
-    role: "OpenAI"
-  - name: "Thomas Chen"
-    role: "UT Austin"
 sources:
   - title: "An OpenAI model disproves a central conjecture in discrete geometry — OpenAI (May 20, 2026)"
     url: "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"

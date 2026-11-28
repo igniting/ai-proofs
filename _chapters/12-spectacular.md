@@ -6,15 +6,8 @@ field: "Biology"
 ai: "About 950 Claude agents"
 part: "Part Three · Autumn"
 dek: "Nine hundred and fifty AI agents searched DNA for most of a day. One of them got excited."
-status: early
-status_note: "Preprint; what the system does is still unknown."
 how_we_know: |
   This is Anthropic's own account, plus coverage by The Next Web and Interesting Engineering; the preprint had not been peer-reviewed when it was announced. Numbers differ slightly between sources (about 950 agents and 21 hours in Anthropic's post; 949 sessions and 21.5 hours in TNW's reading of the preprint). Human scientists did all the lab work. This book was drafted with Claude, an Anthropic model.
-people:
-  - name: "Anthropic's molecular biology team"
-    role: "Wrote the prompt and did the lab work"
-  - name: "Feng Zhang"
-    role: "MIT and Broad Institute; CRISPR pioneer (outside reviewer)"
 sources:
   - title: "Claude discovers a novel enzyme system with CRISPR-like repeats — Anthropic (Sep 23, 2026)"
     url: "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system"
