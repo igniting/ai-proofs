@@ -34,6 +34,7 @@ defaults:
 
 exclude:
   - README.md
+  - video
   - Gemfile
   - Gemfile.lock
   - vendor

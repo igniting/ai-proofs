@@ -1,0 +1,7 @@
+work/
+voices
+out/
+scenes.json
+__pycache__/
+*.wav
+*.m4a

@@ -1,0 +1,177 @@
+---
+title: "The Film"
+permalink: /film/
+dek: "A 23-minute documentary companion to the book: the teachers, the students and the machines between them, told in their own words."
+---
+
+<figure class="film">
+  <video controls preload="metadata" playsinline poster="{{ '/assets/film/poster.jpg' | relative_url }}">
+    <source src="{{ '/assets/film/the-year-ai-started-finding-things.mp4' | relative_url }}" type="video/mp4">
+    <track kind="subtitles" srclang="en" label="English" src="{{ '/assets/film/the-year-ai-started-finding-things.vtt' | relative_url }}" default>
+    <a href="{{ '/assets/film/the-year-ai-started-finding-things.mp4' | relative_url }}">Download the film (MP4)</a>
+  </video>
+  <figcaption>23 minutes · narrated by a synthetic voice · subtitles available</figcaption>
+</figure>
+
+The film tells the book's story from the morning the Riemann hypothesis was claimed twice, and adds what people said on Numberphile and elsewhere after the book's chapters end. It was written with Claude, an AI model made by Anthropic, one of the two companies at the centre of the story. The narration is synthetic. Every quotation is from a published source, listed below; quotations from Numberphile's podcast were taken from a machine transcription of the published audio. No footage from other films is used.
+
+## Transcript
+
+On Friday, the twentieth of November, 2026, the most famous unsolved problem in mathematics was claimed twice in one day.
+
+One proof was seventeen million lines of computer code, produced in six weeks by a mathematician working with an AI model. The other was nine hundred and forty pages, written by hand over nearly twelve years, and not finished. Within a day, the machine's proof had been certified correct. Nobody, its author included, could yet say why it was true.
+
+This is the story of how that day came about. Mathematics has always been passed down by hand, from teacher to student, one problem at a time. In 2026, a machine joined the chain.
+
+A note before we begin. This film has a synthetic narrator, and was written with Claude, an AI model made by Anthropic, one of the two companies at the centre of this story. Every quotation is from a published source, listed at the end.
+
+
+### Prologue · Epsilons
+
+Paul Erdős was born in Budapest in 1913, the only surviving child of two mathematics teachers. For most of an adult life, Erdős had no home and no job in the ordinary sense, travelling from one mathematician's house to the next with everything in a suitcase, and arriving at the door with the words “my brain is open.” Erdős wrote around fifteen hundred papers, with more than five hundred collaborators.
+
+Above all, Erdős gave problems away. Everywhere Erdős went, questions were left behind for other people to solve, often with a small cash prize attached. A colleague called Erdős “the absolute monarch of problem posers.” And Erdős had a word for children. A child was an “epsilon,” after the Greek letter mathematicians use for a very small quantity.
+
+In 1985, at the University of Adelaide, Erdős met a ten-year-old named Terence Tao. The epsilon grew up to win the Fields Medal, the highest honour in mathematics, and to become one of the most widely read mathematicians alive. When Erdős died, in 1996, more than a thousand of Erdős's problems were still open, waiting for someone younger to pick them up.
+
+
+### Part One · The Students
+
+> The first time a student answers a question, it's exciting for a different reason, because they've learned how to think.
+>
+> — Alex Kontorovich, July 2026
+
+In 2023, a young British mathematician named Thomas Bloom started gathering Erdős's problems onto a website, mostly for personal use, “kind of with the expectation that maybe nobody would use it.” It grew to about a thousand problems, from easy to fiendish, in one public list. Without quite meaning to, Bloom had built a benchmark. The AI companies noticed.
+
+Kevin Barreto was a Cambridge undergraduate, from a working-class immigrant family, and the first in it to go to university. The first year had gone badly. Barreto struggled with mental health, failed the exams, took a year out, and came back to start again. Barreto's hope was to do a PhD one day with James Maynard, an Oxford number theorist and Fields medalist.
+
+Early on Christmas morning 2025, Barreto and a collaborator, Liam Price, posted a proof of Erdős Problem 333, written by a language model. “We believe, to the best of our knowledge,” they wrote, “this is the first case of an LLM fully autonomously resolving an Erdos problem.” Within hours, someone pointed to a paper from 1977. Erdős had already solved it.
+
+“As someone who has fallen for this twice now,” Barreto said later, “it's quite gut-wrenching.” Ten days afterwards, they had a solution to Problem 728. This time they searched the literature first, and checked the proof in Lean, a language in which a computer checks every logical step. It held.
+
+Terence Tao, the ten-year-old from Adelaide, was watching closely, and had an image for the machines. “These AI tools, they're like jumping machines that can jump two meters in the air, higher than any human. Sometimes they jump in the wrong direction, and sometimes they crash, but sometimes they can reach the tops of the lowest walls that we couldn't reach before.”
+
+In April, Liam Price, twenty-three, with no advanced training in mathematics, pasted an Erdős problem into GPT-5.4 Pro on an idle Monday afternoon. “I didn't know what the problem was,” Price said. “I was just doing Erdős problems as I do sometimes, giving them to the AI and seeing what it can come up with.”
+
+It was Problem 1196, a cousin of the question Jared Duker Lichtman had carried for years, as an undergraduate and then through a doctorate at Oxford under James Maynard. Everyone before had started the same way. The machine hadn't. The humans, Tao said, “just collectively made a slight wrong turn at move one.” Erdős used to talk about “The Book,” an imaginary volume holding the most perfect proof of every theorem. “After reading the GPT5.4 proof of Erdős #1196,” Lichtman wrote, “I would say this is a Book Proof of the result.”
+
+Not every student on Bloom's site was young. Wouter van Doorn works in customer-service support, and once took six months off work to do nothing but think about numbers. When a commenter challenged one of van Doorn's arguments on the site, the commenter turned out to be Terence Tao, who came back after the explanation: “I see how your argument works now. Nice!” “Tom probably never really realized this,” van Doorn said of Bloom, “but for me it's honestly changed my life.”
+
+
+### Part Two · The Teachers
+
+> I myself shall certainly continue to leave such research to others.
+>
+> — Donald Knuth, April 2023
+
+In January, a black-hole physicist named Alex Lupsasca, by then working at OpenAI, made a phone call. “I called up Andy, who used to be my advisor,” Lupsasca said later, “and I said, ‘Hey, Andy, do you wanna come here to SF, visit OpenAI, and we can try to solve one of your problems in physics?’” Andy was Andrew Strominger of Harvard, whose group had been stuck for a year on a question about how gluons scatter.
+
+By Lupsasca's account, the model had solved it “before he even got off the plane.” Strominger, the sceptic, said: “There was a moment when I felt like I was working with a creative person,” and then added quickly that this was “all psychological.” A physics blog, Four Gravitons, was cooler. The AI, it said, had “reproduced roughly what an unusually bright student would be able to contribute over the course of a several-month project.”
+
+Strominger's own verdict was about the teachers. “I think it will empower us to do more, but we have to retool. Good scientists have to retool all the time.”
+
+At Stanford, Donald Knuth had tested ChatGPT in 2023, found that it “fouled up beautifully,” and decided to leave such research to others. Now, at eighty-eight, Knuth had been working for weeks on a puzzle for a new section of a book begun in the 1960s. A friend, Filip Stappers, put it to Claude Opus 4.6. About an hour and thirty-one explorations later, the model had a construction that worked.
+
+Knuth's note, dated the twenty-eighth of February, opens: “Shock! Shock! I learned yesterday that an open problem I'd been working on for several weeks had just been solved by Claude Opus 4.6.” Then Knuth did the part the machine hadn't, and wrote the proof that the construction always works. Within weeks, friends, strangers and models from both companies had solved the rest. And Knuth's website gained a new heading: “Help, I'm drowning!”
+
+In May, an OpenAI model overturned a belief going back to a question Erdős asked in 1946, about how many pairs of dots on a page can be exactly one unit apart. Jacob Tsimerman of Toronto, one of nine mathematicians who checked it, called it “a really impressive piece of work.” Noga Alon called it “the most spectacular single result.”
+
+
+### Part Three · The Lineage
+
+> AI-conceived ideas would never become fully alive and the crucial human transmission chain between mathematicians would be lost.
+>
+> — A Severe Misalignment of AI in Mathematics, September 2026
+
+In 1993, Andrew Wiles announced a proof of Fermat's Last Theorem, after years of work largely in secret. One of Wiles's doctoral students at Princeton was Manjul Bhargava, who won a Fields Medal in 2014. Bhargava, in turn, supervised the doctorate of Levent Alpöge, and remembered a student who “was slow to write up the new things he did, in part because he was always thinking about so many things.”
+
+Before that, at Harvard, Alpöge's undergraduate adviser had been Jacob Tsimerman, who had been trained at Princeton by Peter Sarnak. Sarnak's method was to hand out hard problems. Tsimerman would go away for a few months, come back, and report getting nowhere. Sarnak would say, “Great,” and hand over another. “The way you solve a problem is,” Sarnak said, “you have to understand where the difficulties are, and you have to fail and develop an intuition of where the answers are.”
+
+Of the undergraduate, Tsimerman wrote in a recommendation letter: “Often it seemed as if there was no way to proceed. But Levent enjoyed the challenge too much to stop.” In 2024, Alpöge took a job at Anthropic, with the title “member of technical staff.” Alpöge does not speak to the press.
+
+On the nineteenth of July, much of the world was watching the World Cup final. At nineteen minutes past ten that night, Eastern time, Alpöge posted a few lowercase lines. “hello there,” it began. “the jacobian conjecture is false.” Below was a counterexample to an eighty-seven-year-old conjecture. The question had come from a friend, Akhil Mathew. Alpöge also thanked “my other close friend fable for working during the world cup final.” Fable was Anthropic's newest model.
+
+Anyone could check it. Mathew, who had asked the question, called the shift “very rapid and very unsettling,” “especially for junior mathematicians.” And: “One can check out that it's correct, but it would be nice to be able to tell a story.”
+
+Four days later, Alpöge's old adviser, Jacob Tsimerman, was awarded the Fields Medal, and at the press conference announced a move to OpenAI, to work on AI safety. “I think AI will be better than mathematicians at doing math within two years,” Tsimerman told Quanta Magazine. And Tsimerman had stopped taking graduate students. “I don't know what to do with a grad student in math who's not very AI motivated.”
+
+Alpöge had another collaboration on the go, with Tristan Buckmaster of New York University, on the equations that describe how fluids move. Whether a smooth flow can suddenly blow up is one of the seven Millennium Prize Problems, with a million-dollar reward, and the rules allow a smooth outside force to push on the fluid. On the fifteenth of August, the pieces came together, for two related sets of equations, including the Euler equations, the frictionless cousin of Navier–Stokes.
+
+“I can say the first LLM generated proof Levent sent me was the most horrendous I have ever read,” Buckmaster wrote. They meant to take their time. Then, at the start of September, a rumour went round that Anthropic had solved a major open problem. “There was a leak from Anthropic directly,” Buckmaster said later.
+
+On Sunday the sixth, Buckmaster was asked onto a call with OpenAI. An internal model, Buckmaster was told, had produced a proof of forced blow-up for Navier–Stokes, by the same route the pair had chosen. By Buckmaster's account, one proposal was that Buckmaster alone write it up, without Alpöge, who worked for a competitor.
+
+“Did I think about the opportunity of being sole author?” Buckmaster said later. “Not for one second.” OpenAI's Sébastien Bubeck disputed parts of that account, denied ever asking for Alpöge to be removed as an author, and apologised for what Bubeck called “this extremely poor choice of words” on the call. OpenAI's chief executive, Sam Altman, said the company would have “greatly preferred coordination.”
+
+On the eighth of September, both sides published. OpenAI said a swarm of about ten thousand agents had reached its proof in eighty-eight hours. Buckmaster and Alpöge released their papers, rushed and rough. “The Euler writeup, in particular,” Buckmaster wrote, “can only be described as AI slop. I am sorry for this.” And the statement gave credit to one of the two Spanish mathematicians whose ideas they had built on: “I believe Luis Martínez-Zoroa deserves a Fields Medal.”
+
+“I have a two-month-old baby,” Buckmaster told Numberphile three weeks later, “and the week that everything happened, I probably averaged two hours' sleep every night.”
+
+Three days later, twenty-five Fields medalists published a statement called “A Severe Misalignment of AI in Mathematics.” Among them were two teachers from this story, Manjul Bhargava and James Maynard. “The goals of the AI companies and the goals of the mathematical community,” it said, “are severely misaligned.” It warned that “AI-conceived ideas would never become fully alive and the crucial human transmission chain between mathematicians would be lost.”
+
+In October, OpenAI released more than seven hundred papers at once, claiming solutions, proofs or counterexamples for three hundred and seventy-two open problems. Hugo Duminil-Copin, a Fields medalist and one of the signatories, told Le Monde it had “annihilated my field of research.”
+
+Talking to Numberphile, Duminil-Copin described going down the list. “I work in a beautiful field,” Duminil-Copin said, “and AI agrees with me, apparently.” “I was feeling a bit like a rabbit that was going to be crushed by a car, you know, in the light of the car. And I didn't know where to look.” And, as Duminil-Copin had told a webinar of French mathematicians: “I actually cried on Tuesday evening.”
+
+Many of those problems, Duminil-Copin said, were ones students had been working on: practising, improving, getting an understanding of mathematics. “We cannot get a blow like that every single six months,” Duminil-Copin said. “It's not a human speed. It's not something where we can make our students grow and we can make ideas grow.”
+
+Tao, talking to Numberphile the next day, called it a transition “from an era of proof scarcity to proof abundance.” “We found machines that can get these proofs for us,” Tao said, “and now we're drowning in proofs. But we're not getting all the understanding that we used to get.”
+
+What worried Tao most was the students. “There's certain types of training problems,” Tao said, “which should be set aside for students.” “But now we have this sort of strip mining of mathematics, where we have these huge machines that can sort of dynamite fish hundreds of problems at a time, and suddenly we're running out of good problems to assign to people.”
+
+“I guess we are seeing the end of the romantic era of mathematics,” Tao said, “the age of heroes.” Mathematics had held on to its quirks, Tao said: blackboards, special chalk, and “a lot of one-on-one advising individual grad students.” “Some things are being lost. And the question is, what can we keep that's valuable and what can we let go of?”
+
+Near the end, Tao was asked: is the Riemann hypothesis going to fall soon? “The Riemann hypothesis hasn't fallen,” Tao said, “but it's been dented quite a bit.” “I mean, something beyond current AI is needed. So maybe some combination of humans and AIs in 2050 or something will make a further progress. Who knows?”
+
+In 1859, Bernhard Riemann wrote a short paper about prime numbers, and in it a guess: that the important zeros of a certain function all lie on one line. If it is right, the primes are spread out about as regularly as they possibly could be. In August, an Anthropic model had raised the share of zeros known to lie on the line, and the company had added: “We don't expect that the techniques Claude used will lead to proving the Riemann hypothesis.”
+
+Levent Alpöge's timeline begins on the sixth of October. “This problem has been the sacred object in mathematics for me since my childhood,” Alpöge wrote. “It was my secret in my student days that my plans were for this problem in decades.” Six weeks later, the last entry in the timeline, dated the sixteenth of November, is three letters long. “GRH.”
+
+“Claude and I have had a great time together with such breadth in recent months,” Alpöge wrote, “but this time Claude far outpaced me near the finish line. No, Claude flew, and danced, and sparkled near that finish line.” Late on a Sunday night, Alpöge messaged Anthropic's chief executive, Dario Amodei: “Hypothetically, if I were to have . . .” Scientific American reported that Amodei asked Alpöge to wait until after the company's stock-market debut, that Friday.
+
+On Friday the twentieth, a four-page note went up. “I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis.” There was no ordinary paper, only the Lean code. Near the end came the thanks. The names included Manjul Bhargava and Peter Sarnak. “I want them to be proud.”
+
+The same day, the president of the American Mathematical Society, Ravi Vakil, posted a blog entry titled “Hurried Announcement.” It contained a proof of the generalized Riemann hypothesis by Alessandro Masullo, written entirely by a person, nearly twelve years in the making, and not finished. Masullo's doctoral adviser had been Brian Conrad, of Stanford.
+
+The next day, the groups that look after Lean issued a joint statement. “We hereby certify that both the statement and the proof of the Riemann Hypothesis are correct.” Andrew Sutherland of MIT called it “a human triumph, and a day for celebration.” Brian Conrad called the release, with no human-readable proof, “frankly completely outrageous.”
+
+“What Alpöge did,” said Maksym Radziwiłł of New York University, one of the names in the note's thanks, “is that he produced a formal proof that he does not understand. This certifies the statement as correct, but does not explain to us why it is correct.” Alpöge's note had promised that work: “to understand and impart understanding of this argument,” and “to write it properly.”
+
+There was more that Friday. Alpöge, Buckmaster and Matei Coiculescu posted blow-up for the unforced Euler equations, and Alpöge and Buckmaster posted blow-up for the unforced Navier–Stokes equations: a fluid simply left alone. Both came with Lean proofs. Neither had yet been peer-reviewed. Buckmaster's post was short. “After last time, we couldn't risk waiting, so the Navier–Stokes write-up is unpolished and heavily LLM-assisted.”
+
+A week after the announcement, Numberphile, which had followed the year one video at a time, sat down with James Maynard, Barreto's hoped-for teacher, and Lichtman's old adviser. Numberphile gave the interview its title: “No-one was close to solving The Riemann Hypothesis.”
+
+On the twenty-fourth of November, three mathematicians, Anurag Sahay, Will Sawin and Lior Silberman, used Tao's blog to launch a public project, open to anyone. One of its goals: “Obtaining a human-readable and understandable proof of RH and GRH.”
+
+Frank Calegari's blog, at the University of Chicago, has a page called “Work of my students.” “I keep pushing the message to students that understanding is the goal, and it's not a race to be the first to prove something by button pressing.” And: “if you are in it for the opportunity for understanding, you have much to look forward to.” The post ended: “Now the work on RH can begin.”
+
+And in the acknowledgements of nine hundred and forty pages that weren't ready, pushed into the world on the same day as a machine's, Alessandro Masullo wrote: “We are still here. We are very much alive. We are not going anywhere.”
+
+
+### Epilogue · Students
+
+Kevin Barreto, who once hoped to study with Maynard, had been weighing a year out at an AI lab. “It has been a long-time dream of mine,” Barreto had said, “to eventually work at DeepMind.” And Donald Knuth's thirtieth annual Christmas lecture at Stanford was set for the third of December. Its title: “Claude and The Art of Computer Programming.”
+
+And Wouter van Doorn, who once took six months off just to think about numbers, had been getting messages from strangers. They tended to start the same way. “I have this idea. Do you want to join me thinking about this?”
+
+## Sources
+
+- Erdős, Tao — Wikipedia; Quanta Magazine, “Why the Legendary Erdős Problems Are Falling to AI” (Aug 3, 2026)
+- Barreto, Price, Bloom — Quanta (Aug 2026); Varsity (Feb 6, 2026); The New York Times (Jan 2026); Scientific American (Apr 24, 2026)
+- Tao — Dwarkesh Podcast (Mar 20, 2026); Numberphile Podcast, “No More Heroes” (Oct 15, 2026)
+- Duminil-Copin — Le Monde; Numberphile Podcast, “The Strip Mining of Mathematical Proofs” (Oct 14, 2026)
+- Numberphile podcast quotes are from a machine transcription of the published audio.
+- Lichtman — X; Scientific American (2026) · van Doorn — Quanta (Aug 2026)
+- Lupsasca, Strominger — Latent Space (May 5, 2026); Harvard Gazette (Feb 19, 2026); 4 Gravitons (Mar 13, 2026)
+- Knuth — “Claude's Cycles” (Feb 28, 2026); answers to twenty questions (2023); Knuth's news page
+- Unit distances — The OpenAI Podcast, ep. 20; Science News (Jun 8, 2026); Quanta (Aug 2026)
+- Wiles, Bhargava, Sarnak, Tsimerman — Wikipedia; Quanta (Jul 23, 2026); Scientific American (Nov 24, 2026)
+- Jacobian conjecture — Alpöge on X (Jul 19, 2026); Smithsonian (Jul 27, 2026); Fortune
+- Navier–Stokes — Buckmaster, statement (Sep 8, 2026); Numberphile, “The Buckmaster Interview” (Sep 29, 2026); OpenAI (Sep 8, 2026); TechCrunch
+- Declaration — mathandai.org; Terence Tao's blog (Sep 11, 2026) · October release — The Conversation
+- Riemann — Alpöge, “A remark” (Nov 20, 2026); Lean FRO and Mathlib Initiative (Nov 21); Scientific American; The Next Web; Smithsonian (Nov 24)
+- Masullo — Ravi Vakil, “Hurried Announcement” (Nov 20); “The Music of the Primes” · Calegari — Persiflage (Nov 23, 2026)
+- Unforced Euler and Navier–Stokes — Terence Tao's blog (Nov 20, 2026); Buckmaster on Mastodon (Nov 20, 2026)
+- G.R.H. Polymath — guest post on Terence Tao's blog (Nov 24, 2026)
+- Maynard — Numberphile (Nov 27, 2026)
+- Narration: Piper text-to-speech. Type: CMU Serif. Written with Claude (Anthropic). No footage from other films is used.
