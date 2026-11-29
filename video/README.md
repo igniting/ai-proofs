@@ -1,6 +1,6 @@
 # The film
 
-A 23-minute documentary companion to the book, built from typeset cards over toned photographs, with a synthetic narrator. The published copy is on the site at `/film/` (files in `assets/film/`).
+A 25-minute documentary companion to the book, built from typeset cards over toned photographs, with a synthetic narrator. The published copy is on the site at `/film/` (files in `assets/film/`).
 
 Everything is generated from **`scenes.py`**: one entry per scene, with what appears on screen and the narration (`say`). Edit the script there; every quotation must trace to a source in `CREDITS`, the same rule as the book.
 
@@ -38,8 +38,8 @@ python3 make_page.py
 For the site, the master is re-encoded under GitHub's file-size limit:
 
 ```sh
-ffmpeg -i work/film.mp4 -map 0:v -map 0:a -c:v libx264 -preset slow -crf 28 -tune stillimage \
-  -c:a aac -b:a 96k -movflags +faststart ../assets/film/the-year-ai-started-finding-things.mp4
+ffmpeg -i work/film.mp4 -map 0:v -map 0:a -c:v libx264 -preset slow -crf 31 -pix_fmt yuv420p \
+  -ac 1 -c:a aac -b:a 64k -movflags +faststart ../assets/film/the-year-ai-started-finding-things.mp4
 ffmpeg -i work/subs.srt ../assets/film/the-year-ai-started-finding-things.vtt
 ```
 

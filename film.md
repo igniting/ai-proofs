@@ -1,7 +1,7 @@
 ---
 title: "The Film"
 permalink: /film/
-dek: "A 23-minute documentary companion to the book: the teachers, the students and the machines between them, told in their own words."
+dek: "A 25-minute documentary companion to the book: the teachers, the students and the machines between them, told in their own words."
 ---
 
 <figure class="film">
@@ -10,10 +10,10 @@ dek: "A 23-minute documentary companion to the book: the teachers, the students 
     <track kind="subtitles" srclang="en" label="English" src="{{ '/assets/film/the-year-ai-started-finding-things.vtt' | relative_url }}" default>
     <a href="{{ '/assets/film/the-year-ai-started-finding-things.mp4' | relative_url }}">Download the film (MP4)</a>
   </video>
-  <figcaption>23 minutes · narrated by a synthetic voice · subtitles available</figcaption>
+  <figcaption>25 minutes · narrated by a synthetic voice · subtitles available</figcaption>
 </figure>
 
-The film tells the book's story from the morning the Riemann hypothesis was claimed twice, and adds what people said on Numberphile and elsewhere after the book's chapters end. It was written with Claude, an AI model made by Anthropic, one of the two companies at the centre of the story. The narration is synthetic. Every quotation is from a published source, listed below; quotations from Numberphile's podcast were taken from a machine transcription of the published audio. No footage from other films is used.
+The film tells the book's story from the morning the Riemann hypothesis was claimed twice, and adds what people said on Numberphile and elsewhere after the book's chapters end. It was written with Claude, an AI model made by Anthropic, one of the two companies at the centre of the story. The narration is synthetic. Every quotation is from a published source, listed below; quotations from Numberphile's podcast were taken from a machine transcription of the published audio. No footage from other films is used; the background photographs are public domain or Creative Commons, toned and cropped for the film, and credited below.
 
 ## Transcript
 
@@ -174,4 +174,52 @@ And Wouter van Doorn, who once took six months off just to think about numbers, 
 - Unforced Euler and Navier–Stokes — Terence Tao's blog (Nov 20, 2026); Buckmaster on Mastodon (Nov 20, 2026)
 - G.R.H. Polymath — guest post on Terence Tao's blog (Nov 24, 2026)
 - Maynard — Numberphile (Nov 27, 2026)
-- Narration: Piper text-to-speech. Type: CMU Serif. Written with Claude (Anthropic). No footage from other films is used.
+- Narration: Kokoro text-to-speech (voice “Heart”), Apache 2.0. Type: CMU Serif. Written with Claude (Anthropic). No footage from other films is used.
+
+## Images
+
+- [Paul Erdős, Budapest, 1992](https://commons.wikimedia.org/wiki/File:Erdos_budapest_fall_1992.jpg) — Kmhkmh, CC BY 3.0, via Wikimedia Commons
+- [Bernhard Riemann](https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Bernhard_Riemann.jpeg) — Unknown photographer, Public domain, via Wikimedia Commons
+- [Terence Tao, IPAM, 2026](https://commons.wikimedia.org/wiki/File:Terence_Tao_at_IPAM%27s_Fireside_Chat_2026_(50m16s)_(cropped).jpg) — Institute for Pure & Applied Mathematics, CC BY 4.0, via Wikimedia Commons
+- [Donald Knuth](https://commons.wikimedia.org/wiki/File:Donald_Ervin_Knuth_(cropped).jpg) — Alex Handy, CC BY-SA 2.0, via Wikimedia Commons
+- [Jacob Tsimerman](https://commons.wikimedia.org/wiki/File:Jacob_Tsimerman2_c.Simons_Foundation.jpg) — Simons Foundation, CC BY 4.0, via Wikimedia Commons
+- [Frank Calegari lecturing](https://commons.wikimedia.org/wiki/File:SMRICalegariLecture.jpg) — Jayne Ion (ioncreative.com.au), CC BY-SA 4.0, via Wikimedia Commons
+- [Queens' College, Cambridge](https://commons.wikimedia.org/wiki/File:Cambridge_Queens%27_Gatehouse.JPG) — unknown, Public domain, via Wikimedia Commons
+- [Mathematical Institute, Oxford](https://commons.wikimedia.org/wiki/File:The_Mathematical_Institute_at_Oxford_University.jpg) — Alain Goriely, CC BY-SA 3.0, via Wikimedia Commons
+- [MetLife Stadium](https://commons.wikimedia.org/wiki/File:Metlife_stadium_(Aerial_view).jpg) — Anthony Quintano from Hillsborough, NJ, United States, CC BY 2.0, via Wikimedia Commons
+- [The Fields Medal](https://commons.wikimedia.org/wiki/File:FieldsMedalFront.jpg) — Stefan Zachow for the International Mathematical Union, Public domain, via Wikimedia Commons
+- [Messier 87, Hubble](https://commons.wikimedia.org/wiki/File:Messier_87_Hubble_WikiSky.jpg) — NASA, STScI, WikiSky, Public domain, via Wikimedia Commons
+- [Diophantus's Arithmetica with Fermat's note, 1670](https://commons.wikimedia.org/wiki/File:Diophantus-II-8-Fermat.jpg) — Pierre de Fermat, ed. Samuel de Fermat (1670); scan unknown, Public domain, via Wikimedia Commons
+- [Euclid's Elements, papyrus fragment](https://commons.wikimedia.org/wiki/File:P.Penn._Museum_inv._E02748_Euclid%27s_Elements_2.5.jpg) — University of Pennsylvania Museum of Archaeology and Anthropology, CC BY-SA 4.0, via Wikimedia Commons
+- [Homer E. Newell at a blackboard, NASA](https://commons.wikimedia.org/wiki/File:Homer_E_Newell_NASA.jpg) — NASA, Public domain, via Wikimedia Commons
+- [Bonython Hall, University of Adelaide](https://commons.wikimedia.org/wiki/File:Bonython_Hall_in_Adelaide,_September_2026_(028A0864).jpg) — Yu Chu Chin, CC BY-SA 4.0, via Wikimedia Commons
+- [Harvard Yard](https://commons.wikimedia.org/wiki/File:Harvard_Yard_in_autumn,_Boston,_Massachusetts,_2015.jpg) — Nina R from Africa, CC BY 2.0, via Wikimedia Commons
+- [Stanford Memorial Church](https://commons.wikimedia.org/wiki/File:Stanford_Memorial_Church_(2025)-L1007381.jpg) — Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons
+- [Stanford Main Quad](https://commons.wikimedia.org/wiki/File:Stanford_University_Main_Quad_-_7_June_2009.jpg) — Steve Jurvetson from Menlo Park, USA, CC BY 2.0, via Wikimedia Commons
+- [Nassau Hall, Princeton](https://commons.wikimedia.org/wiki/File:Cannon_Green_and_Nassau_Hall,_Princeton_University.jpg) — Ken Lund, CC BY-SA 2.0, via Wikimedia Commons
+- [Washington Square Park, New York](https://commons.wikimedia.org/wiki/File:Washington_Square_Arch-Isabella.jpg) — Isabella Ruffalo-Burgat, CC BY-SA 4.0, via Wikimedia Commons
+- [Washington Square Arch, New York](https://commons.wikimedia.org/wiki/File:Washington_Square_Arch_(40430304445).jpg) — Nan Palmero from San Antonio, TX, USA, CC BY 2.0, via Wikimedia Commons
+- [KU Leuven University Library](https://commons.wikimedia.org/wiki/File:2011-09-24_17.42_Leuven,_universiteitsbibliotheek_ceg74154_foto4.jpg) — Michielverbeek, CC BY-SA 3.0, via Wikimedia Commons
+- [University of Geneva](https://commons.wikimedia.org/wiki/File:University_of_Geneva_2015.jpg) — Dmitry A. Mottl, CC BY-SA 4.0, via Wikimedia Commons
+- [IHES, Bures-sur-Yvette](https://commons.wikimedia.org/wiki/File:IHES_main_building.jpg) — unknown, CC BY-SA 3.0, via Wikimedia Commons
+- [Oberwolfach Research Institute for Mathematics](https://commons.wikimedia.org/wiki/File:Oberwolfach_MFO_Feb_2020_b.jpg) — Christoph Aistleitner, CC0, via Wikimedia Commons
+- [Centre for Mathematical Sciences, Cambridge](https://commons.wikimedia.org/wiki/File:CMS_Central_Core_01.jpg) — Dmitry Tonkonog, CC BY-SA 3.0, via Wikimedia Commons
+- [Budapest from Gellért Hill](https://commons.wikimedia.org/wiki/File:View_from_Gell%C3%A9rt_Hill_to_the_Danube,_Hungary_-_Budapest_(28493220635).jpg) — Visions of Domino, CC BY 2.0, via Wikimedia Commons
+- [Bookshelves](https://commons.wikimedia.org/wiki/File:SanDiegoCityCollegeLearningResource_-_bookshelf.jpg) — Joe Crawford from Moorpark, California, USA, CC BY 2.0, via Wikimedia Commons
+- [Fine Hall, Princeton](https://commons.wikimedia.org/wiki/File:Department_of_Mathematics_-_Princeton_University_(55144842854).jpg) — ajay_suresh, CC BY 4.0, via Wikimedia Commons
+- [Gates Computer Science Building, Stanford](https://commons.wikimedia.org/wiki/File:Gates_Computer_Science_Building_-_panoramio.jpg) — Bohao Zhao, CC BY 3.0, via Wikimedia Commons
+- [Riemann zeta function, absolute value](https://commons.wikimedia.org/wiki/File:Riemann_zeta_function_absolute_value.png) — Conscious (Commons user), CC BY-SA 3.0, via Wikimedia Commons
+- [A unit distance graph](https://commons.wikimedia.org/wiki/File:Unit_distance_16_40.svg) — David Eppstein, CC0, via Wikimedia Commons
+- [A Hamiltonian cycle](https://commons.wikimedia.org/wiki/File:Hamiltonian_Cycle.svg) — Eyesinthefire, CC BY-SA 4.0, via Wikimedia Commons
+- [Laptops](https://commons.wikimedia.org/wiki/File:Laptop_collage.jpg) — Premeditated, Tom Page and others, CC BY 2.0, via Wikimedia Commons
+- [Snow at night, Verona](https://commons.wikimedia.org/wiki/File:Neve_a_Verona_17.01.2006_033.jpg) — Fabio Becchelli, CC BY 2.5 it, via Wikimedia Commons
+- [A lecture hall](https://commons.wikimedia.org/wiki/File:5th_Floor_Lecture_Hall.jpg) — Xbxg32000, CC BY-SA 3.0, via Wikimedia Commons
+- [Riemann zeta function visualisation](https://commons.wikimedia.org/wiki/File:Riemann0xf4240.png) — MULLIGANACEOUS (Commons user), CC BY-SA 4.0, via Wikimedia Commons
+- [Balta köz, Budapest, by Mór Erdélyi](https://commons.wikimedia.org/wiki/File:Balta_k%C3%B6z_Erd%C3%A9lyi_M%C3%B3r.jpg) — Mór Erdélyi, Public domain, via Wikimedia Commons
+- [M87* black hole, Event Horizon Telescope](https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg) — Event Horizon Telescope Collaboration, CC BY 4.0, via Wikimedia Commons
+- [Large-scale fractal motion of clouds](https://images.nasa.gov/details/GSFC_20171208_Archive_e001880) — NASA Goddard Space Flight Center, Public domain (NASA), via NASA Image and Video Library
+- [Von Kármán vortex streets, Terra/MISR](https://images.nasa.gov/details/PIA02648) — NASA/GSFC/JPL, MISR Team, Public domain (NASA), via NASA Image and Video Library
+- [Clouds off the Aleutian Islands, MODIS](https://images.nasa.gov/details/GSFC_20171208_Archive_e002158) — NASA Goddard Space Flight Center, Public domain (NASA), via NASA Image and Video Library
+- [Jovian Art, Juno](https://images.nasa.gov/details/PIA21383) — Roman Tkachenko, from NASA/JPL-Caltech/SwRI/MSSS data, CC BY, via NASA Image and Video Library
+- [Night lights from the International Space Station](https://images.nasa.gov/details/iss071e604388) — NASA, Public domain (NASA), via NASA Image and Video Library
+- [North America at night from the International Space Station](https://images.nasa.gov/details/iss070e062746) — NASA, Public domain (NASA), via NASA Image and Video Library

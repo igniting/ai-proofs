@@ -9,7 +9,7 @@ SPEED = float(os.environ.get("SPEED", "0.95"))  # Kokoro speaking rate
 LEN = float(os.environ.get("LENSCALE", "1.15"))  # Piper length scale
 WPS = float(os.environ.get("WPS", "2.6" if ENGINE == "kokoro" else "2.75"))  # target pace, words a second
 FPS = 25
-LEAD, TAIL, GAP = 0.55, 0.85, 0.32      # seconds of silence: before, after, between sentences
+LEAD, TAIL, GAP = 0.55, 0.7, 0.32      # seconds of silence: before, after, between sentences
 
 # Spellings for the speech engine only. On-screen text and subtitles keep the real spelling.
 SAY = [

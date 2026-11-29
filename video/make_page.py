@@ -34,7 +34,7 @@ def transcript():
 page = f"""---
 title: "The Film"
 permalink: /film/
-dek: "A 23-minute documentary companion to the book: the teachers, the students and the machines between them, told in their own words."
+dek: "A 25-minute documentary companion to the book: the teachers, the students and the machines between them, told in their own words."
 ---
 
 <figure class="film">
@@ -43,7 +43,7 @@ dek: "A 23-minute documentary companion to the book: the teachers, the students 
     <track kind="subtitles" srclang="en" label="English" src="{{{{ '/assets/film/the-year-ai-started-finding-things.vtt' | relative_url }}}}" default>
     <a href="{{{{ '/assets/film/the-year-ai-started-finding-things.mp4' | relative_url }}}}">Download the film (MP4)</a>
   </video>
-  <figcaption>23 minutes · narrated by a synthetic voice · subtitles available</figcaption>
+  <figcaption>25 minutes · narrated by a synthetic voice · subtitles available</figcaption>
 </figure>
 
 The film tells the book's story from the morning the Riemann hypothesis was claimed twice, and adds what people said on Numberphile and elsewhere after the book's chapters end. It was written with Claude, an AI model made by Anthropic, one of the two companies at the centre of the story. The narration is synthetic. Every quotation is from a published source, listed below; quotations from Numberphile's podcast were taken from a machine transcription of the published audio. No footage from other films is used; the background photographs are public domain or Creative Commons, toned and cropped for the film, and credited below.

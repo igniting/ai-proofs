@@ -57,7 +57,7 @@ jekyll serve --baseurl /ai-proofs
 
 ## The film
 
-A 23-minute documentary companion, built from typeset cards and a synthetic narrator, is at `/film/`. Its script lives in `video/scenes.py`; `video/README.md` explains how to rebuild it.
+A 25-minute documentary companion, built from typeset cards over toned photographs with a synthetic narrator, is at `/film/`. Its script lives in `video/scenes.py`; `video/README.md` explains how to rebuild it.
 
 ## Publishing
 

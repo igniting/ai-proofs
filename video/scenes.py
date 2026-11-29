@@ -372,8 +372,8 @@ CREDITS = [
  "<b>Maynard</b> — Numberphile (Nov 27, 2026)",
  "Narration: Kokoro text-to-speech (voice “Heart”), Apache 2.0. Type: CMU Serif. Written with Claude (Anthropic). No footage from other films is used.",
 ]
-add(type="credits", head="Sources", items=CREDITS[:10], min=12)
-add(type="credits", head="Sources, continued", items=CREDITS[10:], min=12)
+add(type="credits", head="Sources", items=CREDITS[:10], min=8)
+add(type="credits", head="Sources, continued", items=CREDITS[10:], min=8)
 
 # Background images: Wikimedia Commons, credited from images.json (written by fetch_images.py)
 import os as _os, html as _html
@@ -389,7 +389,7 @@ IMAGE_CREDITS = [f"<b>{_html.escape(v.get('label', k))}</b> — {_html.escape(v.
 if IMAGE_CREDITS:
     IMAGE_CREDITS.append("Images toned, cropped and darkened for the film; each remains under its original licence.")
     for k in range(0, len(IMAGE_CREDITS), 14):
-        add(type="credits", head="Images" if k == 0 else "Images, continued", items=IMAGE_CREDITS[k:k + 14], min=10)
+        add(type="credits", head="Images" if k == 0 else "Images, continued", items=IMAGE_CREDITS[k:k + 14], min=6)
 
 def _scene_text(sc):
     return " ".join(str(sc.get(k, "")) for k in ("say", "q", "head", "text", "part", "title", "sub", "kicker"))

@@ -272,4 +272,62 @@ And Wouter van Doorn, who once took six months off just to think about numbers, 
 - Unforced Euler and Navier–Stokes — Terence Tao's blog (Nov 20, 2026); Buckmaster on Mastodon (Nov 20, 2026)
 - G.R.H. Polymath — guest post on Terence Tao's blog (Nov 24, 2026)
 - Maynard — Numberphile (Nov 27, 2026)
-- Narration: Piper text-to-speech. Type: CMU Serif. Written with Claude (Anthropic). No footage from other films is used.
+- Narration: Kokoro text-to-speech (voice “Heart”), Apache 2.0. Type: CMU Serif. Written with Claude (Anthropic). No footage from other films is used.
+
+**[65] Images**
+
+- Paul Erdős, Budapest, 1992 — Kmhkmh, CC BY 3.0, via Wikimedia Commons
+- Bernhard Riemann — Unknown photographer, Public domain, via Wikimedia Commons
+- Terence Tao, IPAM, 2026 — Institute for Pure & Applied Mathematics, CC BY 4.0, via Wikimedia Commons
+- Donald Knuth — Alex Handy, CC BY-SA 2.0, via Wikimedia Commons
+- Jacob Tsimerman — Simons Foundation, CC BY 4.0, via Wikimedia Commons
+- Frank Calegari lecturing — Jayne Ion (ioncreative.com.au), CC BY-SA 4.0, via Wikimedia Commons
+- Queens' College, Cambridge — unknown, Public domain, via Wikimedia Commons
+- Mathematical Institute, Oxford — Alain Goriely, CC BY-SA 3.0, via Wikimedia Commons
+- MetLife Stadium — Anthony Quintano from Hillsborough, NJ, United States, CC BY 2.0, via Wikimedia Commons
+- The Fields Medal — Stefan Zachow for the International Mathematical Union, Public domain, via Wikimedia Commons
+- Messier 87, Hubble — NASA, STScI, WikiSky, Public domain, via Wikimedia Commons
+- Diophantus's Arithmetica with Fermat's note, 1670 — Pierre de Fermat, ed. Samuel de Fermat (1670); scan unknown, Public domain, via Wikimedia Commons
+- Euclid's Elements, papyrus fragment — University of Pennsylvania Museum of Archaeology and Anthropology, CC BY-SA 4.0, via Wikimedia Commons
+- Homer E. Newell at a blackboard, NASA — NASA, Public domain, via Wikimedia Commons
+
+**[66] Images, continued**
+
+- Bonython Hall, University of Adelaide — Yu Chu Chin, CC BY-SA 4.0, via Wikimedia Commons
+- Harvard Yard — Nina R from Africa, CC BY 2.0, via Wikimedia Commons
+- Stanford Memorial Church — Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons
+- Stanford Main Quad — Steve Jurvetson from Menlo Park, USA, CC BY 2.0, via Wikimedia Commons
+- Nassau Hall, Princeton — Ken Lund, CC BY-SA 2.0, via Wikimedia Commons
+- Washington Square Park, New York — Isabella Ruffalo-Burgat, CC BY-SA 4.0, via Wikimedia Commons
+- Washington Square Arch, New York — Nan Palmero from San Antonio, TX, USA, CC BY 2.0, via Wikimedia Commons
+- KU Leuven University Library — Michielverbeek, CC BY-SA 3.0, via Wikimedia Commons
+- University of Geneva — Dmitry A. Mottl, CC BY-SA 4.0, via Wikimedia Commons
+- IHES, Bures-sur-Yvette — unknown, CC BY-SA 3.0, via Wikimedia Commons
+- Oberwolfach Research Institute for Mathematics — Christoph Aistleitner, CC0, via Wikimedia Commons
+- Centre for Mathematical Sciences, Cambridge — Dmitry Tonkonog, CC BY-SA 3.0, via Wikimedia Commons
+- Budapest from Gellért Hill — Visions of Domino, CC BY 2.0, via Wikimedia Commons
+- Bookshelves — Joe Crawford from Moorpark, California, USA, CC BY 2.0, via Wikimedia Commons
+
+**[67] Images, continued**
+
+- Fine Hall, Princeton — ajay_suresh, CC BY 4.0, via Wikimedia Commons
+- Gates Computer Science Building, Stanford — Bohao Zhao, CC BY 3.0, via Wikimedia Commons
+- Riemann zeta function, absolute value — Conscious (Commons user), CC BY-SA 3.0, via Wikimedia Commons
+- A unit distance graph — David Eppstein, CC0, via Wikimedia Commons
+- A Hamiltonian cycle — Eyesinthefire, CC BY-SA 4.0, via Wikimedia Commons
+- Laptops — Premeditated, Tom Page and others, CC BY 2.0, via Wikimedia Commons
+- Snow at night, Verona — Fabio Becchelli, CC BY 2.5 it, via Wikimedia Commons
+- A lecture hall — Xbxg32000, CC BY-SA 3.0, via Wikimedia Commons
+- Riemann zeta function visualisation — MULLIGANACEOUS (Commons user), CC BY-SA 4.0, via Wikimedia Commons
+- Balta köz, Budapest, by Mór Erdélyi — Mór Erdélyi, Public domain, via Wikimedia Commons
+- M87* black hole, Event Horizon Telescope — Event Horizon Telescope Collaboration, CC BY 4.0, via Wikimedia Commons
+- Large-scale fractal motion of clouds — NASA Goddard Space Flight Center, Public domain (NASA)
+- Von Kármán vortex streets, Terra/MISR — NASA/GSFC/JPL, MISR Team, Public domain (NASA)
+- Clouds off the Aleutian Islands, MODIS — NASA Goddard Space Flight Center, Public domain (NASA)
+
+**[68] Images, continued**
+
+- Jovian Art, Juno — Roman Tkachenko, from NASA/JPL-Caltech/SwRI/MSSS data, CC BY
+- Night lights from the International Space Station — NASA, Public domain (NASA)
+- North America at night from the International Space Station — NASA, Public domain (NASA)
+- Images toned, cropped and darkened for the film; each remains under its original licence.
