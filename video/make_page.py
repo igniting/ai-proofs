@@ -14,7 +14,7 @@ def image_credits():
     for k, v in IMAGES.items():
         if k in used and v.get("ok"):
             where = "NASA Image and Video Library" if v.get("nasa_id") else "Wikimedia Commons"
-            rows.append(f"- [{v['label']}]({v['page']}) — {v.get('artist') or 'unknown'}, {v.get('license', '')}, via {where}")
+            rows.append(f"- [{v['label']}]({v['page']}) — {v.get('credit_override') or v.get('artist') or 'unknown'}, {v.get('license', '')}, via {where}")
     return "\n".join(rows)
 
 def transcript():

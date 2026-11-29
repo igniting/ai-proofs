@@ -5,7 +5,7 @@ queries.json: {"key": "search terms", ...}. Results keep only public-domain, CC0
 """
 import json, os, re, sys, time, html, urllib.parse, urllib.request, urllib.error
 
-UA = "DocumentaryImageResearch/1.0 (non-commercial; low request rate)"
+UA = "ai-proofs-film/1.0 (https://github.com/igniting/ai-proofs; documentary background images, low request rate) python-urllib"
 API = "https://commons.wikimedia.org/w/api.php"
 OK = re.compile(r"^(public domain|pd|cc0|cc by(-sa)? ?\d|cc-by(-sa)?-\d)", re.I)
 BAD = re.compile(r"\b(nc|nd)\b|non-?commercial|no ?deriv|fair use", re.I)

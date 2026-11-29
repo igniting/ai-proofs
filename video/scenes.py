@@ -286,7 +286,7 @@ add(type="title", title="The Year AI Started Finding Things", sub="The book: ign
 # ---------------------------------------------------------------- backgrounds
 # Each scene gets an image from images.json (all public domain or CC; credited at the end).
 # Matched by a fragment of the scene's text; "panel" puts a portrait on the right with the text on the left.
-# A portrait appears only beside the person who is speaking or being described, never beside someone else's words.
+# A portrait (or any photo of an identifiable person) appears only beside that person's own words or story.
 BACKGROUNDS = [
     ("the most famous unsolved problem in mathematics was claimed twice", "zeta_glow", {}),
     ("One proof was seventeen million lines", "zeta_plot", {}),
@@ -331,7 +331,7 @@ BACKGROUNDS = [
     ("ones students had been working on", "geneva", {}),
     ("from an era of proof scarcity to proof abundance", "tao", {"mode": "panel", "bgpos": "center 25%"}),
     ("What worried Tao most was the students", "cms", {"bgpos": "center 60%"}),
-    ("the end of the romantic era of mathematics", "blackboard", {"bgpos": "center 40%"}),
+    ("the end of the romantic era of mathematics", "oberwolfach", {"bgpos": "center 60%"}),
     ("is the Riemann hypothesis going to fall soon", "zeta_plot", {"bgpos": "center 55%"}),
     ("In 1859, Bernhard Riemann wrote", "riemann", {"mode": "panel", "bgpos": "center 25%"}),
     ("timeline begins on the sixth of October", "zeta_glow", {"bgpos": "30% center"}),
@@ -347,7 +347,7 @@ BACKGROUNDS = [
     ("We are still here. We are very much alive", "stanford_church", {}),
     ("Epilogue · Students", "library", {}),
     ("weighing a year out at an AI lab", "gates", {"bgpos": "center 60%"}),
-    ("I have this idea. Do you want to join me", "blackboard", {"bgpos": "center 40%"}),
+    ("I have this idea. Do you want to join me", "leuven_lib", {"bgpos": "center 35%"}),
     ("The book: igniting.github.io/ai-proofs", "budapest_old", {"bgpos": "center 45%"}),
 ]
 
@@ -370,7 +370,7 @@ CREDITS = [
  "<b>Unforced Euler and Navier–Stokes</b> — Terence Tao's blog (Nov 20, 2026); Buckmaster on Mastodon (Nov 20, 2026)",
  "<b>G.R.H. Polymath</b> — guest post on Terence Tao's blog (Nov 24, 2026)",
  "<b>Maynard</b> — Numberphile (Nov 27, 2026)",
- "Narration: Piper text-to-speech. Type: CMU Serif. Written with Claude (Anthropic). No footage from other films is used.",
+ "Narration: Kokoro text-to-speech (voice “Heart”), Apache 2.0. Type: CMU Serif. Written with Claude (Anthropic). No footage from other films is used.",
 ]
 add(type="credits", head="Sources", items=CREDITS[:10], min=12)
 add(type="credits", head="Sources, continued", items=CREDITS[10:], min=12)
@@ -379,13 +379,17 @@ add(type="credits", head="Sources, continued", items=CREDITS[10:], min=12)
 import os as _os, html as _html
 _man = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "images.json")
 IMAGES = json.load(open(_man)) if _os.path.exists(_man) else {}
-IMAGE_CREDITS = [f"<b>{_html.escape(v.get('label', k))}</b> — {_html.escape(v.get('artist') or 'unknown')}, "
+def _who(a):
+    import re as _re
+    a = _re.sub(r"https?://\S+", "", a or "").strip(" ,;")
+    return (a[:60] + "…") if len(a) > 61 else (a or "unknown")
+IMAGE_CREDITS = [f"<b>{_html.escape(v.get('label', k))}</b> — {_html.escape(v.get('credit_override') or _who(v.get('artist')))}, "
                  f"{_html.escape(v.get('license', ''))}" + ("" if v.get("nasa_id") else ", via Wikimedia Commons")
                  for k, v in IMAGES.items() if v.get("ok") and k in {b[1] for b in BACKGROUNDS}]
 if IMAGE_CREDITS:
     IMAGE_CREDITS.append("Images toned, cropped and darkened for the film; each remains under its original licence.")
-    for k in range(0, len(IMAGE_CREDITS), 24):
-        add(type="credits", head="Images" if k == 0 else "Images, continued", items=IMAGE_CREDITS[k:k + 24], min=12)
+    for k in range(0, len(IMAGE_CREDITS), 14):
+        add(type="credits", head="Images" if k == 0 else "Images, continued", items=IMAGE_CREDITS[k:k + 14], min=10)
 
 def _scene_text(sc):
     return " ".join(str(sc.get(k, "")) for k in ("say", "q", "head", "text", "part", "title", "sub", "kicker"))

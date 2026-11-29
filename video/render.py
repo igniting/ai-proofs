@@ -55,11 +55,11 @@ h1 {{ font-weight:400; line-height:1.12; }}
 .credits b {{ color:var(--ink); font-weight:400; }}
 /* background photographs: toned to one warm, dark palette so every slide reads as part of the same film */
 .bgimg {{ position:absolute; inset:0; background-size:cover; background-repeat:no-repeat;
-         filter: grayscale(.8) sepia(.32) brightness(.62) contrast(1.08); }}
+         filter: grayscale(.78) sepia(.32) brightness(.74) contrast(1.08); }}
 .shade {{ position:absolute; inset:0; }}
-.shade.left {{ background: linear-gradient(90deg, rgba(19,18,15,.93) 0%, rgba(19,18,15,.84) 42%, rgba(19,18,15,.5) 78%, rgba(19,18,15,.38) 100%),
+.shade.left {{ background: linear-gradient(90deg, rgba(19,18,15,.93) 0%, rgba(19,18,15,.84) 42%, rgba(19,18,15,.42) 78%, rgba(19,18,15,.28) 100%),
                            linear-gradient(0deg, rgba(19,18,15,.55) 0%, rgba(19,18,15,0) 30%); }}
-.shade.center {{ background: radial-gradient(ellipse 75% 70% at 50% 50%, rgba(19,18,15,.82) 0%, rgba(19,18,15,.62) 60%, rgba(19,18,15,.88) 100%); }}
+.shade.center {{ background: radial-gradient(ellipse 75% 70% at 50% 50%, rgba(19,18,15,.76) 0%, rgba(19,18,15,.52) 60%, rgba(19,18,15,.85) 100%); }}
 .shade.light {{ background: radial-gradient(ellipse 80% 75% at 50% 50%, rgba(19,18,15,.55) 0%, rgba(19,18,15,.45) 55%, rgba(19,18,15,.85) 100%); }}
 body.has-bg .safe, body.has-bg .run {{ text-shadow: 0 2px 28px rgba(0,0,0,.75), 0 0 2px rgba(0,0,0,.5); }}
 body.has-bg .post {{ background: rgba(19,18,15,.72); border-color: rgba(240,234,220,.28); }}

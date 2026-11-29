@@ -11,7 +11,7 @@ import io, json, os, re, sys, time, html, urllib.parse, urllib.request, urllib.e
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-UA = "DocumentaryImageResearch/1.0 (non-commercial; low request rate)"
+UA = "ai-proofs-film/1.0 (https://github.com/igniting/ai-proofs; documentary background images, low request rate) python-urllib"
 API = "https://commons.wikimedia.org/w/api.php"
 FREE = re.compile(r"^(public domain|pd|cc0|cc by(-sa)?\b|cc-by(-sa)?\b)", re.I)
 NONFREE = re.compile(r"\b(nc|nd)\b|non-?commercial|no ?deriv|fair use", re.I)
@@ -27,6 +27,20 @@ def fetch(url, binary=False):
                 wait = int(e.headers.get("Retry-After", "30")) + 2
                 print(f"  rate limited, waiting {wait}s", flush=True); time.sleep(wait); continue
             raise
+
+STANDARD = (3840, 1920, 1280, 960, 500)    # https://www.mediawiki.org/wiki/Common_thumbnail_sizes
+
+def standard_thumb(url, width, mime):
+    """Wikimedia asks automated clients to use its standard, pre-rendered thumbnail sizes, not originals."""
+    url = url.split("?", 1)[0]                   # the API appends tracking parameters; drop them
+    want = 1920
+    w = want if mime == "image/svg+xml" else next((s for s in STANDARD if s <= min(want, width - 1)), None)
+    if not w:
+        return url
+    head, name = url.rsplit("/", 1)
+    head = head.replace("/wikipedia/commons/", "/wikipedia/commons/thumb/", 1).replace("//upload.wikimedia.org/", "//thumb.wikimedia.org/")
+    suffix = ".png" if name.lower().endswith(".svg") else ""
+    return f"{head}/{name}/{w}px-{name}{suffix}"
 
 def text(m, k):
     return html.unescape(re.sub(r"<[^>]+>", "", (m.get(k) or {}).get("value", ""))).strip()
@@ -52,7 +66,7 @@ def main():
     for i in range(0, len(titles), 40):
         d = fetch(API + "?" + urllib.parse.urlencode({
             "action": "query", "format": "json", "titles": "|".join(titles[i:i + 40]), "prop": "imageinfo",
-            "iiprop": "url|size|extmetadata", "iiurlwidth": 1920,
+            "iiprop": "url|size|mime|extmetadata",
             "iiextmetadatafilter": "LicenseShortName|LicenseUrl|Artist|Credit"}))
         norm = {n["to"]: n["from"] for n in d["query"].get("normalized", [])}
         for p in d["query"]["pages"].values():
@@ -70,7 +84,7 @@ def main():
                 problems.append(f"{key}: licence not usable ({lic})"); continue
             v.update(license=lic, license_url=text(m, "LicenseUrl"),
                      artist=(text(m, "Artist") or text(m, "Credit"))[:160], page=ii["descriptionurl"])
-            src = ii["url"]                      # originals are served from cache; resized locally
+            src = standard_thumb(ii["url"], ii.get("width", 0), ii.get("mime", ""))
         else:
             assets = fetch(f"https://images-api.nasa.gov/asset/{v['nasa_id']}")["collection"]["items"]
             hrefs = [a["href"] for a in assets]
@@ -79,7 +93,7 @@ def main():
         if not os.path.exists(out):
             size = save(fetch(src, binary=True), out, v.get("crop"))
             print(f"{key}: {size[0]}x{size[1]}  {v.get('license')}", flush=True)
-            time.sleep(1)
+            time.sleep(3)
         v["ok"] = True
     json.dump(man, open(man_path, "w"), indent=1, ensure_ascii=False)
     for p in problems:

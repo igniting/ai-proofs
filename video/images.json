@@ -1,19 +1,40 @@
 {
  "erdos": {
   "title": "File:Erdos budapest fall 1992.jpg",
-  "label": "Paul Erdős, Budapest, 1992"
+  "label": "Paul Erdős, Budapest, 1992",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Kmhkmh",
+  "page": "https://commons.wikimedia.org/wiki/File:Erdos_budapest_fall_1992.jpg",
+  "ok": true
  },
  "riemann": {
   "title": "File:Georg Friedrich Bernhard Riemann.jpeg",
-  "label": "Bernhard Riemann"
+  "label": "Bernhard Riemann",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "http://www.sil.si.edu/digitalcollections/hst/scientific-identity/explore.htm according to the German Wikipedia.",
+  "page": "https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Bernhard_Riemann.jpeg",
+  "ok": true,
+  "credit_override": "Unknown photographer"
  },
  "tao": {
   "title": "File:Terence Tao at IPAM's Fireside Chat 2026 (50m16s) (cropped).jpg",
-  "label": "Terence Tao, IPAM, 2026"
+  "label": "Terence Tao, IPAM, 2026",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Institute for Pure & Applied Mathematics",
+  "page": "https://commons.wikimedia.org/wiki/File:Terence_Tao_at_IPAM%27s_Fireside_Chat_2026_(50m16s)_(cropped).jpg",
+  "ok": true
  },
  "knuth": {
   "title": "File:Donald Ervin Knuth (cropped).jpg",
-  "label": "Donald Knuth"
+  "label": "Donald Knuth",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Alex Handy",
+  "page": "https://commons.wikimedia.org/wiki/File:Donald_Ervin_Knuth_(cropped).jpg",
+  "ok": true
  },
  "wiles": {
   "title": "File:Andrew wiles1-3.jpg",
@@ -21,127 +42,288 @@
  },
  "sarnak": {
   "title": "File:Peter Sarnak (cropped).jpg",
-  "label": "Peter Sarnak"
+  "label": "Peter Sarnak",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "VOA",
+  "page": "https://commons.wikimedia.org/wiki/File:Peter_Sarnak_(cropped).jpg",
+  "ok": true
  },
  "tsimerman": {
   "title": "File:Jacob Tsimerman2 c.Simons Foundation.jpg",
-  "label": "Jacob Tsimerman"
+  "label": "Jacob Tsimerman",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Simons Foundation",
+  "page": "https://commons.wikimedia.org/wiki/File:Jacob_Tsimerman2_c.Simons_Foundation.jpg",
+  "ok": true
  },
  "calegari": {
   "title": "File:SMRICalegariLecture.jpg",
-  "label": "Frank Calegari lecturing"
+  "label": "Frank Calegari lecturing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Jayne Ion (ioncreative.com.au)",
+  "page": "https://commons.wikimedia.org/wiki/File:SMRICalegariLecture.jpg",
+  "ok": true
  },
  "hilbert": {
   "title": "File:Hilbert.jpg",
-  "label": "David Hilbert"
+  "label": "David Hilbert",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown authorUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Hilbert.jpg",
+  "ok": true
  },
  "queens": {
   "title": "File:Cambridge Queens' Gatehouse.JPG",
-  "label": "Queens' College, Cambridge"
+  "label": "Queens' College, Cambridge",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cambridge_Queens%27_Gatehouse.JPG",
+  "ok": true
  },
  "oxford_maths": {
   "title": "File:The Mathematical Institute at Oxford University.jpg",
-  "label": "Mathematical Institute, Oxford"
+  "label": "Mathematical Institute, Oxford",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Alain Goriely",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Mathematical_Institute_at_Oxford_University.jpg",
+  "ok": true
  },
  "metlife": {
   "title": "File:Metlife stadium (Aerial view).jpg",
-  "label": "MetLife Stadium"
+  "label": "MetLife Stadium",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Anthony Quintano from Hillsborough, NJ, United States",
+  "page": "https://commons.wikimedia.org/wiki/File:Metlife_stadium_(Aerial_view).jpg",
+  "ok": true
  },
  "fields": {
   "title": "File:FieldsMedalFront.jpg",
-  "label": "The Fields Medal"
+  "label": "The Fields Medal",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Stefan Zachow for the International Mathematical Union; retouched by King of Hearts",
+  "page": "https://commons.wikimedia.org/wiki/File:FieldsMedalFront.jpg",
+  "ok": true,
+  "credit_override": "Stefan Zachow for the International Mathematical Union"
  },
  "messier87": {
   "title": "File:Messier 87 Hubble WikiSky.jpg",
-  "label": "Messier 87, Hubble"
+  "label": "Messier 87, Hubble",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "en:NASA, en:STScI, en:WikiSky",
+  "page": "https://commons.wikimedia.org/wiki/File:Messier_87_Hubble_WikiSky.jpg",
+  "ok": true,
+  "credit_override": "NASA, STScI, WikiSky"
  },
  "fermat": {
   "title": "File:Diophantus-II-8-Fermat.jpg",
-  "label": "Diophantus's Arithmetica with Fermat's note, 1670"
+  "label": "Diophantus's Arithmetica with Fermat's note, 1670",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Diophantus-II-8-Fermat.jpg",
+  "ok": true,
+  "credit_override": "Pierre de Fermat, ed. Samuel de Fermat (1670); scan unknown"
  },
  "euclid": {
   "title": "File:P.Penn. Museum inv. E02748 Euclid's Elements 2.5.jpg",
-  "label": "Euclid's Elements, papyrus fragment"
+  "label": "Euclid's Elements, papyrus fragment",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "University of Pennsylvania Museum of Archaeology and Anthropology",
+  "page": "https://commons.wikimedia.org/wiki/File:P.Penn._Museum_inv._E02748_Euclid%27s_Elements_2.5.jpg",
+  "ok": true,
+  "credit_override": "University of Pennsylvania Museum of Archaeology and Anthropology"
  },
  "blackboard": {
   "title": "File:Homer E Newell NASA.jpg",
-  "label": "Homer E. Newell at a blackboard, NASA"
+  "label": "Homer E. Newell at a blackboard, NASA",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Unknown authorUnknown author",
+  "page": "https://commons.wikimedia.org/wiki/File:Homer_E_Newell_NASA.jpg",
+  "ok": true,
+  "credit_override": "NASA"
  },
  "bonython": {
   "title": "File:Bonython Hall in Adelaide, September 2026 (028A0864).jpg",
-  "label": "Bonython Hall, University of Adelaide"
+  "label": "Bonython Hall, University of Adelaide",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Yu Chu Chin",
+  "page": "https://commons.wikimedia.org/wiki/File:Bonython_Hall_in_Adelaide,_September_2026_(028A0864).jpg",
+  "ok": true
  },
  "harvard_yard": {
   "title": "File:Harvard Yard in autumn, Boston, Massachusetts, 2015.jpg",
-  "label": "Harvard Yard"
+  "label": "Harvard Yard",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Nina R from Africa",
+  "page": "https://commons.wikimedia.org/wiki/File:Harvard_Yard_in_autumn,_Boston,_Massachusetts,_2015.jpg",
+  "ok": true
  },
  "stanford_church": {
   "title": "File:Stanford Memorial Church (2025)-L1007381.jpg",
-  "label": "Stanford Memorial Church"
+  "label": "Stanford Memorial Church",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Frank Schulenburg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stanford_Memorial_Church_(2025)-L1007381.jpg",
+  "ok": true
  },
  "stanford_quad": {
   "title": "File:Stanford University Main Quad - 7 June 2009.jpg",
-  "label": "Stanford Main Quad"
+  "label": "Stanford Main Quad",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Steve Jurvetson from Menlo Park, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Stanford_University_Main_Quad_-_7_June_2009.jpg",
+  "ok": true
  },
  "nassau": {
   "title": "File:Cannon Green and Nassau Hall, Princeton University.jpg",
-  "label": "Nassau Hall, Princeton"
+  "label": "Nassau Hall, Princeton",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "artist": "Ken Lund",
+  "page": "https://commons.wikimedia.org/wiki/File:Cannon_Green_and_Nassau_Hall,_Princeton_University.jpg",
+  "ok": true
  },
  "washsq": {
   "title": "File:Washington Square Arch-Isabella.jpg",
-  "label": "Washington Square Park, New York"
+  "label": "Washington Square Park, New York",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Isabella Ruffalo-Burgat",
+  "page": "https://commons.wikimedia.org/wiki/File:Washington_Square_Arch-Isabella.jpg",
+  "ok": true
  },
  "washsq_arch": {
   "title": "File:Washington Square Arch (40430304445).jpg",
-  "label": "Washington Square Arch, New York"
+  "label": "Washington Square Arch, New York",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Nan Palmero from San Antonio, TX, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:Washington_Square_Arch_(40430304445).jpg",
+  "ok": true
  },
  "leuven_lib": {
   "title": "File:2011-09-24 17.42 Leuven, universiteitsbibliotheek ceg74154 foto4.jpg",
-  "label": "KU Leuven University Library"
+  "label": "KU Leuven University Library",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Michielverbeek",
+  "page": "https://commons.wikimedia.org/wiki/File:2011-09-24_17.42_Leuven,_universiteitsbibliotheek_ceg74154_foto4.jpg",
+  "ok": true
  },
  "geneva": {
   "title": "File:University of Geneva 2015.jpg",
-  "label": "University of Geneva"
+  "label": "University of Geneva",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Dmitry A. Mottl",
+  "page": "https://commons.wikimedia.org/wiki/File:University_of_Geneva_2015.jpg",
+  "ok": true
  },
  "ihes": {
   "title": "File:IHES main building.jpg",
-  "label": "IHES, Bures-sur-Yvette"
+  "label": "IHES, Bures-sur-Yvette",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "",
+  "page": "https://commons.wikimedia.org/wiki/File:IHES_main_building.jpg",
+  "ok": true
  },
  "oberwolfach": {
   "title": "File:Oberwolfach MFO Feb 2020 b.jpg",
-  "label": "Oberwolfach Research Institute for Mathematics"
+  "label": "Oberwolfach Research Institute for Mathematics",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Christoph Aistleitner",
+  "page": "https://commons.wikimedia.org/wiki/File:Oberwolfach_MFO_Feb_2020_b.jpg",
+  "ok": true
  },
  "cms": {
   "title": "File:CMS Central Core 01.jpg",
-  "label": "Centre for Mathematical Sciences, Cambridge"
+  "label": "Centre for Mathematical Sciences, Cambridge",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Dmitry Tonkonog",
+  "page": "https://commons.wikimedia.org/wiki/File:CMS_Central_Core_01.jpg",
+  "ok": true
  },
  "budapest_view": {
   "title": "File:View from Gellért Hill to the Danube, Hungary - Budapest (28493220635).jpg",
-  "label": "Budapest from Gellért Hill"
+  "label": "Budapest from Gellért Hill",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Visions of Domino",
+  "page": "https://commons.wikimedia.org/wiki/File:View_from_Gell%C3%A9rt_Hill_to_the_Danube,_Hungary_-_Budapest_(28493220635).jpg",
+  "ok": true
  },
  "library": {
   "title": "File:SanDiegoCityCollegeLearningResource - bookshelf.jpg",
-  "label": "Bookshelves"
+  "label": "Bookshelves",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Joe Crawford from Moorpark, California, USA",
+  "page": "https://commons.wikimedia.org/wiki/File:SanDiegoCityCollegeLearningResource_-_bookshelf.jpg",
+  "ok": true
  },
  "princeton_math": {
   "title": "File:Department of Mathematics - Princeton University (55144842854).jpg",
-  "label": "Fine Hall, Princeton"
+  "label": "Fine Hall, Princeton",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "ajay_suresh",
+  "page": "https://commons.wikimedia.org/wiki/File:Department_of_Mathematics_-_Princeton_University_(55144842854).jpg",
+  "ok": true
  },
  "gates": {
   "title": "File:Gates Computer Science Building - panoramio.jpg",
-  "label": "Gates Computer Science Building, Stanford"
+  "label": "Gates Computer Science Building, Stanford",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Bohao Zhao",
+  "page": "https://commons.wikimedia.org/wiki/File:Gates_Computer_Science_Building_-_panoramio.jpg",
+  "ok": true
  },
  "zeta_plot": {
   "title": "File:Riemann zeta function absolute value.png",
-  "label": "Riemann zeta function, absolute value"
+  "label": "Riemann zeta function, absolute value",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "No machine-readable author provided. Conscious assumed (based on copyright claims).",
+  "page": "https://commons.wikimedia.org/wiki/File:Riemann_zeta_function_absolute_value.png",
+  "ok": true,
+  "credit_override": "Conscious (Commons user)"
  },
  "unitdist": {
   "title": "File:Unit distance 16 40.svg",
-  "label": "A unit distance graph"
+  "label": "A unit distance graph",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "David Eppstein",
+  "page": "https://commons.wikimedia.org/wiki/File:Unit_distance_16_40.svg",
+  "ok": true
  },
  "hamiltonian": {
   "title": "File:Hamiltonian Cycle.svg",
-  "label": "A Hamiltonian cycle"
+  "label": "A Hamiltonian cycle",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Eyesinthefire",
+  "page": "https://commons.wikimedia.org/wiki/File:Hamiltonian_Cycle.svg",
+  "ok": true
  },
  "laptop": {
   "title": "File:Laptop collage.jpg",
@@ -151,75 +333,116 @@
    0.0,
    1.0,
    0.5
-  ]
+  ],
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Top left: PremeditatedTop right: Tom PageBottom left and right: Maurizio Pesce",
+  "page": "https://commons.wikimedia.org/wiki/File:Laptop_collage.jpg",
+  "ok": true,
+  "credit_override": "Premeditated, Tom Page and others"
  },
  "snow": {
   "title": "File:Neve a Verona 17.01.2006 033.jpg",
-  "label": "Snow at night, Verona"
+  "label": "Snow at night, Verona",
+  "license": "CC BY 2.5 it",
+  "license_url": "https://creativecommons.org/licenses/by/2.5/it/deed.en",
+  "artist": "Fabio Becchelli",
+  "page": "https://commons.wikimedia.org/wiki/File:Neve_a_Verona_17.01.2006_033.jpg",
+  "ok": true
  },
  "lecture": {
   "title": "File:5th Floor Lecture Hall.jpg",
-  "label": "A lecture hall"
+  "label": "A lecture hall",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Xbxg32000",
+  "page": "https://commons.wikimedia.org/wiki/File:5th_Floor_Lecture_Hall.jpg",
+  "ok": true
  },
  "zeta_glow": {
   "title": "File:Riemann0xf4240.png",
-  "label": "Riemann zeta function visualisation"
+  "label": "Riemann zeta function visualisation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "--MULLIGANACEOUS--",
+  "page": "https://commons.wikimedia.org/wiki/File:Riemann0xf4240.png",
+  "ok": true,
+  "credit_override": "MULLIGANACEOUS (Commons user)"
  },
  "budapest_old": {
   "title": "File:Balta köz Erdélyi Mór.jpg",
-  "label": "Balta köz, Budapest, by Mór Erdélyi"
+  "label": "Balta köz, Budapest, by Mór Erdélyi",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Mór Erdélyi",
+  "page": "https://commons.wikimedia.org/wiki/File:Balta_k%C3%B6z_Erd%C3%A9lyi_M%C3%B3r.jpg",
+  "ok": true,
+  "credit_override": "Mór Erdélyi"
  },
  "eht": {
   "title": "File:Black hole - Messier 87 crop max res.jpg",
-  "label": "M87* black hole, Event Horizon Telescope"
+  "label": "M87* black hole, Event Horizon Telescope",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Event Horizon Telescope, uploader cropped and converted TIF to JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg",
+  "ok": true,
+  "credit_override": "Event Horizon Telescope Collaboration"
  },
  "clouds_fractal": {
   "nasa_id": "GSFC_20171208_Archive_e001880",
   "label": "Large-scale fractal motion of clouds",
   "artist": "NASA Goddard Space Flight Center",
   "license": "Public domain (NASA)",
-  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001880"
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001880",
+  "ok": true
  },
  "vortex_street": {
   "nasa_id": "PIA02648",
   "label": "Von Kármán vortex streets, Terra/MISR",
   "artist": "NASA/GSFC/JPL, MISR Team",
   "license": "Public domain (NASA)",
-  "page": "https://images.nasa.gov/details/PIA02648"
+  "page": "https://images.nasa.gov/details/PIA02648",
+  "ok": true
  },
  "clouds_aleutian": {
   "nasa_id": "GSFC_20171208_Archive_e002158",
   "label": "Clouds off the Aleutian Islands, MODIS",
   "artist": "NASA Goddard Space Flight Center",
   "license": "Public domain (NASA)",
-  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002158"
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002158",
+  "ok": true
  },
  "jupiter_art": {
   "nasa_id": "PIA21383",
   "label": "Jovian Art, Juno",
   "artist": "Roman Tkachenko, from NASA/JPL-Caltech/SwRI/MSSS data",
   "license": "CC BY",
-  "page": "https://images.nasa.gov/details/PIA21383"
+  "page": "https://images.nasa.gov/details/PIA21383",
+  "ok": true
  },
  "jupiter_turb": {
   "nasa_id": "PIA26595",
   "label": "Turbulence in Jupiter's atmosphere, Juno",
   "artist": "Jackie Branc, from NASA/JPL-Caltech/SwRI/MSSS data",
   "license": "CC BY",
-  "page": "https://images.nasa.gov/details/PIA26595"
+  "page": "https://images.nasa.gov/details/PIA26595",
+  "ok": true
  },
  "night_sea": {
   "nasa_id": "iss071e604388",
   "label": "Night lights from the International Space Station",
   "artist": "NASA",
   "license": "Public domain (NASA)",
-  "page": "https://images.nasa.gov/details/iss071e604388"
+  "page": "https://images.nasa.gov/details/iss071e604388",
+  "ok": true
  },
  "night_america": {
   "nasa_id": "iss070e062746",
   "label": "North America at night from the International Space Station",
   "artist": "NASA",
   "license": "Public domain (NASA)",
-  "page": "https://images.nasa.gov/details/iss070e062746"
+  "page": "https://images.nasa.gov/details/iss070e062746",
+  "ok": true
  }
 }
