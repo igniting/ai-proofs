@@ -38,7 +38,7 @@ python3 make_page.py
 For the site, the master is re-encoded under GitHub's file-size limit:
 
 ```sh
-ffmpeg -i work/film.mp4 -map 0:v -map 0:a -c:v libx264 -preset slow -crf 28 -tune stillimage -pix_fmt yuv420p \
+ffmpeg -i work/film.mp4 -map 0:v -map 0:a -c:v libx264 -preset slow -crf 28 -tune stillimage -g 750 -keyint_min 25 -pix_fmt yuv420p \
   -ac 1 -c:a aac -b:a 64k -movflags +faststart ../assets/film/the-year-ai-started-finding-things.mp4
 ffmpeg -i work/subs.srt ../assets/film/the-year-ai-started-finding-things.vtt
 ```
