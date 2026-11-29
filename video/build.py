@@ -1,12 +1,13 @@
-"""Narrate scenes with Piper, then assemble the video with ffmpeg."""
+"""Narrate scenes (Kokoro or Piper text-to-speech), then assemble the video with ffmpeg."""
 import json, os, re, sys, wave, subprocess, textwrap
 from concurrent.futures import ThreadPoolExecutor
-from piper import PiperVoice, SynthesisConfig
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VOICE = os.environ.get("VOICE", "en_US-ryan-high")
-LEN = float(os.environ.get("LENSCALE", "1.15"))
-WPS = float(os.environ.get("WPS", "2.75"))      # target pace: about 165 words a minute
+ENGINE = os.environ.get("ENGINE", "kokoro")    # "kokoro" (audiobook-like, default) or "piper"
+VOICE = os.environ.get("VOICE", "af_heart" if ENGINE == "kokoro" else "en_US-ryan-high")
+SPEED = float(os.environ.get("SPEED", "0.95"))  # Kokoro speaking rate
+LEN = float(os.environ.get("LENSCALE", "1.15"))  # Piper length scale
+WPS = float(os.environ.get("WPS", "2.6" if ENGINE == "kokoro" else "2.75"))  # target pace, words a second
 FPS = 25
 LEAD, TAIL, GAP = 0.55, 0.85, 0.32      # seconds of silence: before, after, between sentences
 
@@ -75,11 +76,36 @@ def cue_lines(text, maxw=62):
         cues.append("\n".join(lines))
     return cues
 
+class Narrator:
+    """One interface over both engines: speak(text, path, slow) writes a 16-bit mono WAV."""
+    def __init__(self):
+        if ENGINE == "kokoro":
+            from kokoro_onnx import Kokoro
+            self.k = Kokoro(f"{HERE}/kokoro/model.onnx", f"{HERE}/kokoro/voices.npz")
+            self.lang = "en-gb" if VOICE.startswith("b") else "en-us"
+            self.rate = 24000
+        else:
+            from piper import PiperVoice
+            self.v = PiperVoice.load(f"{HERE}/voices/{VOICE}.onnx")
+            self.rate = self.v.config.sample_rate
+
+    def speak(self, text, path, slow=1.0):
+        if ENGINE == "kokoro":
+            import numpy as np
+            audio, sr = self.k.create(text, voice=VOICE, speed=SPEED / slow, lang=self.lang)
+            pcm = (np.clip(audio, -1, 1) * 32767).astype("<i2").tobytes()
+            with wave.open(path, "wb") as w:
+                w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(pcm)
+        else:
+            from piper import SynthesisConfig
+            cfg = SynthesisConfig(length_scale=LEN * slow, noise_scale=0.6, noise_w_scale=0.8)
+            with wave.open(path, "wb") as w:
+                self.v.synthesize_wav(text, w, syn_config=cfg)
+
 def main(scenes_json, work):
     scenes = json.load(open(scenes_json))
-    voice = PiperVoice.load(f"{HERE}/voices/{VOICE}.onnx")
-    cfg = SynthesisConfig(length_scale=LEN, noise_scale=0.6, noise_w_scale=0.8)
-    rate = voice.config.sample_rate
+    narrator = Narrator()
+    rate = narrator.rate
     os.makedirs(f"{work}/aud", exist_ok=True); os.makedirs(f"{work}/clips", exist_ok=True)
     sil = {k: f"{work}/aud/sil_{k}.wav" for k in ("lead", "tail", "gap")}
     for k, v in (("lead", LEAD), ("tail", TAIL), ("gap", GAP)):
@@ -95,18 +121,15 @@ def main(scenes_json, work):
                 if j:
                     pieces.append(sil["gap"]); t += GAP
                 wp = f"{work}/aud/{i:03d}_{j:02d}.wav"
-                key = f"{VOICE}|{LEN}|{WPS}|{speechify(s)}"
+                key = f"{ENGINE}|{VOICE}|{SPEED if ENGINE == 'kokoro' else LEN}|{WPS}|{speechify(s)}"
                 kp = wp + ".key"
                 if not (os.path.exists(wp) and os.path.exists(kp) and open(kp).read() == key):
-                    with wave.open(wp, "wb") as w:
-                        voice.synthesize_wav(speechify(s), w, syn_config=cfg)
-                    # the voice rushes some short quoted lines; slow any sentence well above the target pace
+                    narrator.speak(speechify(s), wp)
+                    # some short quoted lines come out rushed; slow any sentence well above the target pace
                     nwords = len(s.split())
                     pace = nwords / max(dur(wp), 0.1)
                     if nwords >= 4 and pace > WPS * 1.15:
-                        slow = SynthesisConfig(length_scale=LEN * min(pace / WPS, 1.75 if nwords <= 10 else 1.45), noise_scale=0.6, noise_w_scale=0.8)
-                        with wave.open(wp, "wb") as w:
-                            voice.synthesize_wav(speechify(s), w, syn_config=slow)
+                        narrator.speak(speechify(s), wp, slow=min(pace / WPS, 1.75 if nwords <= 10 else 1.45))
                     # if it is still rushed (short questions mostly), stretch it without changing pitch
                     pace = nwords / max(dur(wp), 0.1)
                     if nwords >= 4 and pace > WPS * 1.25:
@@ -148,6 +171,8 @@ def main(scenes_json, work):
     with open(f"{work}/subs.srt", "w") as f:
         for k, (a, b, c) in enumerate(cues, 1):
             f.write(f"{k}\n{fmt(a)} --> {fmt(b)}\n{c}\n\n")
+    if os.environ.get("AUDIO_ONLY"):
+        print(f"narration only: {(timeline[-1][1] + timeline[-1][2]) / 60:.1f} min, {len(cues)} cues"); return
     # video clips
     def clip(item):
         i, _, D = item
