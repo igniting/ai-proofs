@@ -4,973 +4,973 @@ WEBVTT
 On Friday, the twentieth of November, 2026, the most famous
 unsolved problem in mathematics was claimed twice in one day.
 
-00:12.190 --> 00:20.019
+00:12.190 --> 00:20.105
 One proof was seventeen million lines of computer code, produced
 in six weeks by a mathematician working with an AI model.
 
-00:20.339 --> 00:26.547
+00:20.425 --> 00:26.633
 The other was nine hundred and forty pages, written
 by hand over nearly twelve years, and not finished.
 
-00:26.867 --> 00:30.601
+00:26.953 --> 00:30.686
 Within a day, the machine's proof had been certified correct.
 
-00:30.921 --> 00:34.611
+00:31.006 --> 00:34.697
 Nobody, its author included, could yet say why it was true.
 
-00:35.870 --> 00:39.881
+00:35.950 --> 00:39.961
 This is the story of how that day came about.
 
-00:40.201 --> 00:46.281
+00:40.281 --> 00:46.361
 Mathematics has always been passed down by hand,
 from teacher to student, one problem at a time.
 
-00:46.601 --> 00:49.801
+00:46.681 --> 00:49.881
 In 2026, a machine joined the chain.
 
-00:57.070 --> 00:59.139
+00:57.150 --> 00:59.219
 A note before we begin.
 
-00:59.459 --> 01:05.035
+00:59.539 --> 01:04.973
 This film has a synthetic narrator, and
 was written with Claude, an AI model
 
-01:05.035 --> 01:10.318
+01:04.973 --> 01:10.121
 made by Anthropic, one of the two
 companies at the centre of this story.
 
-01:10.638 --> 01:15.267
+01:10.441 --> 01:15.070
 Every quotation is from a published source, listed at the end.
 
-01:16.510 --> 01:17.406
+01:16.310 --> 01:17.206
 Prologue.
 
-01:17.726 --> 01:18.729
+01:17.526 --> 01:18.529
 Epsilons.
 
-01:20.510 --> 01:28.041
+01:20.310 --> 01:27.841
 Paul Erdős was born in Budapest in 1913, the only
 surviving child of two mathematics teachers.
 
-01:28.361 --> 01:35.591
+01:28.161 --> 01:35.391
 For most of an adult life, Erdős had no home and no job in
 the ordinary sense, travelling from one mathematician's
 
-01:35.591 --> 01:42.441
+01:35.391 --> 01:42.241
 house to the next with everything in a suitcase, and
 arriving at the door with the words “my brain is open.”
 
-01:42.761 --> 01:47.667
+01:42.561 --> 01:47.467
 Erdős wrote around fifteen hundred papers,
 with more than five hundred collaborators.
 
-01:48.910 --> 01:51.363
+01:48.710 --> 01:51.163
 Above all, Erdős gave problems away.
 
-01:51.683 --> 01:58.958
+01:51.483 --> 01:58.758
 Everywhere Erdős went, questions were left behind for other
 people to solve, often with a small cash prize attached.
 
-01:59.278 --> 02:03.331
+01:59.078 --> 02:03.131
 A colleague called Erdős “the
 absolute monarch of problem posers.”
 
-02:03.651 --> 02:06.510
+02:03.451 --> 02:06.310
 And Erdős had a word for children.
 
-02:06.830 --> 02:13.059
+02:06.630 --> 02:12.859
 A child was an “epsilon,” after the Greek letter
 mathematicians use for a very small quantity.
 
-02:14.310 --> 02:20.646
+02:14.110 --> 02:20.446
 In 1985, at the University of Adelaide,
 Erdős met a ten-year-old named Terence Tao.
 
-02:20.966 --> 02:24.962
+02:20.766 --> 02:24.762
 The epsilon grew up to win the
 Fields Medal, the highest honour in
 
-02:24.962 --> 02:29.563
+02:24.762 --> 02:29.363
 mathematics, and to become one of the
 most widely read mathematicians alive.
 
-02:29.883 --> 02:34.562
+02:29.683 --> 02:34.362
 When Erdős died, in 1996, more than
 a thousand of Erdős's problems
 
-02:34.562 --> 02:38.886
+02:34.362 --> 02:38.686
 were still open, waiting for someone younger to pick them up.
 
-02:40.150 --> 02:41.003
+02:39.950 --> 02:40.803
 Part One.
 
-02:41.323 --> 02:42.305
+02:41.123 --> 02:42.105
 The Students.
 
-02:46.550 --> 02:54.147
+02:46.350 --> 02:53.947
 In 2023, a young British mathematician named Thomas
 Bloom started gathering Erdős's problems onto a website,
 
-02:54.147 --> 03:00.267
+02:53.947 --> 03:00.067
 mostly for personal use, “kind of with the
 expectation that maybe nobody would use it.”
 
-03:00.587 --> 03:05.793
+03:00.387 --> 03:05.593
 It grew to about a thousand problems, from
 easy to fiendish, in one public list.
 
-03:06.113 --> 03:09.462
+03:05.913 --> 03:09.262
 Without quite meaning to, Bloom had built a benchmark.
 
-03:09.782 --> 03:11.382
+03:09.582 --> 03:11.289
 The AI companies noticed.
 
-03:12.630 --> 03:20.374
+03:12.550 --> 03:20.294
 Kevin Barreto was a Cambridge undergraduate, from a working-
 class immigrant family, and the first in it to go to university.
 
-03:20.694 --> 03:23.233
+03:20.614 --> 03:23.153
 The first year had gone badly.
 
-03:23.553 --> 03:29.718
+03:23.473 --> 03:29.638
 Barreto struggled with mental health, failed the
 exams, took a year out, and came back to start again.
 
-03:30.038 --> 03:37.377
+03:29.958 --> 03:37.297
 Barreto's hope was to do a PhD one day with James
 Maynard, an Oxford number theorist and Fields medalist.
 
-03:38.630 --> 03:45.064
+03:38.550 --> 03:44.984
 Early on Christmas morning 2025, Barreto
 and a collaborator, Liam Price, posted
 
-03:45.064 --> 03:49.787
+03:44.984 --> 03:49.707
 a proof of Erdős Problem 333, written by a language model.
 
-03:50.107 --> 03:54.254
+03:50.027 --> 03:54.174
 “We believe, to the best of our
 knowledge,” they wrote, “this is
 
-03:54.254 --> 03:58.918
+03:54.174 --> 03:58.838
 the first case of an LLM fully
 autonomously resolving an Erdos problem.”
 
-03:59.238 --> 04:03.761
+03:59.158 --> 04:03.681
 Within hours, someone pointed to a paper from 1977.
 
-04:04.081 --> 04:06.086
+04:04.001 --> 04:06.006
 Erdős had already solved it.
 
-04:07.350 --> 04:12.769
+04:07.270 --> 04:12.689
 “As someone who has fallen for this twice now,”
 Barreto said later, “it's quite gut-wrenching.”
 
-04:13.089 --> 04:17.526
+04:13.009 --> 04:17.446
 Ten days afterwards, they had a solution to Problem 728.
 
-04:17.846 --> 04:21.911
+04:17.766 --> 04:21.831
 This time they searched the literature
 first, and checked the proof in
 
-04:21.911 --> 04:25.569
+04:21.831 --> 04:25.489
 Lean, a language in which a
 computer checks every logical step.
 
-04:25.889 --> 04:26.742
+04:25.809 --> 04:26.662
 It held.
 
-04:27.990 --> 04:34.027
+04:27.910 --> 04:33.947
 Terence Tao, the ten-year-old from Adelaide, was
 watching closely, and had an image for the machines.
 
-04:34.347 --> 04:42.155
+04:34.267 --> 04:40.667
 “These AI tools, they're like jumping machines that
 can jump two meters in the air, higher than any human.
 
-04:42.475 --> 04:48.167
+04:40.987 --> 04:46.679
 Sometimes they jump in the wrong direction,
 and sometimes they crash, but sometimes they
 
-04:48.167 --> 04:52.694
+04:46.679 --> 04:51.206
 can reach the tops of the lowest
 walls that we couldn't reach before.”
 
-04:53.950 --> 05:00.480
+04:52.470 --> 04:59.000
 In April, Liam Price, twenty-three, with no
 advanced training in mathematics, pasted
 
-05:00.480 --> 05:05.299
+04:59.000 --> 05:03.819
 an Erdős problem into GPT-5.4 Pro on an idle Monday afternoon.
 
-05:05.619 --> 05:09.203
+05:04.139 --> 05:07.723
 “I didn't know what the problem was,” Price said.
 
-05:09.523 --> 05:18.995
+05:08.043 --> 05:17.451
 “I was just doing Erdős problems as I do sometimes, giving
 them to the AI and seeing what it can come up with.”
 
-05:20.230 --> 05:26.311
+05:18.710 --> 05:24.791
 It was Problem 1196, a cousin of the question
 Jared Duker Lichtman had carried for
 
-05:26.311 --> 05:32.689
+05:24.791 --> 05:31.169
 years, as an undergraduate and then through
 a doctorate at Oxford under James Maynard.
 
-05:33.009 --> 05:35.718
+05:31.489 --> 05:34.198
 Everyone before had started the same way.
 
-05:36.038 --> 05:37.233
+05:34.518 --> 05:35.713
 The machine hadn't.
 
-05:37.553 --> 05:42.950
+05:36.033 --> 05:41.430
 The humans, Tao said, “just collectively
 made a slight wrong turn at move one.”
 
-05:43.270 --> 05:49.819
+05:41.750 --> 05:48.299
 Erdős used to talk about “The Book,” an imaginary
 volume holding the most perfect proof of every theorem.
 
-05:50.139 --> 06:00.699
+05:48.619 --> 05:59.179
 “After reading the GPT5.4 proof of Erdős #1196,” Lichtman
 wrote, “I would say this is a Book Proof of the result.”
 
-06:01.950 --> 06:05.321
+06:00.430 --> 06:03.801
 Not every student on Bloom's site was young.
 
-06:05.641 --> 06:12.745
+06:04.121 --> 06:11.225
 Wouter van Doorn works in customer-service support, and once
 took six months off work to do nothing but think about numbers.
 
-06:13.065 --> 06:19.015
+06:11.545 --> 06:17.495
 When a commenter challenged one of van Doorn's
 arguments on the site, the commenter turned out to
 
-06:19.015 --> 06:24.414
+06:17.495 --> 06:22.894
 be Terence Tao, who came back after the
 explanation: “I see how your argument works now.
 
-06:24.734 --> 06:25.545
+06:23.214 --> 06:24.025
 Nice!”
 
-06:25.865 --> 06:32.670
+06:24.345 --> 06:31.150
 “Tom probably never really realized this,” van Doorn said
 of Bloom, “but for me it's honestly changed my life.”
 
-06:33.910 --> 06:34.806
+06:32.390 --> 06:33.286
 Part Two.
 
-06:35.126 --> 06:36.150
+06:33.606 --> 06:34.630
 The Teachers.
 
-06:39.390 --> 06:46.473
+06:37.870 --> 06:44.953
 In January, a black-hole physicist named Alex Lupsasca,
 by then working at OpenAI, made a phone call.
 
-06:46.793 --> 06:53.939
+06:45.273 --> 06:52.419
 “I called up Andy, who used to be my advisor,”
 Lupsasca said later, “and I said, ‘Hey, Andy, do you
 
-06:53.939 --> 07:01.158
+06:52.419 --> 06:59.638
 wanna come here to SF, visit OpenAI, and we can try
 to solve one of your problems in physics?’” Andy
 
-07:01.158 --> 07:09.171
+06:59.638 --> 07:07.651
 was Andrew Strominger of Harvard, whose group had been
 stuck for a year on a question about how gluons scatter.
 
-07:10.430 --> 07:16.638
+07:08.910 --> 07:15.118
 By Lupsasca's account, the model had solved
 it “before he even got off the plane.”
 
-07:16.958 --> 07:21.362
+07:15.438 --> 07:19.842
 Strominger, the sceptic, said: “There
 was a moment when I felt like I was
 
-07:21.362 --> 07:26.793
+07:19.842 --> 07:25.273
 working with a creative person,” and then added
 quickly that this was “all psychological.”
 
-07:27.113 --> 07:29.758
+07:25.593 --> 07:28.238
 A physics blog, Four Gravitons, was cooler.
 
-07:30.078 --> 07:34.342
+07:28.558 --> 07:32.865
 The AI, it said, had “reproduced roughly
 what an unusually bright student
 
-07:34.342 --> 07:38.547
+07:32.865 --> 07:37.113
 would be able to contribute over the
 course of a several-month project.”
 
-07:39.790 --> 07:42.499
+07:38.350 --> 07:41.059
 Strominger's own verdict was about the teachers.
 
-07:42.819 --> 07:48.153
+07:41.379 --> 07:46.713
 “I think it will empower us to do more, but we have to retool.
 
-07:48.473 --> 07:51.822
+07:47.033 --> 07:50.382
 Good scientists have to retool all the time.”
 
-07:53.070 --> 07:58.047
+07:51.630 --> 07:56.607
 At Stanford, Donald Knuth had tested
 ChatGPT in 2023, found that it
 
-07:58.047 --> 08:03.246
+07:56.607 --> 08:01.806
 “fouled up beautifully,” and decided
 to leave such research to others.
 
-08:03.566 --> 08:12.249
+08:02.126 --> 08:10.809
 Now, at eighty-eight, Knuth had been working for weeks on
 a puzzle for a new section of a book begun in the 1960s.
 
-08:12.569 --> 08:16.345
+08:11.129 --> 08:14.905
 A friend, Filip Stappers, put it to Claude Opus 4.6.
 
-08:16.665 --> 08:21.806
+08:15.225 --> 08:20.366
 About an hour and thirty-one explorations later,
 the model had a construction that worked.
 
-08:23.070 --> 08:27.059
+08:21.630 --> 08:25.619
 Knuth's note, dated the twenty-
 eighth of February, opens: “Shock!
 
-08:27.379 --> 08:28.147
+08:25.939 --> 08:26.707
 Shock!
 
-08:28.467 --> 08:36.382
+08:27.027 --> 08:34.942
 I learned yesterday that an open problem I'd been working on
 for several weeks had just been solved by Claude Opus 4.6.”
 
-08:36.702 --> 08:43.529
+08:35.262 --> 08:42.089
 Then Knuth did the part the machine hadn't, and
 wrote the proof that the construction always works.
 
-08:43.849 --> 08:48.969
+08:42.409 --> 08:47.529
 Within weeks, friends, strangers and models
 from both companies had solved the rest.
 
-08:49.289 --> 08:52.958
+08:47.849 --> 08:51.518
 And Knuth's website gained a new
 heading: “Help, I'm drowning!”
 
-08:54.190 --> 09:00.611
+08:52.750 --> 08:59.171
 In May, an OpenAI model overturned a belief
 going back to a question Erdős asked in
 
-09:00.611 --> 09:06.414
+08:59.171 --> 09:04.974
 1946, about how many pairs of dots on
 a page can be exactly one unit apart.
 
-09:06.734 --> 09:14.073
+09:05.294 --> 09:12.633
 Jacob Tsimerman of Toronto, one of nine mathematicians who
 checked it, called it “a really impressive piece of work.”
 
-09:14.393 --> 09:17.934
+09:12.953 --> 09:16.494
 Noga Alon called it “the most spectacular single result.”
 
-09:19.190 --> 09:20.107
+09:17.750 --> 09:18.667
 Part Three.
 
-09:20.427 --> 09:21.366
+09:18.987 --> 09:19.926
 The Lineage.
 
-09:25.630 --> 09:33.374
+09:24.190 --> 09:31.934
 In 1993, Andrew Wiles announced a proof of Fermat's
 Last Theorem, after years of work largely in secret.
 
-09:33.694 --> 09:40.883
+09:32.254 --> 09:39.443
 One of Wiles's doctoral students at Princeton was
 Manjul Bhargava, who won a Fields Medal in 2014.
 
-09:41.203 --> 09:48.381
+09:39.763 --> 09:46.941
 Bhargava, in turn, supervised the doctorate of Levent
 Alpöge, and remembered a student who “was slow to write
 
-09:48.381 --> 09:54.110
+09:46.941 --> 09:52.670
 up the new things he did, in part because he
 was always thinking about so many things.”
 
-09:55.350 --> 09:59.921
+09:53.910 --> 09:58.481
 Before that, at Harvard, Alpöge's
 undergraduate adviser had been Jacob
 
-09:59.921 --> 10:03.905
+09:58.481 --> 10:02.465
 Tsimerman, who had been trained at Princeton by Peter Sarnak.
 
-10:04.225 --> 10:07.339
+10:02.785 --> 10:05.899
 Sarnak's method was to hand out hard problems.
 
-10:07.659 --> 10:12.374
+10:06.219 --> 10:10.934
 Tsimerman would go away for a few months,
 come back, and report getting nowhere.
 
-10:12.694 --> 10:15.766
+10:11.254 --> 10:14.326
 Sarnak would say, “Great,” and hand over another.
 
-10:16.086 --> 10:22.867
+10:14.646 --> 10:21.427
 “The way you solve a problem is,” Sarnak said,
 “you have to understand where the difficulties
 
-10:22.867 --> 10:28.481
+10:21.427 --> 10:27.041
 are, and you have to fail and develop
 an intuition of where the answers are.”
 
-10:29.750 --> 10:36.705
+10:28.310 --> 10:35.265
 Of the undergraduate, Tsimerman wrote in a recommendation
 letter: “Often it seemed as if there was no way to proceed.
 
-10:37.025 --> 10:40.118
+10:35.585 --> 10:38.678
 But Levent enjoyed the challenge too much to stop.”
 
-10:40.438 --> 10:47.201
+10:38.998 --> 10:45.761
 In 2024, Alpöge took a job at Anthropic,
 with the title “member of technical staff.”
 
-10:47.521 --> 10:50.379
+10:46.081 --> 10:48.939
 Alpöge does not speak to the press.
 
-10:51.630 --> 10:57.795
+10:50.190 --> 10:56.355
 On the nineteenth of July, much of the
 world was watching the World Cup final.
 
-10:58.115 --> 11:03.918
+10:56.675 --> 11:02.478
 At nineteen minutes past ten that night, Eastern
 time, Alpöge posted a few lowercase lines.
 
-11:04.238 --> 11:05.838
+11:02.798 --> 11:04.398
 “hello there,” it began.
 
-11:06.158 --> 11:08.313
+11:04.718 --> 11:06.873
 “the jacobian conjecture is false.”
 
-11:08.633 --> 11:12.707
+11:07.193 --> 11:11.267
 Below was a counterexample to an
 eighty-seven-year-old conjecture.
 
-11:13.027 --> 11:16.782
+11:11.587 --> 11:15.342
 The question had come from a friend, Akhil Mathew.
 
-11:17.102 --> 11:22.307
+11:15.662 --> 11:20.867
 Alpöge also thanked “my other close friend
 fable for working during the world cup final.”
 
-11:22.627 --> 11:24.889
+11:21.187 --> 11:23.449
 Fable was Anthropic's newest model.
 
-11:26.150 --> 11:27.494
+11:24.710 --> 11:26.054
 Anyone could check it.
 
-11:27.814 --> 11:31.107
+11:26.374 --> 11:29.667
 Mathew, who had asked the question, called the shift
 
-11:31.107 --> 11:35.729
+11:29.667 --> 11:34.289
 “very rapid and very unsettling,”
 “especially for junior mathematicians.”
 
-11:36.049 --> 11:43.750
+11:34.609 --> 11:42.310
 And: “One can check out that it's correct, but
 it would be nice to be able to tell a story.”
 
-11:44.990 --> 11:51.131
+11:43.550 --> 11:49.855
 Four days later, Alpöge's old adviser, Jacob
 Tsimerman, was awarded the Fields Medal, and
 
-11:51.131 --> 11:56.169
+11:49.855 --> 11:55.027
 at the press conference announced a
 move to OpenAI, to work on AI safety.
 
-11:56.489 --> 12:03.315
+11:55.347 --> 12:02.323
 “I think AI will be better than mathematicians at doing
 math within two years,” Tsimerman told Quanta Magazine.
 
-12:03.635 --> 12:06.430
+12:02.643 --> 12:05.438
 And Tsimerman had stopped taking graduate students.
 
-12:06.750 --> 12:13.961
+12:05.758 --> 12:12.435
 “I don't know what to do with a grad student
 in math who's not very AI motivated.”
 
-12:15.230 --> 12:19.981
+12:13.670 --> 12:18.421
 Alpöge had another collaboration on
 the go, with Tristan Buckmaster of
 
-12:19.981 --> 12:24.595
+12:18.421 --> 12:23.035
 New York University, on the equations
 that describe how fluids move.
 
-12:24.915 --> 12:30.789
+12:23.355 --> 12:29.229
 Whether a smooth flow can suddenly blow up is
 one of the seven Millennium Prize Problems, with
 
-12:30.789 --> 12:36.350
+12:29.229 --> 12:34.790
 a million-dollar reward, and the rules allow
 a smooth outside force to push on the fluid.
 
-12:36.670 --> 12:40.893
+12:35.110 --> 12:39.333
 On the fifteenth of August, the
 pieces came together, for two related
 
-12:40.893 --> 12:46.462
+12:39.333 --> 12:44.902
 sets of equations, including the Euler equations,
 the frictionless cousin of Navier–Stokes.
 
-12:47.710 --> 12:55.454
+12:46.150 --> 12:53.894
 “I can say the first LLM generated proof Levent sent me was
 the most horrendous I have ever read,” Buckmaster wrote.
 
-12:55.774 --> 12:58.206
+12:54.214 --> 12:56.646
 They meant to take their time.
 
-12:58.526 --> 13:04.713
+12:56.966 --> 13:03.153
 Then, at the start of September, a rumour went round
 that Anthropic had solved a major open problem.
 
-13:05.033 --> 13:08.638
+13:03.473 --> 13:07.078
 “There was a leak from Anthropic
 directly,” Buckmaster said later.
 
-13:09.870 --> 13:14.350
+13:08.310 --> 13:12.790
 On Sunday the sixth, Buckmaster
 was asked onto a call with OpenAI.
 
-13:14.670 --> 13:19.050
+13:13.110 --> 13:17.490
 An internal model, Buckmaster was
 told, had produced a proof of forced
 
-13:19.050 --> 13:23.118
+13:17.490 --> 13:21.558
 blow-up for Navier–Stokes, by the
 same route the pair had chosen.
 
-13:23.438 --> 13:31.097
+13:21.878 --> 13:29.537
 By Buckmaster's account, one proposal was that Buckmaster alone
 write it up, without Alpöge, who worked for a competitor.
 
-13:32.350 --> 13:36.382
+13:30.790 --> 13:34.822
 “Did I think about the opportunity of being sole author?”
 
-13:36.702 --> 13:38.089
+13:35.142 --> 13:36.529
 Buckmaster said later.
 
-13:38.409 --> 13:39.817
+13:36.849 --> 13:38.257
 “Not for one second.”
 
-13:40.137 --> 13:47.208
+13:38.577 --> 13:45.648
 OpenAI's Sébastien Bubeck disputed parts of that
 account, denied ever asking for Alpöge to be removed as
 
-13:47.208 --> 13:53.939
+13:45.648 --> 13:52.379
 an author, and apologised for what Bubeck called
 “this extremely poor choice of words” on the call.
 
-13:54.259 --> 14:00.638
+13:52.699 --> 13:59.078
 OpenAI's chief executive, Sam Altman, said the
 company would have “greatly preferred coordination.”
 
-14:01.870 --> 14:04.579
+14:00.310 --> 14:03.019
 On the eighth of September, both sides published.
 
-14:04.899 --> 14:11.171
+14:03.339 --> 14:09.611
 OpenAI said a swarm of about ten thousand agents
 had reached its proof in eighty-eight hours.
 
-14:11.491 --> 14:15.246
+14:09.931 --> 14:13.686
 Buckmaster and Alpöge released their papers, rushed and rough.
 
-14:15.566 --> 14:21.113
+14:14.006 --> 14:19.723
 “The Euler writeup, in particular,” Buckmaster
 wrote, “can only be described as AI slop.
 
-14:21.433 --> 14:23.417
+14:20.043 --> 14:22.027
 I am sorry for this.”
 
-14:23.737 --> 14:28.694
+14:22.347 --> 14:27.304
 And the statement gave credit to one of
 the two Spanish mathematicians whose
 
-14:28.694 --> 14:33.977
+14:27.304 --> 14:32.587
 ideas they had built on: “I believe Luis
 Martínez-Zoroa deserves a Fields Medal.”
 
-14:35.230 --> 14:40.393
+14:33.830 --> 14:38.993
 “I have a two-month-old baby,” Buckmaster
 told Numberphile three weeks later, “and the
 
-14:40.393 --> 14:45.257
+14:38.993 --> 14:43.857
 week that everything happened, I probably
 averaged two hours' sleep every night.”
 
-14:46.510 --> 14:54.254
+14:45.110 --> 14:53.025
 Three days later, twenty-five Fields medalists published a
 statement called “A Severe Misalignment of AI in Mathematics.”
 
-14:54.574 --> 14:59.395
+14:53.345 --> 14:58.166
 Among them were two teachers from this
 story, Manjul Bhargava and James Maynard.
 
-14:59.715 --> 15:06.243
+14:58.486 --> 15:05.249
 “The goals of the AI companies and the goals of the
 mathematical community,” it said, “are severely misaligned.”
 
-15:06.563 --> 15:10.928
+15:05.569 --> 15:10.026
 It warned that “AI-conceived ideas
 would never become fully alive and
 
-15:10.928 --> 15:15.673
+15:10.026 --> 15:14.870
 the crucial human transmission chain
 between mathematicians would be lost.”
 
-15:16.910 --> 15:22.056
+15:16.110 --> 15:21.256
 In October, OpenAI released more than
 seven hundred papers at once, claiming
 
-15:22.056 --> 15:27.811
+15:21.256 --> 15:27.011
 solutions, proofs or counterexamples for
 three hundred and seventy-two open problems.
 
-15:28.131 --> 15:36.195
+15:27.331 --> 15:35.395
 Hugo Duminil-Copin, a Fields medalist and one of the signatories,
 told Le Monde it had “annihilated my field of research.”
 
-15:37.430 --> 15:41.590
+15:36.630 --> 15:40.790
 Talking to Numberphile, Duminil-
 Copin described going down the list.
 
-15:41.910 --> 15:47.435
+15:41.110 --> 15:46.785
 “I work in a beautiful field,” Duminil-Copin
 said, “and AI agrees with me, apparently.”
 
-15:47.755 --> 15:56.609
+15:47.105 --> 15:55.958
 “I was feeling a bit like a rabbit that was going to be
 crushed by a car, you know, in the light of the car.
 
-15:56.929 --> 15:59.830
+15:56.278 --> 15:59.179
 And I didn't know where to look.”
 
-16:00.150 --> 16:07.233
+15:59.499 --> 16:06.582
 And, as Duminil-Copin had told a webinar of French
 mathematicians: “I actually cried on Tuesday evening.”
 
-16:08.470 --> 16:12.739
+16:07.830 --> 16:12.099
 Many of those problems, Duminil-
 Copin said, were ones students had
 
-16:12.739 --> 16:17.835
+16:12.099 --> 16:17.195
 been working on: practising, improving,
 getting an understanding of mathematics.
 
-16:18.155 --> 16:22.827
+16:17.515 --> 16:22.187
 “We cannot get a blow like that every
 single six months,” Duminil-Copin said.
 
-16:23.147 --> 16:25.281
+16:22.507 --> 16:24.641
 “It's not a human speed.
 
-16:25.601 --> 16:32.449
+16:24.961 --> 16:31.809
 It's not something where we can make our
 students grow and we can make ideas grow.”
 
-16:33.710 --> 16:40.814
+16:33.070 --> 16:40.174
 Tao, talking to Numberphile the next day, called it a
 transition “from an era of proof scarcity to proof abundance.”
 
-16:41.134 --> 16:48.387
+16:40.494 --> 16:47.747
 “We found machines that can get these proofs for
 us,” Tao said, “and now we're drowning in proofs.
 
-16:48.707 --> 16:53.763
+16:48.067 --> 16:53.123
 But we're not getting all the
 understanding that we used to get.”
 
-16:55.030 --> 16:57.889
+16:54.390 --> 16:57.249
 What worried Tao most was the students.
 
-16:58.209 --> 17:03.371
+16:57.569 --> 17:02.731
 “There's certain types of training problems,” Tao
 said, “which should be set aside for students.”
 
-17:03.691 --> 17:11.903
+17:03.051 --> 17:11.263
 “But now we have this sort of strip mining of mathematics,
 where we have these huge machines that can sort of
 
-17:11.903 --> 17:20.566
+17:11.263 --> 17:19.926
 dynamite fish hundreds of problems at a time, and suddenly
 we're running out of good problems to assign to people.”
 
-17:21.830 --> 17:29.894
+17:21.190 --> 17:29.254
 “I guess we are seeing the end of the romantic era
 of mathematics,” Tao said, “the age of heroes.”
 
-17:30.214 --> 17:34.803
+17:29.574 --> 17:34.163
 Mathematics had held on to its quirks,
 Tao said: blackboards, special
 
-17:34.803 --> 17:39.259
+17:34.163 --> 17:38.619
 chalk, and “a lot of one-on-one
 advising individual grad students.”
 
-17:39.579 --> 17:41.585
+17:38.939 --> 17:40.945
 “Some things are being lost.
 
-17:41.905 --> 17:48.859
+17:41.265 --> 17:48.219
 And the question is, what can we keep
 that's valuable and what can we let go of?”
 
-17:50.110 --> 17:54.867
+17:49.470 --> 17:54.227
 Near the end, Tao was asked: is the
 Riemann hypothesis going to fall soon?
 
-17:55.187 --> 18:00.158
+17:54.547 --> 17:59.518
 “The Riemann hypothesis hasn't fallen,” Tao
 said, “but it's been dented quite a bit.”
 
-18:00.478 --> 18:03.251
+17:59.838 --> 18:02.718
 “I mean, something beyond current AI is needed.
 
-18:03.571 --> 18:10.355
+18:03.038 --> 18:10.206
 So maybe some combination of humans and AIs in
 2050 or something will make a further progress.
 
-18:10.675 --> 18:11.571
+18:10.526 --> 18:11.422
 Who knows?”
 
-18:14.310 --> 18:20.276
+18:14.190 --> 18:20.156
 In 1859, Bernhard Riemann wrote a short
 paper about prime numbers, and in it a
 
-18:20.276 --> 18:25.937
+18:20.156 --> 18:25.817
 guess: that the important zeros of a
 certain function all lie on one line.
 
-18:26.257 --> 18:33.169
+18:26.137 --> 18:33.049
 If it is right, the primes are spread out
 about as regularly as they possibly could be.
 
-18:33.489 --> 18:39.123
+18:33.369 --> 18:39.003
 In August, an Anthropic model had raised the
 share of zeros known to lie on the line, and the
 
-18:39.123 --> 18:45.969
+18:39.003 --> 18:45.849
 company had added: “We don't expect that the techniques
 Claude used will lead to proving the Riemann hypothesis.”
 
-18:47.230 --> 18:51.091
+18:47.110 --> 18:50.971
 Levent Alpöge's timeline begins on the sixth of October.
 
-18:51.411 --> 18:57.171
+18:51.291 --> 18:57.051
 “This problem has been the sacred object in
 mathematics for me since my childhood,” Alpöge wrote.
 
-18:57.491 --> 19:04.446
+18:57.371 --> 19:04.326
 “It was my secret in my student days that
 my plans were for this problem in decades.”
 
-19:04.766 --> 19:11.187
+19:04.646 --> 19:11.067
 Six weeks later, the last entry in the timeline, dated
 the sixteenth of November, is three letters long.
 
-19:11.507 --> 19:12.617
+19:11.387 --> 19:12.497
 “GRH.”
 
-19:13.870 --> 19:19.266
+19:13.750 --> 19:19.146
 “Claude and I have had a great time
 together with such breadth in recent
 
-19:19.266 --> 19:25.411
+19:19.146 --> 19:25.291
 months,” Alpöge wrote, “but this time Claude
 far outpaced me near the finish line.
 
-19:25.731 --> 19:29.827
+19:25.611 --> 19:29.707
 No, Claude flew, and danced, and
 sparkled near that finish line.”
 
-19:30.147 --> 19:38.105
+19:30.027 --> 19:37.985
 Late on a Sunday night, Alpöge messaged Anthropic's chief
 executive, Dario Amodei: “Hypothetically, if I were to have . . .”
 
-19:38.425 --> 19:46.531
+19:38.305 --> 19:46.411
 Scientific American reported that Amodei asked Alpöge to wait
 until after the company's stock-market debut, that Friday.
 
-19:47.790 --> 19:51.438
+19:47.670 --> 19:51.318
 On Friday the twentieth, a four-page note went up.
 
-19:51.758 --> 19:56.750
+19:51.638 --> 19:56.630
 “I believe I have, working with Claude,
 discovered a proof of the Riemann Hypothesis.”
 
-19:57.070 --> 20:00.441
+19:56.950 --> 20:00.321
 There was no ordinary paper, only the Lean code.
 
-20:00.761 --> 20:03.278
+20:00.641 --> 20:03.158
 Near the end came the thanks.
 
-20:03.598 --> 20:07.097
+20:03.478 --> 20:06.977
 The names included Manjul Bhargava and Peter Sarnak.
 
-20:07.417 --> 20:09.870
+20:07.297 --> 20:09.750
 “I want them to be proud.”
 
-20:11.110 --> 20:15.292
+20:10.990 --> 20:15.172
 The same day, the president of the
 American Mathematical Society,
 
-20:15.292 --> 20:19.281
+20:15.172 --> 20:19.161
 Ravi Vakil, posted a blog entry titled “Hurried Announcement.”
 
-20:19.601 --> 20:25.576
+20:19.481 --> 20:25.456
 It contained a proof of the generalized Riemann
 hypothesis by Alessandro Masullo, written
 
-20:25.576 --> 20:30.545
+20:25.456 --> 20:30.425
 entirely by a person, nearly twelve
 years in the making, and not finished.
 
-20:30.865 --> 20:35.089
+20:30.745 --> 20:34.969
 Masullo's doctoral adviser had been Brian Conrad, of Stanford.
 
-20:36.350 --> 20:41.811
+20:36.230 --> 20:41.691
 The next day, the groups that look
 after Lean issued a joint statement.
 
-20:42.131 --> 20:47.806
+20:42.011 --> 20:47.686
 “We hereby certify that both the statement and
 the proof of the Riemann Hypothesis are correct.”
 
-20:48.126 --> 20:53.566
+20:48.006 --> 20:53.446
 Andrew Sutherland of MIT called it “a
 human triumph, and a day for celebration.”
 
-20:53.886 --> 20:59.859
+20:53.766 --> 20:59.739
 Brian Conrad called the release, with no human-
 readable proof, “frankly completely outrageous.”
 
-21:01.110 --> 21:06.411
+21:00.990 --> 21:06.291
 “What Alpöge did,” said Maksym Radziwiłł of
 New York University, one of the names in
 
-21:06.411 --> 21:11.649
+21:06.291 --> 21:11.529
 the note's thanks, “is that he produced a
 formal proof that he does not understand.
 
-21:11.969 --> 21:18.411
+21:11.849 --> 21:18.291
 This certifies the statement as correct, but
 does not explain to us why it is correct.”
 
-21:18.731 --> 21:26.710
+21:18.611 --> 21:26.590
 Alpöge's note had promised that work: “to understand and impart
 understanding of this argument,” and “to write it properly.”
 
-21:27.950 --> 21:29.955
+21:27.830 --> 21:29.835
 There was more that Friday.
 
-21:30.275 --> 21:37.225
+21:30.155 --> 21:37.105
 Alpöge, Buckmaster and Matei Coiculescu posted blow-
 up for the unforced Euler equations, and Alpöge
 
-21:37.225 --> 21:44.035
+21:37.105 --> 21:43.915
 and Buckmaster posted blow-up for the unforced
 Navier–Stokes equations: a fluid simply left alone.
 
-21:44.355 --> 21:46.446
+21:44.235 --> 21:46.326
 Both came with Lean proofs.
 
-21:46.766 --> 21:48.494
+21:46.646 --> 21:48.374
 Neither had yet been peer-reviewed.
 
-21:48.814 --> 21:50.542
+21:48.694 --> 21:50.422
 Buckmaster's post was short.
 
-21:50.862 --> 21:58.393
+21:50.742 --> 21:58.273
 “After last time, we couldn't risk waiting, so the
 Navier–Stokes write-up is unpolished and heavily LLM-assisted.”
 
-21:59.630 --> 22:04.814
+21:59.510 --> 22:04.694
 A week after the announcement, Numberphile,
 which had followed the year one video at
 
-22:04.814 --> 22:10.553
+22:04.694 --> 22:10.433
 a time, sat down with James Maynard, Barreto's
 hoped-for teacher, and Lichtman's old adviser.
 
-22:10.873 --> 22:16.782
+22:10.753 --> 22:16.662
 Numberphile gave the interview its title: “No-one
 was close to solving The Riemann Hypothesis.”
 
-22:18.030 --> 22:23.965
+22:17.910 --> 22:23.845
 On the twenty-fourth of November, three
 mathematicians, Anurag Sahay, Will Sawin and Lior
 
-22:23.965 --> 22:28.633
+22:23.845 --> 22:28.513
 Silberman, used Tao's blog to launch
 a public project, open to anyone.
 
-22:28.953 --> 22:35.374
+22:28.833 --> 22:35.254
 One of its goals: “Obtaining a human-readable
 and understandable proof of RH and GRH.”
 
-22:36.630 --> 22:42.539
+22:36.510 --> 22:42.419
 Frank Calegari's blog, at the University of
 Chicago, has a page called “Work of my students.”
 
-22:42.859 --> 22:48.844
+22:42.739 --> 22:48.724
 “I keep pushing the message to students
 that understanding is the goal, and it's
 
-22:48.844 --> 22:53.782
+22:48.724 --> 22:53.662
 not a race to be the first to prove
 something by button pressing.”
 
-22:54.102 --> 23:01.377
+22:53.982 --> 23:01.257
 And: “if you are in it for the opportunity for
 understanding, you have much to look forward to.”
 
-23:01.697 --> 23:05.814
+23:01.577 --> 23:05.694
 The post ended: “Now the work on RH can begin.”
 
-23:07.070 --> 23:12.626
+23:06.950 --> 23:12.506
 And in the acknowledgements of nine hundred and
 forty pages that weren't ready, pushed into the
 
-23:12.626 --> 23:17.481
+23:12.506 --> 23:17.361
 world on the same day as a machine's,
 Alessandro Masullo wrote: “We are still here.
 
-23:17.801 --> 23:19.827
+23:17.681 --> 23:19.707
 We are very much alive.
 
-23:20.147 --> 23:22.131
+23:20.027 --> 23:22.011
 We are not going anywhere.”
 
-23:24.870 --> 23:25.809
+23:24.750 --> 23:25.689
 Epilogue.
 
-23:26.129 --> 23:27.089
+23:26.009 --> 23:26.969
 Students.
 
-23:28.870 --> 23:36.465
+23:28.750 --> 23:36.579
 Kevin Barreto, who once hoped to study with
 Maynard, had been weighing a year out at an AI lab.
 
-23:36.785 --> 23:42.502
+23:36.899 --> 23:42.617
 “It has been a long-time dream of mine,” Barreto
 had said, “to eventually work at DeepMind.”
 
-23:42.822 --> 23:48.710
+23:42.937 --> 23:48.825
 And Donald Knuth's thirtieth annual Christmas lecture
 at Stanford was set for the third of December.
 
-23:49.030 --> 23:52.230
+23:49.145 --> 23:52.345
 Its title: “Claude and The Art of Computer Programming.”
 
-23:53.470 --> 24:00.638
+23:53.590 --> 24:00.758
 And Wouter van Doorn, who once took six months off just to
 think about numbers, had been getting messages from strangers.
 
-24:00.958 --> 24:03.817
+24:01.078 --> 24:03.937
 They tended to start the same way.
 
-24:04.137 --> 24:05.758
+24:04.257 --> 24:05.878
 “I have this idea.
 
-24:06.078 --> 24:09.833
+24:06.198 --> 24:09.953
 Do you want to join me thinking about this?”
