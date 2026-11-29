@@ -283,6 +283,74 @@ add(type="quote", q="I have this idea. Do you want to join me thinking about thi
         "“I have this idea. Do you want to join me thinking about this?”", hold=2.5)
 add(type="title", title="The Year AI Started Finding Things", sub="The book: igniting.github.io/ai-proofs", min=6)
 
+# ---------------------------------------------------------------- backgrounds
+# Each scene gets an image from images.json (all public domain or CC; credited at the end).
+# Matched by a fragment of the scene's text; "panel" puts a portrait on the right with the text on the left.
+# A portrait appears only beside the person who is speaking or being described, never beside someone else's words.
+BACKGROUNDS = [
+    ("the most famous unsolved problem in mathematics was claimed twice", "zeta_glow", {}),
+    ("One proof was seventeen million lines", "zeta_plot", {}),
+    ("This is the story of how that day came about", "blackboard", {"bgpos": "center 35%"}),
+    ("Teachers, students and the machines between them", "oberwolfach", {}),
+    ("Prologue · Epsilons", "budapest_old", {"bgpos": "center 45%"}),
+    ("Paul Erdős was born in Budapest", "erdos", {"mode": "panel", "bgpos": "center 18%"}),
+    ("Above all, Erdős gave problems away", "budapest_view", {}),
+    ("at the University of Adelaide, Erdős met", "bonython", {}),
+    ("Part One · The Students", "lecture", {}),
+    ("Thomas Bloom started gathering", "library", {}),
+    ("Kevin Barreto was a Cambridge undergraduate", "queens", {}),
+    ("Early on Christmas morning 2025", "snow", {}),
+    ("As someone who has fallen for this twice now", "cms", {}),
+    ("jumping machines", "tao", {"mode": "panel", "bgpos": "center 25%"}),
+    ("on an idle Monday afternoon", "laptop", {}),
+    ("Book Proof of the result", "euclid", {}),
+    ("Wouter van Doorn works in customer-service", "leuven_lib", {}),
+    ("Part Two · The Teachers", "gates", {}),
+    ("I called up Andy", "eht", {"shade": "left"}),
+    ("working with a creative person", "harvard_yard", {}),
+    ("Strominger's own verdict", "messier87", {}),
+    ("At Stanford, Donald Knuth had tested ChatGPT", "knuth", {"mode": "panel", "bgpos": "center 20%"}),
+    ("Knuth's note, dated the twenty-eighth of February", "hamiltonian", {}),
+    ("question Erdős asked in 1946", "unitdist", {}),
+    ("Part Three · The Lineage", "princeton_math", {"bgpos": "center 40%"}),
+    ("In 1993, Andrew Wiles announced", "fermat", {"bgpos": "center 30%"}),
+    ("trained at Princeton by Peter Sarnak", "nassau", {}),
+    ("Of the undergraduate, Tsimerman wrote", "harvard_yard", {"bgpos": "center 70%"}),
+    ("much of the world was watching the World Cup final", "metlife", {}),
+    ("Anyone could check it. Mathew", "lecture", {"bgpos": "center 70%"}),
+    ("was awarded the Fields Medal, and at the press conference", "tsimerman", {"mode": "panel", "bgpos": "center 20%"}),
+    ("Alpöge had another collaboration on the go", "clouds_fractal", {}),
+    ("the most horrendous I have ever read", "washsq", {}),
+    ("On Sunday the sixth, Buckmaster was asked", "night_sea", {}),
+    ("Did I think about the opportunity of being sole author", "washsq_arch", {"bgpos": "center 40%"}),
+    ("On the eighth of September, both sides published", "clouds_aleutian", {}),
+    ("I have a two-month-old baby", "night_america", {}),
+    ("twenty-five Fields medalists published a statement", "fields", {}),
+    ("OpenAI released more than seven hundred papers", "library", {"bgpos": "center 70%"}),
+    ("Duminil-Copin described going down the list", "ihes", {}),
+    ("ones students had been working on", "geneva", {}),
+    ("from an era of proof scarcity to proof abundance", "tao", {"mode": "panel", "bgpos": "center 25%"}),
+    ("What worried Tao most was the students", "cms", {"bgpos": "center 60%"}),
+    ("the end of the romantic era of mathematics", "blackboard", {"bgpos": "center 40%"}),
+    ("is the Riemann hypothesis going to fall soon", "zeta_plot", {"bgpos": "center 55%"}),
+    ("In 1859, Bernhard Riemann wrote", "riemann", {"mode": "panel", "bgpos": "center 25%"}),
+    ("timeline begins on the sixth of October", "zeta_glow", {"bgpos": "30% center"}),
+    ("Claude flew, and danced, and sparkled", "jupiter_art", {}),
+    ("a four-page note went up", "zeta_glow", {"bgpos": "center 40%"}),
+    ("posted a blog entry titled “Hurried Announcement.”", "stanford_quad", {}),
+    ("the groups that look after Lean issued", "laptop", {"bgpos": "center 60%"}),
+    ("What Alpöge did,” said Maksym Radziwiłł", "washsq", {"bgpos": "center 70%"}),
+    ("There was more that Friday", "vortex_street", {}),
+    ("Numberphile, which had followed the year", "oxford_maths", {"bgpos": "center 45%"}),
+    ("used Tao's blog to launch a public project", "cms", {}),
+    ("Frank Calegari's blog", "calegari", {"bgpos": "70% center"}),
+    ("We are still here. We are very much alive", "stanford_church", {}),
+    ("Epilogue · Students", "library", {}),
+    ("weighing a year out at an AI lab", "gates", {"bgpos": "center 60%"}),
+    ("I have this idea. Do you want to join me", "blackboard", {"bgpos": "center 40%"}),
+    ("The book: igniting.github.io/ai-proofs", "budapest_old", {"bgpos": "center 45%"}),
+]
+
 CREDITS = [
  "<b>Erdős, Tao</b> — Wikipedia; Quanta Magazine, “Why the Legendary Erdős Problems Are Falling to AI” (Aug 3, 2026)",
  "<b>Barreto, Price, Bloom</b> — Quanta (Aug 2026); Varsity (Feb 6, 2026); The New York Times (Jan 2026); Scientific American (Apr 24, 2026)",
@@ -307,7 +375,33 @@ CREDITS = [
 add(type="credits", head="Sources", items=CREDITS[:10], min=12)
 add(type="credits", head="Sources, continued", items=CREDITS[10:], min=12)
 
+# Background images: Wikimedia Commons, credited from images.json (written by fetch_images.py)
+import os as _os, html as _html
+_man = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "images.json")
+IMAGES = json.load(open(_man)) if _os.path.exists(_man) else {}
+IMAGE_CREDITS = [f"<b>{_html.escape(v.get('label', k))}</b> — {_html.escape(v.get('artist') or 'unknown')}, "
+                 f"{_html.escape(v.get('license', ''))}" + ("" if v.get("nasa_id") else ", via Wikimedia Commons")
+                 for k, v in IMAGES.items() if v.get("ok") and k in {b[1] for b in BACKGROUNDS}]
+if IMAGE_CREDITS:
+    IMAGE_CREDITS.append("Images toned, cropped and darkened for the film; each remains under its original licence.")
+    for k in range(0, len(IMAGE_CREDITS), 24):
+        add(type="credits", head="Images" if k == 0 else "Images, continued", items=IMAGE_CREDITS[k:k + 24], min=12)
+
+def _scene_text(sc):
+    return " ".join(str(sc.get(k, "")) for k in ("say", "q", "head", "text", "part", "title", "sub", "kicker"))
+
+_used = set()
+for _sc in S:
+    for _n, (_frag, _key, _opts) in enumerate(BACKGROUNDS):
+        if _n not in _used and _frag in _scene_text(_sc):
+            if _key in IMAGES and IMAGES[_key].get("ok", True):
+                _sc.update(bg=_key, **_opts)
+            _used.add(_n); break
+UNMATCHED = [f for n, (f, _, _) in enumerate(BACKGROUNDS) if n not in _used]
+
 if __name__ == "__main__":
     json.dump(S, open(sys.argv[1], "w"), ensure_ascii=False, indent=1)
     words = sum(len(s.get("say", "").split()) for s in S)
-    print(len(S), "scenes,", words, "words")
+    print(len(S), "scenes,", words, "words,", sum(1 for x in S if x.get("bg")), "with images")
+    if UNMATCHED:
+        print("UNMATCHED background fragments:", UNMATCHED)

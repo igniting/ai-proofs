@@ -1,12 +1,21 @@
 """Write the site's film page (../film.md) and the shooting script (script.md) from scenes.py."""
 import os, re, html
-from scenes import S, CREDITS
+from scenes import S, CREDITS, IMAGES, BACKGROUNDS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 
 def plain(x):
     return html.unescape(re.sub(r"<[^>]+>", "", x))
+
+def image_credits():
+    used = {b[1] for b in BACKGROUNDS}
+    rows = []
+    for k, v in IMAGES.items():
+        if k in used and v.get("ok"):
+            where = "NASA Image and Video Library" if v.get("nasa_id") else "Wikimedia Commons"
+            rows.append(f"- [{v['label']}]({v['page']}) — {v.get('artist') or 'unknown'}, {v.get('license', '')}, via {where}")
+    return "\n".join(rows)
 
 def transcript():
     out = []
@@ -37,7 +46,7 @@ dek: "A 23-minute documentary companion to the book: the teachers, the students 
   <figcaption>23 minutes · narrated by a synthetic voice · subtitles available</figcaption>
 </figure>
 
-The film tells the book's story from the morning the Riemann hypothesis was claimed twice, and adds what people said on Numberphile and elsewhere after the book's chapters end. It was written with Claude, an AI model made by Anthropic, one of the two companies at the centre of the story. The narration is synthetic. Every quotation is from a published source, listed below; quotations from Numberphile's podcast were taken from a machine transcription of the published audio. No footage from other films is used.
+The film tells the book's story from the morning the Riemann hypothesis was claimed twice, and adds what people said on Numberphile and elsewhere after the book's chapters end. It was written with Claude, an AI model made by Anthropic, one of the two companies at the centre of the story. The narration is synthetic. Every quotation is from a published source, listed below; quotations from Numberphile's podcast were taken from a machine transcription of the published audio. No footage from other films is used; the background photographs are public domain or Creative Commons, toned and cropped for the film, and credited below.
 
 ## Transcript
 
@@ -45,6 +54,10 @@ The film tells the book's story from the morning the Riemann hypothesis was clai
 ## Sources
 
 {chr(10).join('- ' + plain(c) for c in CREDITS)}
+
+## Images
+
+{image_credits()}
 """
 open(os.path.join(ROOT, "film.md"), "w").write(page)
 

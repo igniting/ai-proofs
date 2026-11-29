@@ -1,0 +1,225 @@
+{
+ "erdos": {
+  "title": "File:Erdos budapest fall 1992.jpg",
+  "label": "Paul Erdős, Budapest, 1992"
+ },
+ "riemann": {
+  "title": "File:Georg Friedrich Bernhard Riemann.jpeg",
+  "label": "Bernhard Riemann"
+ },
+ "tao": {
+  "title": "File:Terence Tao at IPAM's Fireside Chat 2026 (50m16s) (cropped).jpg",
+  "label": "Terence Tao, IPAM, 2026"
+ },
+ "knuth": {
+  "title": "File:Donald Ervin Knuth (cropped).jpg",
+  "label": "Donald Knuth"
+ },
+ "wiles": {
+  "title": "File:Andrew wiles1-3.jpg",
+  "label": "Andrew Wiles"
+ },
+ "sarnak": {
+  "title": "File:Peter Sarnak (cropped).jpg",
+  "label": "Peter Sarnak"
+ },
+ "tsimerman": {
+  "title": "File:Jacob Tsimerman2 c.Simons Foundation.jpg",
+  "label": "Jacob Tsimerman"
+ },
+ "calegari": {
+  "title": "File:SMRICalegariLecture.jpg",
+  "label": "Frank Calegari lecturing"
+ },
+ "hilbert": {
+  "title": "File:Hilbert.jpg",
+  "label": "David Hilbert"
+ },
+ "queens": {
+  "title": "File:Cambridge Queens' Gatehouse.JPG",
+  "label": "Queens' College, Cambridge"
+ },
+ "oxford_maths": {
+  "title": "File:The Mathematical Institute at Oxford University.jpg",
+  "label": "Mathematical Institute, Oxford"
+ },
+ "metlife": {
+  "title": "File:Metlife stadium (Aerial view).jpg",
+  "label": "MetLife Stadium"
+ },
+ "fields": {
+  "title": "File:FieldsMedalFront.jpg",
+  "label": "The Fields Medal"
+ },
+ "messier87": {
+  "title": "File:Messier 87 Hubble WikiSky.jpg",
+  "label": "Messier 87, Hubble"
+ },
+ "fermat": {
+  "title": "File:Diophantus-II-8-Fermat.jpg",
+  "label": "Diophantus's Arithmetica with Fermat's note, 1670"
+ },
+ "euclid": {
+  "title": "File:P.Penn. Museum inv. E02748 Euclid's Elements 2.5.jpg",
+  "label": "Euclid's Elements, papyrus fragment"
+ },
+ "blackboard": {
+  "title": "File:Homer E Newell NASA.jpg",
+  "label": "Homer E. Newell at a blackboard, NASA"
+ },
+ "bonython": {
+  "title": "File:Bonython Hall in Adelaide, September 2026 (028A0864).jpg",
+  "label": "Bonython Hall, University of Adelaide"
+ },
+ "harvard_yard": {
+  "title": "File:Harvard Yard in autumn, Boston, Massachusetts, 2015.jpg",
+  "label": "Harvard Yard"
+ },
+ "stanford_church": {
+  "title": "File:Stanford Memorial Church (2025)-L1007381.jpg",
+  "label": "Stanford Memorial Church"
+ },
+ "stanford_quad": {
+  "title": "File:Stanford University Main Quad - 7 June 2009.jpg",
+  "label": "Stanford Main Quad"
+ },
+ "nassau": {
+  "title": "File:Cannon Green and Nassau Hall, Princeton University.jpg",
+  "label": "Nassau Hall, Princeton"
+ },
+ "washsq": {
+  "title": "File:Washington Square Arch-Isabella.jpg",
+  "label": "Washington Square Park, New York"
+ },
+ "washsq_arch": {
+  "title": "File:Washington Square Arch (40430304445).jpg",
+  "label": "Washington Square Arch, New York"
+ },
+ "leuven_lib": {
+  "title": "File:2011-09-24 17.42 Leuven, universiteitsbibliotheek ceg74154 foto4.jpg",
+  "label": "KU Leuven University Library"
+ },
+ "geneva": {
+  "title": "File:University of Geneva 2015.jpg",
+  "label": "University of Geneva"
+ },
+ "ihes": {
+  "title": "File:IHES main building.jpg",
+  "label": "IHES, Bures-sur-Yvette"
+ },
+ "oberwolfach": {
+  "title": "File:Oberwolfach MFO Feb 2020 b.jpg",
+  "label": "Oberwolfach Research Institute for Mathematics"
+ },
+ "cms": {
+  "title": "File:CMS Central Core 01.jpg",
+  "label": "Centre for Mathematical Sciences, Cambridge"
+ },
+ "budapest_view": {
+  "title": "File:View from Gellért Hill to the Danube, Hungary - Budapest (28493220635).jpg",
+  "label": "Budapest from Gellért Hill"
+ },
+ "library": {
+  "title": "File:SanDiegoCityCollegeLearningResource - bookshelf.jpg",
+  "label": "Bookshelves"
+ },
+ "princeton_math": {
+  "title": "File:Department of Mathematics - Princeton University (55144842854).jpg",
+  "label": "Fine Hall, Princeton"
+ },
+ "gates": {
+  "title": "File:Gates Computer Science Building - panoramio.jpg",
+  "label": "Gates Computer Science Building, Stanford"
+ },
+ "zeta_plot": {
+  "title": "File:Riemann zeta function absolute value.png",
+  "label": "Riemann zeta function, absolute value"
+ },
+ "unitdist": {
+  "title": "File:Unit distance 16 40.svg",
+  "label": "A unit distance graph"
+ },
+ "hamiltonian": {
+  "title": "File:Hamiltonian Cycle.svg",
+  "label": "A Hamiltonian cycle"
+ },
+ "laptop": {
+  "title": "File:Laptop collage.jpg",
+  "label": "Laptops",
+  "crop": [
+   0.5,
+   0.0,
+   1.0,
+   0.5
+  ]
+ },
+ "snow": {
+  "title": "File:Neve a Verona 17.01.2006 033.jpg",
+  "label": "Snow at night, Verona"
+ },
+ "lecture": {
+  "title": "File:5th Floor Lecture Hall.jpg",
+  "label": "A lecture hall"
+ },
+ "zeta_glow": {
+  "title": "File:Riemann0xf4240.png",
+  "label": "Riemann zeta function visualisation"
+ },
+ "budapest_old": {
+  "title": "File:Balta köz Erdélyi Mór.jpg",
+  "label": "Balta köz, Budapest, by Mór Erdélyi"
+ },
+ "eht": {
+  "title": "File:Black hole - Messier 87 crop max res.jpg",
+  "label": "M87* black hole, Event Horizon Telescope"
+ },
+ "clouds_fractal": {
+  "nasa_id": "GSFC_20171208_Archive_e001880",
+  "label": "Large-scale fractal motion of clouds",
+  "artist": "NASA Goddard Space Flight Center",
+  "license": "Public domain (NASA)",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001880"
+ },
+ "vortex_street": {
+  "nasa_id": "PIA02648",
+  "label": "Von Kármán vortex streets, Terra/MISR",
+  "artist": "NASA/GSFC/JPL, MISR Team",
+  "license": "Public domain (NASA)",
+  "page": "https://images.nasa.gov/details/PIA02648"
+ },
+ "clouds_aleutian": {
+  "nasa_id": "GSFC_20171208_Archive_e002158",
+  "label": "Clouds off the Aleutian Islands, MODIS",
+  "artist": "NASA Goddard Space Flight Center",
+  "license": "Public domain (NASA)",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002158"
+ },
+ "jupiter_art": {
+  "nasa_id": "PIA21383",
+  "label": "Jovian Art, Juno",
+  "artist": "Roman Tkachenko, from NASA/JPL-Caltech/SwRI/MSSS data",
+  "license": "CC BY",
+  "page": "https://images.nasa.gov/details/PIA21383"
+ },
+ "jupiter_turb": {
+  "nasa_id": "PIA26595",
+  "label": "Turbulence in Jupiter's atmosphere, Juno",
+  "artist": "Jackie Branc, from NASA/JPL-Caltech/SwRI/MSSS data",
+  "license": "CC BY",
+  "page": "https://images.nasa.gov/details/PIA26595"
+ },
+ "night_sea": {
+  "nasa_id": "iss071e604388",
+  "label": "Night lights from the International Space Station",
+  "artist": "NASA",
+  "license": "Public domain (NASA)",
+  "page": "https://images.nasa.gov/details/iss071e604388"
+ },
+ "night_america": {
+  "nasa_id": "iss070e062746",
+  "label": "North America at night from the International Space Station",
+  "artist": "NASA",
+  "license": "Public domain (NASA)",
+  "page": "https://images.nasa.gov/details/iss070e062746"
+ }
+}

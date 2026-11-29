@@ -5,3 +5,4 @@ scenes.json
 __pycache__/
 *.wav
 *.m4a
+images/

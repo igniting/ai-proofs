@@ -10,6 +10,14 @@ const fs = require('fs'); const path = require('path');
     await p.goto('file://' + path.resolve(dir, f));
     await p.evaluate(() => document.fonts.ready);
     await p.waitForTimeout(80);
+    // shrink text that does not fit its box (narrower when a portrait panel is present)
+    await p.evaluate(() => {
+      const s = document.querySelector('.safe'); if (!s) return;
+      for (let k = 0; k < 14 && s.scrollHeight > s.clientHeight + 2; k++) {
+        s.querySelectorAll('.q, .big, .body, .post .t, .sub, .small, .who').forEach(el => {
+          const f = parseFloat(getComputedStyle(el).fontSize); el.style.fontSize = (f * 0.94) + 'px'; });
+      }
+    });
     const over = await p.evaluate(() => { const s = document.querySelector('.safe'); return s ? s.scrollHeight - s.clientHeight : 0; });
     if (over > 2) console.log('OVERFLOW', f, over);
     await p.screenshot({ path: out });

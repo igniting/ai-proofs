@@ -3,6 +3,7 @@ import html, json, sys, os, asyncio
 
 FONT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "fonts")
 W, H = 2304, 1296  # 1.2 x 1080p, so a slow zoom can downscale without blurring
+IMG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "images")
 
 CSS = f"""
 @font-face {{ font-family: CMU; src: url(file://{FONT_DIR}/cmu-serif-500-roman.woff2); font-weight: 400; font-style: normal; }}
@@ -52,6 +53,23 @@ h1 {{ font-weight:400; line-height:1.12; }}
 .credits {{ columns:2; column-gap:110px; font-size:31px; line-height:1.42; color:var(--mute); }}
 .credits div {{ break-inside:avoid; margin-bottom:14px; }}
 .credits b {{ color:var(--ink); font-weight:400; }}
+/* background photographs: toned to one warm, dark palette so every slide reads as part of the same film */
+.bgimg {{ position:absolute; inset:0; background-size:cover; background-repeat:no-repeat;
+         filter: grayscale(.8) sepia(.32) brightness(.62) contrast(1.08); }}
+.shade {{ position:absolute; inset:0; }}
+.shade.left {{ background: linear-gradient(90deg, rgba(19,18,15,.93) 0%, rgba(19,18,15,.84) 42%, rgba(19,18,15,.5) 78%, rgba(19,18,15,.38) 100%),
+                           linear-gradient(0deg, rgba(19,18,15,.55) 0%, rgba(19,18,15,0) 30%); }}
+.shade.center {{ background: radial-gradient(ellipse 75% 70% at 50% 50%, rgba(19,18,15,.82) 0%, rgba(19,18,15,.62) 60%, rgba(19,18,15,.88) 100%); }}
+.shade.light {{ background: radial-gradient(ellipse 80% 75% at 50% 50%, rgba(19,18,15,.55) 0%, rgba(19,18,15,.45) 55%, rgba(19,18,15,.85) 100%); }}
+body.has-bg .safe, body.has-bg .run {{ text-shadow: 0 2px 28px rgba(0,0,0,.75), 0 0 2px rgba(0,0,0,.5); }}
+body.has-bg .post {{ background: rgba(19,18,15,.72); border-color: rgba(240,234,220,.28); }}
+.panel {{ position:absolute; top:0; bottom:0; right:0; width:47%; background-size:cover; background-repeat:no-repeat;
+         filter: grayscale(.8) sepia(.32) brightness(.66) contrast(1.08);
+         -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.65) 22%, #000 48%);
+         mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.65) 22%, #000 48%); }}
+body.paneled .safe {{ right:{int(W*0.43)}px; }}
+.panelshade {{ position:absolute; inset:0; background: linear-gradient(0deg, rgba(19,18,15,.6) 0%, rgba(19,18,15,0) 35%); }}
+.safe, .run, .foot {{ z-index:2; }}
 """
 
 def esc(s):
@@ -68,6 +86,22 @@ def qsize(text):
     if n < 290: return 64
     if n < 380: return 58
     return 52
+
+def background(sc):
+    """Return the image and shading layers for a scene, or '' for a plain card."""
+    if not sc.get("bg"):
+        return ""
+    path = os.path.join(IMG_DIR, sc["bg"] + ".jpg")
+    if not os.path.exists(path):
+        raise FileNotFoundError(path)
+    if sc.get("mode") == "panel":                # portraits: a toned panel on the right, text on the left
+        pos = sc.get("bgpos", "center 22%")
+        return (f'<div class="panel" style="background-image:url(file://{path}); background-position:{pos}"></div>'
+                f'<div class="panelshade"></div>')
+    side = sc.get("shade") or ("left" if sc["type"] in ("quote", "card") else "center")
+    pos = sc.get("bgpos", "center")
+    return (f'<div class="bgimg" style="background-image:url(file://{path}); background-position:{pos}"></div>'
+            f'<div class="shade {side}"></div>')
 
 def body_for(sc):
     t = sc["type"]
@@ -116,15 +150,16 @@ def body_for(sc):
         inner = f'<div class="safe" style="justify-content:flex-start"><div class="kicker">{esc(sc["head"])}</div><div class="credits">{items}</div></div>'
     else:
         raise ValueError(t)
-    return run + inner + foot, ''
+    return background(sc) + run + inner + foot, ''
 
 def main(scenes_json, outdir):
     scenes = json.load(open(scenes_json))
     os.makedirs(outdir, exist_ok=True)
     for i, sc in enumerate(scenes):
         body, _ = body_for(sc)
+        cls = (' class="has-bg paneled"' if sc.get("mode") == "panel" else ' class="has-bg"') if sc.get("bg") else ''
         open(f"{outdir}/{i:03d}.html", "w").write(
-            f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body>{body}</body></html>")
+            f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS}</style></head><body{cls}>{body}</body></html>")
 
 if __name__ == "__main__":
     main(sys.argv[1], sys.argv[2])
