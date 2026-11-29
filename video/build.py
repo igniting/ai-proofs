@@ -21,7 +21,7 @@ SAY = [
     (r"van Doorn", "van Dorn"), (r"Calegari", "Kalleh-gahri"), (r"Bubeck", "Boo-beck"),
     (r"Strominger", "Strommin-jer"), (r"Bhargava", "Bar-gava"), (r"Sarnak", "Sar-nak"),
     (r"Masullo", "Mah-sool-lo"), (r"Mathew", "Matthew"), (r"Kontorovich", "Kon-toro-vitch"),
-    (r"\bAIs\b", "A eyes"), (r"\bGRH\b", "G R H"), (r"\bRH\b", "R H"), (r"\bLLM\b", "L L M"), (r"\bAI\b", "A I"),
+    (r"\bGRH\b", "G R H"), (r"\bRH\b", "R H"), (r"\bLLM\b", "L L M"),   # "AI" is left as is: Kokoro says "ay-eye"
     (r"GPT-5\.4", "G P T five point four"), (r"GPT5\.4", "G P T five point four"), (r"Opus 4\.6", "Opus four point six"),
     (r"PhD", "P H D"), (r"\bSF\b", "S F"), (r"Mathlib", "Math-lib"), (r"Navier–Stokes", "Navvy-ay Stokes"),
     (r"Navier-Stokes", "Navvy-ay Stokes"), (r"Yang–Mills", "Yang Mills"), (r"Fields medalist", "Fields medallist"),
@@ -177,12 +177,12 @@ def main(scenes_json, work):
     def clip(item):
         i, _, D = item
         out = f"{work}/clips/{i:03d}.mp4"
-        key = f"{out}.key"; k = f"{D:.3f}|{os.path.getmtime(f'{work}/png/{i:03d}.png')}"
+        key = f"{out}.key"; k = f"static|{D:.3f}|{os.path.getmtime(f'{work}/png/{i:03d}.png')}"
         if os.path.exists(out) and os.path.exists(key) and open(key).read() == k:
             return
-        z = 0.025 if scenes[i]["type"] not in ("black", "credits") else 0.0
-        vf = (f"scale=w='trunc(2304*(0.8334+{z}*t/{D:.3f})/2)*2':h=-2:eval=frame:flags=lanczos,"
-              f"crop=1920:1080,fade=t=in:st=0:d=0.6,fade=t=out:st={max(D-0.6,0):.3f}:d=0.6,format=yuv420p")
+        # backgrounds stay still (a slow zoom proved distracting); only the fades move
+        vf = (f"scale=1920:1080:flags=lanczos,"
+              f"fade=t=in:st=0:d=0.6,fade=t=out:st={max(D-0.6,0):.3f}:d=0.6,format=yuv420p")
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS), "-t", f"{D:.3f}",
                         "-i", f"{work}/png/{i:03d}.png", "-vf", vf, "-c:v", "libx264", "-preset", "medium",
                         "-crf", "18", "-tune", "stillimage", "-r", str(FPS), out], check=True)

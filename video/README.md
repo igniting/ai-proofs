@@ -9,7 +9,7 @@ Everything is generated from **`scenes.py`**: one entry per scene, with what app
 | `scenes.py` | The script, scene by scene, and the source list |
 | `render.py` | Writes each scene as an HTML card (CMU Serif, from `../assets/fonts`) |
 | `shoot.js` | Screenshots the cards with Playwright at 2304×1296 |
-| `build.py` | Narrates each sentence with Kokoro text-to-speech, times the subtitles, encodes each scene with a slow push-in, and muxes video, narration and subtitles |
+| `build.py` | Narrates each sentence with Kokoro text-to-speech, times the subtitles, encodes each scene (still backgrounds, gentle fades), and muxes video, narration and subtitles |
 | `make_page.py` | Regenerates `../film.md` (the site page with transcript, sources and image credits) and `script.md` |
 | `images.json` | The background images: Wikimedia Commons file or NASA id, label, licence and author |
 | `fetch_images.py` | Downloads them into `images/` (not committed) and fills in licence and author from Commons |
@@ -38,12 +38,12 @@ python3 make_page.py
 For the site, the master is re-encoded under GitHub's file-size limit:
 
 ```sh
-ffmpeg -i work/film.mp4 -map 0:v -map 0:a -c:v libx264 -preset slow -crf 31 -pix_fmt yuv420p \
+ffmpeg -i work/film.mp4 -map 0:v -map 0:a -c:v libx264 -preset slow -crf 28 -tune stillimage -pix_fmt yuv420p \
   -ac 1 -c:a aac -b:a 64k -movflags +faststart ../assets/film/the-year-ai-started-finding-things.mp4
 ffmpeg -i work/subs.srt ../assets/film/the-year-ai-started-finding-things.vtt
 ```
 
-Names the speech engine mispronounces are respelled in `SAY` in `build.py`; the subtitles and cards keep the real spelling.
+Names the speech engine mispronounces are respelled in `SAY` in `build.py`; the subtitles and cards keep the real spelling. Check a respelling with Kokoro's phonemizer before adding it: "AI" is read correctly as "ay-eye" on its own, but the respelling "A I" turned the A into the article "uh".
 
 ## Images
 
